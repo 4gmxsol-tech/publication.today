@@ -5,7 +5,10 @@
     if (!main || main.querySelector("[data-adsterra-slot]")) return false;
     // Existing manually embedded ad units already monetize this article; avoid stacking.
     if (main.querySelector('.ad-placement, [aria-label="Advertisement"] iframe, iframe[src*="adsterra"], script[src*="adsterra"], script[src*="highrevenueformat"], script[src*="bauval.org"], script[src*="bicea.org"]')) return true;
-    const paragraphs = [...main.querySelectorAll("article p, .article-body p, .content-section p, .article-content p, main p")]
+    // Prefer real article body paragraphs so nothing lands above the title or lead.
+    const bodyScope = main.querySelector(".article-body");
+    const scope = bodyScope ? "p" : "article p, .content-section p, .article-content p, main p";
+    const paragraphs = [...(bodyScope || main).querySelectorAll(scope)]
       .filter(p => p.textContent.trim().length > 45 && !p.closest("nav, footer, header, [aria-label='Advertisement']"));
     if (!paragraphs.length) return false;
     const makeSlot = (kind) => {
@@ -36,7 +39,9 @@
     };
     // Keep the opening readable: place the rectangle after paragraph two when possible.
     const firstIndex = paragraphs.length >= 3 ? 1 : 0;
-    paragraphs[firstIndex].insertAdjacentElement("afterend", makeSlot("rectangle"));
+    // Phones get the small 320x50 banner; larger screens get the 300x250 rectangle.
+    const small = window.matchMedia && window.matchMedia("(max-width: 760px)").matches;
+    paragraphs[firstIndex].insertAdjacentElement("afterend", makeSlot(small ? "banner" : "rectangle"));
     // Longer articles get one compact banner around the middle; short articles get one unit.
     if (paragraphs.length >= 7) {
       const midpoint = paragraphs[Math.floor(paragraphs.length * 0.6)];
