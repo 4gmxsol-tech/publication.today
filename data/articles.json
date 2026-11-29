@@ -1,5 +1,405 @@
 [
   {
+    "slug": "resting-heart-rate-what-yours-can-tell-you",
+    "title": "Resting Heart Rate: What It Is and What Yours Can Tell You",
+    "category": "health",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Your resting heart rate is one of the simplest numbers you can track at home. Learn what is typical, how to measure it well and what changes are worth paying attention to.",
+    "tags": [
+      "resting heart rate",
+      "heart health",
+      "pulse",
+      "fitness tracking",
+      "health basics"
+    ]
+  },
+  {
+    "slug": "cold-vs-flu-how-to-tell-the-difference",
+    "title": "Cold vs Flu: How to Tell the Difference",
+    "category": "health",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Colds and flu share many symptoms, but they behave differently. Learn the practical differences, how long each usually lasts and when it is time to see a doctor.",
+    "tags": [
+      "cold vs flu",
+      "flu symptoms",
+      "common cold",
+      "fever",
+      "when to see a doctor"
+    ]
+  },
+  {
+    "slug": "doctors-appointment-how-to-get-more-out-of-it",
+    "title": "How to Get More Out of a Doctor's Appointment",
+    "category": "health",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Appointments are short and it is easy to leave with questions unasked. A few minutes of preparation before a visit leads to better conversations and better care.",
+    "tags": [
+      "doctor appointment",
+      "healthcare tips",
+      "patient questions",
+      "preventive care",
+      "health basics"
+    ]
+  },
+  {
+    "slug": "hiit-for-beginners-a-sensible-way-to-start",
+    "title": "HIIT for Beginners: A Sensible Way to Start",
+    "category": "fitness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "High-intensity interval training is efficient but easy to overdo at the start. Here is how intervals work, who should ease in, and a simple beginner session you can try this week.",
+    "tags": [
+      "HIIT",
+      "interval training",
+      "beginner workout",
+      "cardio",
+      "home workout"
+    ]
+  },
+  {
+    "slug": "start-running-a-simple-first-month-plan",
+    "title": "Start Running: A Simple First Month Plan",
+    "category": "fitness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "Most new runners quit because the first weeks feel awful. A run-walk plan fixes that. Here is a realistic four-week schedule plus the pacing, shoes and soreness basics.",
+    "tags": [
+      "start running",
+      "couch to 5k",
+      "beginner running plan",
+      "run walk method",
+      "running for beginners"
+    ]
+  },
+  {
+    "slug": "bodyweight-training-how-to-keep-progressing",
+    "title": "Bodyweight Training: How to Keep Progressing Without Weights",
+    "category": "fitness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "Push-ups, squats and planks only keep working if you make them harder over time. Here are five ways to progress bodyweight exercises, plus a simple full-body session.",
+    "tags": [
+      "bodyweight training",
+      "calisthenics",
+      "home workout",
+      "strength training",
+      "progression"
+    ]
+  },
+  {
+    "slug": "core-stability-why-it-matters-three-exercises",
+    "title": "Core Stability: Why It Matters and Three Exercises That Build It",
+    "category": "fitness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Core training is not about a six-pack. A stable midsection supports your back, posture and everyday movement. Here is what the core actually does and three exercises worth doing.",
+    "tags": [
+      "core exercises",
+      "plank",
+      "core stability",
+      "back health",
+      "home workout"
+    ]
+  },
+  {
+    "slug": "hyaluronic-acid-what-it-does-how-to-use",
+    "title": "Hyaluronic Acid: What It Does and How to Use It",
+    "category": "skincare",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Hyaluronic acid is in half the skincare aisle, and it is also widely misunderstood. What it actually does, how to apply it so it works, and who benefits most.",
+    "tags": [
+      "hyaluronic acid",
+      "hydrating serum",
+      "skincare ingredients",
+      "dry skin",
+      "moisturizer"
+    ]
+  },
+  {
+    "slug": "skincare-order-what-to-apply-first",
+    "title": "Skincare Layering: What Order to Apply Products In",
+    "category": "skincare",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "The same products can work better or worse depending on the order you apply them. A simple rule handles almost everything, plus the few exceptions worth knowing.",
+    "tags": [
+      "skincare routine order",
+      "layering skincare",
+      "serum before moisturizer",
+      "skin care steps",
+      "skincare basics"
+    ]
+  },
+  {
+    "slug": "common-skincare-mistakes-and-fixes",
+    "title": "Five Common Skincare Mistakes (and the Simple Fixes)",
+    "category": "skincare",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Over-exfoliating, skipping sunscreen on cloudy days, changing products too fast: the most common skincare mistakes are easy to make and easy to fix once you spot them.",
+    "tags": [
+      "skincare mistakes",
+      "over-exfoliation",
+      "sunscreen daily",
+      "skincare tips",
+      "healthy skin"
+    ]
+  },
+  {
+    "slug": "sheet-pan-dinners-a-simple-formula",
+    "title": "Sheet Pan Dinners: A Simple Formula for Busy Nights",
+    "category": "nutrition",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "One pan, one oven, one formula: protein, vegetables, starch, seasoning. How sheet pan dinners work, the timing trick that makes them succeed, and combinations to start with.",
+    "tags": [
+      "sheet pan dinner",
+      "easy weeknight meals",
+      "one pan recipes",
+      "meal ideas",
+      "healthy dinner"
+    ]
+  },
+  {
+    "slug": "how-to-cook-lentils-types-times-meals",
+    "title": "How to Cook Lentils: Types, Times and Simple Meals",
+    "category": "nutrition",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "Lentils are cheap, quick and need no soaking, but the different types behave very differently in the pot. Which lentil for which job, how to cook each one, and easy ways to eat more of them.",
+    "tags": [
+      "how to cook lentils",
+      "lentil types",
+      "red lentils",
+      "green lentils",
+      "plant protein"
+    ]
+  },
+  {
+    "slug": "snacks-that-actually-keep-you-full",
+    "title": "Snacks That Actually Keep You Full",
+    "category": "nutrition",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Some snacks hold you for hours; others leave you hunting through the cupboard twenty minutes later. The difference comes down to three nutrients, and a simple formula gets it right every time.",
+    "tags": [
+      "healthy snacks",
+      "filling snacks",
+      "protein snacks",
+      "snack ideas",
+      "hunger"
+    ]
+  },
+  {
+    "slug": "how-to-cook-rice-stovetop-basics",
+    "title": "How to Cook Rice Well: Stovetop Basics and Easy Fixes",
+    "category": "nutrition",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Fluffy rice comes down to four things: rinse, ratio, low heat and rest. A reliable stovetop method for the most common types of rice, plus fixes for the usual problems.",
+    "tags": [
+      "how to cook rice",
+      "perfect rice",
+      "basmati rice",
+      "cooking basics",
+      "stovetop rice"
+    ]
+  },
+  {
+    "slug": "a-simple-weekly-reset-routine",
+    "title": "A Simple Weekly Reset Routine",
+    "category": "wellness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Weeks go better with a short reset: a tidy space, a stocked fridge, a looked-at calendar and one thing to look forward to. A realistic 45-minute routine you can adapt to your life.",
+    "tags": [
+      "weekly reset",
+      "sunday routine",
+      "life admin",
+      "planning",
+      "organization"
+    ]
+  },
+  {
+    "slug": "decision-fatigue-why-small-choices-wear-you-out",
+    "title": "Decision Fatigue: Why Small Choices Wear You Out",
+    "category": "wellness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "By evening, choosing dinner can feel impossible. That is decision fatigue: a real, well-studied drain on mental energy. Why it happens and the simple ways people reduce it.",
+    "tags": [
+      "decision fatigue",
+      "mental energy",
+      "willpower",
+      "habits",
+      "simplify life"
+    ]
+  },
+  {
+    "slug": "evening-routine-for-better-sleep",
+    "title": "An Evening Routine That Sets Up Better Sleep",
+    "category": "wellness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "Good sleep starts an hour before bed, not when your head hits the pillow. How to build a wind-down routine that actually works: light, temperature, screens and a consistent finish.",
+    "tags": [
+      "evening routine",
+      "better sleep",
+      "sleep hygiene",
+      "wind down",
+      "bedtime habits"
+    ]
+  },
+  {
+    "slug": "hair-lasting-longer-between-washes",
+    "title": "How to Make Your Hair Last Longer Between Washes",
+    "category": "beauty",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Washing less often can mean healthier hair and easier mornings. How to train your routine, handle the transition weeks, and the habits that stretch each wash a day further.",
+    "tags": [
+      "wash hair less often",
+      "greasy hair",
+      "dry shampoo",
+      "hair care routine",
+      "scalp health"
+    ]
+  },
+  {
+    "slug": "capsule-makeup-bag-essentials",
+    "title": "A Capsule Makeup Bag: The Few Products Worth Keeping",
+    "category": "beauty",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Most makeup bags hold dozens of products and use five. How to build a small kit that covers everyday life, how to choose multi-use products, and what to do with the rest.",
+    "tags": [
+      "capsule makeup",
+      "minimal makeup",
+      "makeup essentials",
+      "declutter makeup",
+      "everyday makeup"
+    ]
+  },
+  {
+    "slug": "two-factor-authentication-explained",
+    "title": "Two-Factor Authentication: What It Is and Which Type to Use",
+    "category": "technology",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "Two-factor authentication stops most account hijacking cold, but the different types are not equal. SMS codes, authenticator apps, security keys and passkeys, explained plainly.",
+    "tags": [
+      "two-factor authentication",
+      "2FA",
+      "account security",
+      "authenticator app",
+      "online safety"
+    ]
+  },
+  {
+    "slug": "how-to-back-up-your-phone",
+    "title": "How to Back Up Your Phone So You Never Lose Your Photos",
+    "category": "technology",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Phones get lost, broken and dropped in water. A ten-minute backup setup means none of that takes your photos and messages with it. How to do it on iPhone and Android.",
+    "tags": [
+      "phone backup",
+      "backup photos",
+      "iCloud backup",
+      "Google backup",
+      "data loss"
+    ]
+  },
+  {
+    "slug": "password-managers-explained",
+    "title": "Password Managers: What They Do and Why You Might Want One",
+    "category": "technology",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "Reusing passwords is how most accounts get hacked, and remembering a hundred unique ones is impossible. Password managers solve both. How they work, which to pick, and how to start.",
+    "tags": [
+      "password manager",
+      "password security",
+      "unique passwords",
+      "online safety",
+      "1Password alternative"
+    ]
+  },
+  {
+    "slug": "expected-goals-xg-explained",
+    "title": "Expected Goals (xG), Explained in Plain English",
+    "category": "football",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "xG is everywhere in football coverage, often without explanation. What the number actually measures, how it is calculated, what it is good for, and where it misleads.",
+    "tags": [
+      "expected goals",
+      "xG explained",
+      "football analytics",
+      "football statistics",
+      "soccer stats"
+    ]
+  },
+  {
+    "slug": "football-formations-explained",
+    "title": "Football Formations Explained: What 4-3-3 and 4-4-2 Actually Mean",
+    "category": "football",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "The numbers commentators throw around, 4-3-3, 4-4-2, 3-5-2, describe how a team arranges itself. What each common formation does, its strengths, and why teams switch mid-match.",
+    "tags": [
+      "football formations",
+      "4-3-3 explained",
+      "football tactics",
+      "soccer positions",
+      "4-4-2"
+    ]
+  },
+  {
+    "slug": "penalty-shootouts-rules-and-strategy",
+    "title": "Penalty Shootouts: The Rules, the Order and the Strategy",
+    "category": "football",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Five kicks each, sudden death after, and a century of accumulated psychology. How penalty shootouts actually work, what the rules say, and what research says about winning them.",
+    "tags": [
+      "penalty shootout rules",
+      "penalty kicks",
+      "football rules",
+      "world cup shootout",
+      "spot kick"
+    ]
+  },
+  {
     "slug": "niacinamide-skincare-guide-benefits-how-to-use",
     "title": "Niacinamide in Skincare: What It Does and How to Use It",
     "category": "skincare",
