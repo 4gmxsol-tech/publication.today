@@ -1,5 +1,405 @@
 [
   {
+    "slug": "cholesterol-numbers-explained-ldl-hdl-triglycerides",
+    "title": "Cholesterol Numbers Explained: LDL, HDL and Triglycerides",
+    "category": "health",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "A cholesterol report is full of abbreviations. Here is what LDL, HDL and triglycerides actually measure, why the numbers matter and which everyday habits influence them.",
+    "tags": [
+      "cholesterol",
+      "LDL",
+      "HDL",
+      "triglycerides",
+      "heart health"
+    ]
+  },
+  {
+    "slug": "posture-and-neck-pain-everyday-fixes",
+    "title": "Posture and Neck Pain: Everyday Fixes That Help",
+    "category": "health",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Neck and shoulder tension often builds from small daily habits. These practical adjustments to your screen, sleep and movement can ease stiffness without special equipment.",
+    "tags": [
+      "posture",
+      "neck pain",
+      "desk habits",
+      "shoulder tension",
+      "ergonomics"
+    ]
+  },
+  {
+    "slug": "how-to-build-a-home-first-aid-kit",
+    "title": "How to Build a Useful Home First-Aid Kit",
+    "category": "health",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "A good first-aid kit is about having the right basics where you can find them. Here is what to include, how to store it and when to replace what is inside.",
+    "tags": [
+      "first aid",
+      "home safety",
+      "emergency preparedness",
+      "health basics",
+      "medicine cabinet"
+    ]
+  },
+  {
+    "slug": "vitamin-d-sunlight-food-and-supplements-explained",
+    "title": "Vitamin D: Sunlight, Food and Supplements Explained",
+    "category": "health",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Vitamin D supports bones, muscles and more, yet many people are unsure how to get enough. A balanced look at sun exposure, food sources and when a supplement makes sense.",
+    "tags": [
+      "vitamin D",
+      "sunlight",
+      "supplements",
+      "bone health",
+      "nutrition basics"
+    ]
+  },
+  {
+    "slug": "kettlebell-swing-basics-for-beginners",
+    "title": "Kettlebell Swing Basics for Beginners",
+    "category": "fitness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "The kettlebell swing builds strength and stamina in one movement, but the technique is easy to get wrong. A step-by-step guide to the hip hinge, setup and a safe starter routine.",
+    "tags": [
+      "kettlebell",
+      "kettlebell swing",
+      "hip hinge",
+      "strength training",
+      "home workouts"
+    ]
+  },
+  {
+    "slug": "stair-workouts-climb-your-way-to-fitness",
+    "title": "Stair Workouts: Climb Your Way to Fitness",
+    "category": "fitness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Stairs are free, everywhere and surprisingly demanding. Learn how to use them for cardio and leg strength, with beginner routines and safety tips for knees and balance.",
+    "tags": [
+      "stair workout",
+      "stair climbing",
+      "cardio",
+      "leg strength",
+      "home exercise"
+    ]
+  },
+  {
+    "slug": "foam-rolling-what-it-does-and-what-it-doesnt",
+    "title": "Foam Rolling: What It Does and What It Doesn't",
+    "category": "fitness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Foam rollers are everywhere, but the claims around them often outrun the evidence. Here is what rolling can realistically do, how to use one and who should be careful.",
+    "tags": [
+      "foam rolling",
+      "muscle recovery",
+      "mobility",
+      "soreness",
+      "warm-up"
+    ]
+  },
+  {
+    "slug": "salicylic-acid-for-acne-prone-skin-how-to-use-it",
+    "title": "Salicylic Acid for Acne-Prone Skin: How to Use It",
+    "category": "skincare",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Salicylic acid is one of the most trusted ingredients for clogged pores and breakouts. Learn how it works, which strength to pick and how to avoid overdoing it.",
+    "tags": [
+      "salicylic acid",
+      "acne",
+      "BHA",
+      "clogged pores",
+      "skincare ingredients"
+    ]
+  },
+  {
+    "slug": "lip-care-why-lips-get-chapped-and-what-helps",
+    "title": "Lip Care: Why Lips Get Chapped and What Actually Helps",
+    "category": "skincare",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Dry, cracked lips are common in cold weather, but the wrong balm can make them worse. Here is why lips chap and a simple routine to keep them comfortable.",
+    "tags": [
+      "lip care",
+      "chapped lips",
+      "lip balm",
+      "dry skin",
+      "winter skincare"
+    ]
+  },
+  {
+    "slug": "sensitive-skin-building-a-gentle-routine",
+    "title": "Sensitive Skin: How to Build a Gentle Routine",
+    "category": "skincare",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "If your skin stings, flushes or reacts to new products, a simpler routine is usually the answer. Here is how to build one around fewer ingredients and careful testing.",
+    "tags": [
+      "sensitive skin",
+      "gentle skincare",
+      "patch test",
+      "skin irritation",
+      "fragrance-free"
+    ]
+  },
+  {
+    "slug": "healthy-fats-explained-olive-oil-nuts-avocado-fish",
+    "title": "Healthy Fats Explained: Olive Oil, Nuts, Avocado and Fish",
+    "category": "nutrition",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "Fat is not the enemy. This plain guide covers the main types of dietary fat, which foods provide the helpful kinds and how to use them in everyday cooking.",
+    "tags": [
+      "healthy fats",
+      "olive oil",
+      "omega-3",
+      "nuts",
+      "unsaturated fat"
+    ]
+  },
+  {
+    "slug": "iron-rich-foods-and-how-to-absorb-more-of-it",
+    "title": "Iron-Rich Foods and How to Absorb More of It",
+    "category": "nutrition",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "Iron is essential for energy and oxygen transport, yet many people fall short. Learn the best food sources, simple pairings that boost absorption and what blocks it.",
+    "tags": [
+      "iron",
+      "iron deficiency",
+      "vitamin C",
+      "plant-based iron",
+      "nutrition"
+    ]
+  },
+  {
+    "slug": "better-breakfast-smoothie-formula-without-the-sugar-bomb",
+    "title": "A Better Breakfast Smoothie: A Formula That Avoids the Sugar Bomb",
+    "category": "nutrition",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "A smoothie can be a balanced breakfast or a glass of sugar. This simple formula shows how to build one with protein, fiber and fruit that keeps you full until lunch.",
+    "tags": [
+      "smoothie",
+      "breakfast ideas",
+      "protein",
+      "fiber",
+      "healthy recipes"
+    ]
+  },
+  {
+    "slug": "fermented-foods-yogurt-kimchi-kefir-and-sauerkraut",
+    "title": "Fermented Foods: Yogurt, Kimchi, Kefir and Sauerkraut",
+    "category": "nutrition",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "Fermented foods have been eaten for thousands of years and are now linked with gut health. Learn what fermentation does, which foods count and how to add them easily.",
+    "tags": [
+      "fermented foods",
+      "probiotics",
+      "kimchi",
+      "kefir",
+      "gut health"
+    ]
+  },
+  {
+    "slug": "digital-detox-weekend-a-realistic-plan",
+    "title": "A Digital Detox Weekend: A Realistic Plan That Works",
+    "category": "wellness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "You do not need a cabin in the woods to step back from your screens. Here is a realistic plan for a lighter weekend, with preparation, replacements and ways to ease back in.",
+    "tags": [
+      "digital detox",
+      "screen time",
+      "phone habits",
+      "mindfulness",
+      "weekend reset"
+    ]
+  },
+  {
+    "slug": "gratitude-practice-how-to-start-without-forcing-it",
+    "title": "Gratitude Practice: How to Start Without Forcing It",
+    "category": "wellness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Gratitude can lift mood and perspective, but forced positivity backfires. Here are practical, honest ways to build a gratitude habit that fits real life.",
+    "tags": [
+      "gratitude",
+      "gratitude journal",
+      "mindset",
+      "mental wellbeing",
+      "daily habits"
+    ]
+  },
+  {
+    "slug": "how-to-nap-well-length-timing-and-when-to-skip",
+    "title": "How to Nap Well: Length, Timing and When to Skip It",
+    "category": "wellness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "A good nap can restore alertness; a bad one leaves you groggy and wrecks your night. Learn the best nap length, timing and setup, and who should be careful.",
+    "tags": [
+      "napping",
+      "power nap",
+      "sleep",
+      "afternoon slump",
+      "alertness"
+    ]
+  },
+  {
+    "slug": "how-to-build-a-reading-habit-that-sticks",
+    "title": "How to Build a Reading Habit That Sticks",
+    "category": "wellness",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Many people want to read more but end up scrolling instead. These practical steps make reading easy to start, enjoyable to continue and simple to fit into a busy day.",
+    "tags": [
+      "reading habit",
+      "books",
+      "focus",
+      "relaxation",
+      "daily routine"
+    ]
+  },
+  {
+    "slug": "how-to-choose-a-foundation-shade-that-matches",
+    "title": "How to Choose a Foundation Shade That Actually Matches",
+    "category": "beauty",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Finding your foundation match is mostly about undertone and testing in the right light. A step-by-step guide to picking a shade you will not have to blend away.",
+    "tags": [
+      "foundation",
+      "makeup",
+      "undertone",
+      "shade matching",
+      "base makeup"
+    ]
+  },
+  {
+    "slug": "nail-care-basics-at-home-for-stronger-healthier-nails",
+    "title": "Nail Care Basics at Home for Stronger, Healthier Nails",
+    "category": "beauty",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Healthy nails come down to gentle habits, not expensive treatments. Learn how to trim, file and moisturize at home, and what common nail changes can mean.",
+    "tags": [
+      "nail care",
+      "manicure",
+      "cuticles",
+      "brittle nails",
+      "hand care"
+    ]
+  },
+  {
+    "slug": "how-to-spot-phishing-emails-and-texts",
+    "title": "How to Spot Phishing Emails and Texts Before You Click",
+    "category": "technology",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "Phishing messages are getting more convincing. Learn the warning signs, what to check before clicking and what to do if you already responded.",
+    "tags": [
+      "phishing",
+      "email scams",
+      "online security",
+      "smishing",
+      "cybersecurity"
+    ]
+  },
+  {
+    "slug": "wifi-router-placement-and-settings-for-faster-speeds",
+    "title": "Wi-Fi Router Placement and Settings for Faster, More Reliable Speeds",
+    "category": "technology",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "Slow Wi-Fi is often fixable without paying for a faster plan. Learn where to put your router, which settings matter and when to upgrade to mesh.",
+    "tags": [
+      "Wi-Fi",
+      "router",
+      "home network",
+      "wireless speed",
+      "mesh network"
+    ]
+  },
+  {
+    "slug": "smartphone-battery-health-habits-that-help-it-last",
+    "title": "Smartphone Battery Health: Habits That Help It Last Longer",
+    "category": "technology",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "6 min read",
+    "excerpt": "Phone batteries wear out, but how you charge and store your device changes how quickly. Learn which habits help, which are myths and when a replacement is worthwhile.",
+    "tags": [
+      "phone battery",
+      "battery health",
+      "charging habits",
+      "smartphone tips",
+      "battery life"
+    ]
+  },
+  {
+    "slug": "how-var-works-in-football-video-assistant-referee-explained",
+    "title": "How VAR Works in Football: The Video Assistant Referee Explained",
+    "category": "football",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "VAR splits fans, but the system follows clear rules. Learn what the video assistant referee can review, how a check works and why decisions still take time.",
+    "tags": [
+      "VAR",
+      "video assistant referee",
+      "football rules",
+      "referee decisions",
+      "offside"
+    ]
+  },
+  {
+    "slug": "football-positions-explained-roles-on-the-pitch",
+    "title": "Football Positions Explained: The Roles on the Pitch",
+    "category": "football",
+    "date": "November 29, 2026",
+    "lastmod": "2026-11-29",
+    "readTime": "7 min read",
+    "excerpt": "From goalkeeper to striker, each position has its own job. A plain guide to what each player does, how roles overlap and what modern systems ask of them.",
+    "tags": [
+      "football positions",
+      "goalkeeper",
+      "midfielder",
+      "full-back",
+      "striker"
+    ]
+  },
+  {
     "slug": "resting-heart-rate-what-yours-can-tell-you",
     "title": "Resting Heart Rate: What It Is and What Yours Can Tell You",
     "category": "health",
