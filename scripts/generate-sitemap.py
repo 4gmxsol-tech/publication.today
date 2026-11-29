@@ -94,6 +94,8 @@ def main() -> None:
     ET.ElementTree(urlset).write(
         ROOT / "sitemap.xml", encoding="utf-8", xml_declaration=True
     )
+    with open(ROOT / "sitemap.xml", "a", encoding="utf-8") as handle:
+        handle.write("\n")
     print(f"Generated sitemap.xml with {len(entries)} URLs ({len(feed)} articles).")
 
 
