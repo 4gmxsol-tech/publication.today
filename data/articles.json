@@ -1,5 +1,405 @@
 [
  {
+  "slug": "headaches-common-types-and-when-to-see-a-doctor",
+  "title": "Headaches: Common Types and When to See a Doctor",
+  "category": "health",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Most headaches are harmless, but a few patterns need prompt care. Learn the main types, common triggers, sensible self-care and the warning signs to take seriously.",
+  "tags": [
+   "headache",
+   "tension headache",
+   "migraine",
+   "triggers",
+   "when to see a doctor"
+  ]
+ },
+ {
+  "slug": "hand-washing-how-to-do-it-properly",
+  "title": "Hand Washing: How to Do It Properly",
+  "category": "health",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "5 min read",
+  "excerpt": "Washing your hands well is one of the simplest ways to prevent illness. Learn the right technique, when it matters most and when hand sanitizer is a fair substitute.",
+  "tags": [
+   "hand washing",
+   "hygiene",
+   "germs",
+   "hand sanitizer",
+   "preventing illness"
+  ]
+ },
+ {
+  "slug": "dental-health-brushing-flossing-and-checkups",
+  "title": "Dental Health: Brushing, Flossing and Checkups",
+  "category": "health",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Healthy teeth depend on a few consistent habits. A practical guide to brushing technique, cleaning between teeth, diet, and how often to see a dentist.",
+  "tags": [
+   "dental health",
+   "brushing teeth",
+   "flossing",
+   "gum disease",
+   "dentist"
+  ]
+ },
+ {
+  "slug": "how-to-stay-healthy-during-cold-and-flu-season",
+  "title": "How to Stay Healthy During Cold and Flu Season",
+  "category": "health",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Colder months bring more coughs and sniffles. These evidence-based habits lower your chances of getting sick and help you recover faster when you do.",
+  "tags": [
+   "cold and flu season",
+   "immune system",
+   "flu vaccine",
+   "preventing illness",
+   "healthy habits"
+  ]
+ },
+ {
+  "slug": "pull-up-progressions-for-beginners",
+  "title": "Pull-Up Progressions for Beginners",
+  "category": "fitness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Cannot do a pull-up yet? Follow this step-by-step progression, from hangs and rows to negatives and band assistance, and build the strength to earn your first rep.",
+  "tags": [
+   "pull-ups",
+   "bodyweight training",
+   "back strength",
+   "progression",
+   "beginner workout"
+  ]
+ },
+ {
+  "slug": "running-form-basics-cadence-posture-and-foot-strike",
+  "title": "Running Form Basics: Cadence, Posture and Foot Strike",
+  "category": "fitness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "There is no single perfect running form, but a few simple adjustments can make running smoother and more comfortable. Learn what to focus on and what to leave alone.",
+  "tags": [
+   "running form",
+   "cadence",
+   "posture",
+   "foot strike",
+   "running technique"
+  ]
+ },
+ {
+  "slug": "how-much-exercise-do-you-need-per-week",
+  "title": "How Much Exercise Do You Need Per Week?",
+  "category": "fitness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "5 min read",
+  "excerpt": "Public health guidelines give clear weekly targets for aerobic activity and strength work. Here is what they say, how to fit them into a busy schedule and why some is always better than none.",
+  "tags": [
+   "weekly exercise",
+   "physical activity guidelines",
+   "aerobic",
+   "strength training",
+   "fitness basics"
+  ]
+ },
+ {
+  "slug": "how-to-treat-dry-skin-on-the-face",
+  "title": "How to Treat Dry Skin on the Face",
+  "category": "skincare",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Tight, flaky or dull skin often means the barrier is short of water and oils. Learn what causes dry facial skin and how to build a gentle routine that helps.",
+  "tags": [
+   "dry skin",
+   "moisturizer",
+   "skin barrier",
+   "gentle cleanser",
+   "skincare routine"
+  ]
+ },
+ {
+  "slug": "skin-purging-vs-breakout-how-to-tell",
+  "title": "Skin Purging vs. Breakout: How to Tell the Difference",
+  "category": "skincare",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "New actives can cause temporary flare-ups, but not every breakout is a purge. Learn how to tell the two apart, how long purging lasts and when to stop a product.",
+  "tags": [
+   "skin purging",
+   "breakouts",
+   "retinoids",
+   "acne",
+   "new skincare product"
+  ]
+ },
+ {
+  "slug": "spf-reapplication-how-much-and-how-often",
+  "title": "SPF Reapplication: How Much and How Often",
+  "category": "skincare",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "5 min read",
+  "excerpt": "Sunscreen works only when you use enough and top it up. Learn how much to apply, when to reapply and how to do it over makeup without ruining your look.",
+  "tags": [
+   "sunscreen",
+   "SPF",
+   "reapplication",
+   "sun protection",
+   "UV"
+  ]
+ },
+ {
+  "slug": "magnesium-foods-and-why-it-matters",
+  "title": "Magnesium: Foods That Supply It and Why It Matters",
+  "category": "nutrition",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Magnesium supports muscles, nerves, bones and energy production. See how much adults need, the best food sources and when a supplement might be worth discussing.",
+  "tags": [
+   "magnesium",
+   "minerals",
+   "nutrition",
+   "leafy greens",
+   "nuts and seeds"
+  ]
+ },
+ {
+  "slug": "omega-3-sources-fish-seeds-and-supplements",
+  "title": "Omega-3: Sources in Fish, Seeds and Supplements",
+  "category": "nutrition",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Omega-3 fats support heart and brain health, but not all sources are equal. Compare fish, plant foods and supplements, and learn how much you actually need.",
+  "tags": [
+   "omega-3",
+   "fish oil",
+   "EPA and DHA",
+   "flaxseed",
+   "heart health"
+  ]
+ },
+ {
+  "slug": "added-sugar-where-it-hides-and-how-much-is-too-much",
+  "title": "Added Sugar: Where It Hides and How Much Is Too Much",
+  "category": "nutrition",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Added sugar sneaks into sauces, drinks and breakfast foods. Learn the daily limits, how to spot it on labels and practical ways to cut back without feeling deprived.",
+  "tags": [
+   "added sugar",
+   "food labels",
+   "sugary drinks",
+   "healthy eating",
+   "sugar intake"
+  ]
+ },
+ {
+  "slug": "how-to-build-a-high-fiber-diet-gradually",
+  "title": "How to Build a High-Fiber Diet Gradually",
+  "category": "nutrition",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Most adults eat far less fiber than recommended. Learn the daily targets, the best foods and how to increase intake without bloating or discomfort.",
+  "tags": [
+   "fiber",
+   "high-fiber foods",
+   "digestive health",
+   "whole grains",
+   "legumes"
+  ]
+ },
+ {
+  "slug": "burnout-warning-signs-and-how-to-recover",
+  "title": "Burnout: Warning Signs and How to Recover",
+  "category": "wellness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Burnout is more than being tired. Learn the early warning signs, what drives it and practical steps for recovery, from setting limits to getting professional support.",
+  "tags": [
+   "burnout",
+   "stress",
+   "work-life balance",
+   "recovery",
+   "mental wellbeing"
+  ]
+ },
+ {
+  "slug": "setting-boundaries-with-work-messages-after-hours",
+  "title": "Setting Boundaries With Work Messages After Hours",
+  "category": "wellness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Constant notifications blur the line between work and home. Practical ways to set limits on after-hours messages, talk to your team and protect your rest without hurting your career.",
+  "tags": [
+   "work-life balance",
+   "boundaries",
+   "notifications",
+   "remote work",
+   "rest"
+  ]
+ },
+ {
+  "slug": "loneliness-why-it-happens-and-how-to-ease-it",
+  "title": "Loneliness: Why It Happens and How to Ease It",
+  "category": "wellness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Loneliness is common and nothing to be ashamed of. Understand why it happens, how it affects health and small, realistic steps for building connection.",
+  "tags": [
+   "loneliness",
+   "social connection",
+   "mental wellbeing",
+   "friendship",
+   "community"
+  ]
+ },
+ {
+  "slug": "time-blocking-for-a-calmer-week",
+  "title": "Time Blocking for a Calmer Week",
+  "category": "wellness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Time blocking means giving tasks a place on your calendar. Learn how to plan focused blocks, leave buffers and adjust when the day does not go to plan.",
+  "tags": [
+   "time blocking",
+   "planning",
+   "productivity",
+   "focus",
+   "calendar"
+  ]
+ },
+ {
+  "slug": "how-to-apply-concealer-and-avoid-creasing",
+  "title": "How to Apply Concealer and Avoid Creasing",
+  "category": "beauty",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Concealer can brighten tired eyes and cover blemishes, but it often settles into lines. Learn the right shade, placement and technique for a smooth, lasting finish.",
+  "tags": [
+   "concealer",
+   "under-eye",
+   "makeup tips",
+   "creasing",
+   "makeup application"
+  ]
+ },
+ {
+  "slug": "hair-oiling-does-it-work-and-how-to-do-it",
+  "title": "Hair Oiling: Does It Work and How to Do It",
+  "category": "beauty",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Hair oiling is a centuries-old routine that is popular again. Find out what oils can and cannot do for your hair and scalp, and how to use them without a greasy mess.",
+  "tags": [
+   "hair oiling",
+   "scalp care",
+   "coconut oil",
+   "hair health",
+   "haircare"
+  ]
+ },
+ {
+  "slug": "how-to-spot-ai-generated-images",
+  "title": "How to Spot AI-Generated Images",
+  "category": "technology",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Synthetic images are getting harder to tell from photos. Learn the visual clues, the verification steps and the tools that help you judge whether a picture is real.",
+  "tags": [
+   "AI images",
+   "deepfakes",
+   "media literacy",
+   "image verification",
+   "misinformation"
+  ]
+ },
+ {
+  "slug": "how-to-speed-up-a-slow-computer",
+  "title": "How to Speed Up a Slow Computer",
+  "category": "technology",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "A sluggish computer is often fixable without buying a new one. Work through these practical checks, from startup programs and storage to updates, malware and hardware upgrades.",
+  "tags": [
+   "slow computer",
+   "PC performance",
+   "startup programs",
+   "SSD",
+   "computer maintenance"
+  ]
+ },
+ {
+  "slug": "bluetooth-explained-pairing-range-and-battery",
+  "title": "Bluetooth Explained: Pairing, Range and Battery",
+  "category": "technology",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Bluetooth connects headphones, speakers, watches and more, yet it often behaves in confusing ways. Learn how it works, how to fix pairing problems and how to save battery.",
+  "tags": [
+   "Bluetooth",
+   "wireless",
+   "pairing",
+   "headphones",
+   "battery life"
+  ]
+ },
+ {
+  "slug": "football-set-pieces-corners-and-free-kicks-explained",
+  "title": "Football Set Pieces: Corners and Free Kicks Explained",
+  "category": "football",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "A large share of goals come from set pieces. See how corners and free kicks work, the main attacking and defensive routines and what coaches look for.",
+  "tags": [
+   "set pieces",
+   "corner kicks",
+   "free kicks",
+   "football tactics",
+   "football rules"
+  ]
+ },
+ {
+  "slug": "what-is-a-false-nine-and-how-modern-tactics-use-the-role",
+  "title": "What Is a False Nine? How Modern Tactics Use the Role",
+  "category": "football",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "The false nine is a striker who drops deep instead of staying up front. Understand where the idea came from, what it does to defenses and how teams use it today.",
+  "tags": [
+   "false nine",
+   "football tactics",
+   "striker",
+   "formations",
+   "playmaking"
+  ]
+ },
+ {
   "slug": "hearing-health-protecting-your-ears-every-day",
   "title": "Hearing Health: Protecting Your Ears Every Day",
   "category": "health",
