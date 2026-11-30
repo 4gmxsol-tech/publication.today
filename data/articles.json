@@ -1,5 +1,405 @@
 [
  {
+  "slug": "hearing-health-protecting-your-ears-every-day",
+  "title": "Hearing Health: Protecting Your Ears Every Day",
+  "category": "health",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Hearing loss from noise is permanent but largely preventable. Learn safe listening levels, how to use headphones sensibly and the signs that deserve a hearing test.",
+  "tags": [
+   "hearing health",
+   "noise-induced hearing loss",
+   "headphones",
+   "ear protection",
+   "hearing test"
+  ]
+ },
+ {
+  "slug": "dehydration-signs-and-what-to-do",
+  "title": "Dehydration: Signs to Watch For and What to Do",
+  "category": "health",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Thirst is only one clue. Learn the early and serious signs of dehydration, who is most at risk and how to rehydrate safely at home.",
+  "tags": [
+   "dehydration",
+   "signs of dehydration",
+   "rehydration",
+   "fluids",
+   "hydration"
+  ]
+ },
+ {
+  "slug": "back-pain-when-to-rest-and-when-to-move",
+  "title": "Back Pain: When to Rest and When to Keep Moving",
+  "category": "health",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Most back pain improves within weeks and staying gently active usually helps. Learn what to do at home, what to avoid and the red flags that need a doctor.",
+  "tags": [
+   "back pain",
+   "lower back pain",
+   "back pain relief",
+   "staying active",
+   "red flags"
+  ]
+ },
+ {
+  "slug": "how-to-sleep-better-when-you-are-stressed",
+  "title": "How to Sleep Better When You Are Stressed",
+  "category": "health",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Stress and poor sleep feed each other. Practical, evidence-based steps to calm a racing mind at night and protect your rest during busy or worrying weeks.",
+  "tags": [
+   "sleep and stress",
+   "insomnia tips",
+   "racing thoughts at night",
+   "sleep hygiene",
+   "relaxation"
+  ]
+ },
+ {
+  "slug": "cycling-for-fitness-a-beginners-guide",
+  "title": "Cycling for Fitness: A Beginner's Guide",
+  "category": "fitness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Cycling is easy on the joints and great for the heart. How to choose a bike, set it up, ride safely and build from short rides to longer ones.",
+  "tags": [
+   "cycling",
+   "beginner cycling",
+   "cycling for fitness",
+   "bike setup",
+   "low impact cardio"
+  ]
+ },
+ {
+  "slug": "jump-rope-workouts-for-beginners",
+  "title": "Jump Rope Workouts for Beginners",
+  "category": "fitness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "A skipping rope is cheap, portable and an efficient cardio tool. Learn technique, how to start gently and three simple beginner sessions.",
+  "tags": [
+   "jump rope",
+   "skipping",
+   "beginner jump rope workout",
+   "home cardio",
+   "coordination"
+  ]
+ },
+ {
+  "slug": "yoga-for-beginners-poses-and-a-first-routine",
+  "title": "Yoga for Beginners: Key Poses and a First Routine",
+  "category": "fitness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "New to yoga? Learn what to expect, which basic poses to start with and a gentle 15-minute routine that builds flexibility, balance and calm.",
+  "tags": [
+   "yoga for beginners",
+   "basic yoga poses",
+   "yoga routine",
+   "flexibility",
+   "balance"
+  ]
+ },
+ {
+  "slug": "double-cleansing-do-you-need-it",
+  "title": "Double Cleansing: Do You Actually Need It?",
+  "category": "skincare",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Double cleansing pairs an oil-based cleanser with a water-based one. Find out who benefits, who can skip it and how to do it without irritating your skin.",
+  "tags": [
+   "double cleansing",
+   "oil cleanser",
+   "face wash",
+   "makeup removal",
+   "skincare routine"
+  ]
+ },
+ {
+  "slug": "how-to-care-for-dry-hands-in-cold-weather",
+  "title": "How to Care for Dry, Cracked Hands in Cold Weather",
+  "category": "skincare",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Frequent washing and winter air leave hands rough and cracked. A practical routine for soap, creams, gloves and when to see a doctor.",
+  "tags": [
+   "dry hands",
+   "cracked hands",
+   "hand cream",
+   "winter skin care",
+   "hand washing"
+  ]
+ },
+ {
+  "slug": "dark-circles-causes-and-what-actually-helps",
+  "title": "Dark Circles: Causes and What Actually Helps",
+  "category": "skincare",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Dark circles come from genetics, sleep, allergies and thin skin. Learn the main types, what works and which popular fixes are not worth the money.",
+  "tags": [
+   "dark circles",
+   "under eye circles",
+   "eye cream",
+   "puffiness",
+   "skin care for eyes"
+  ]
+ },
+ {
+  "slug": "how-to-plan-a-week-of-meals-without-stress",
+  "title": "How to Plan a Week of Meals Without the Stress",
+  "category": "nutrition",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "A simple, flexible way to plan weekly meals, shop once and waste less food. Includes a template, budget tips and ideas for busy nights.",
+  "tags": [
+   "meal planning",
+   "weekly meal plan",
+   "grocery list",
+   "healthy eating on a budget",
+   "reduce food waste"
+  ]
+ },
+ {
+  "slug": "whole-grains-explained-what-counts-and-why",
+  "title": "Whole Grains Explained: What Counts and Why They Matter",
+  "category": "nutrition",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "What makes a grain whole, how to spot real whole grain foods on labels and easy ways to eat more of them without giving up taste.",
+  "tags": [
+   "whole grains",
+   "whole grain bread",
+   "fiber",
+   "food labels",
+   "healthy carbohydrates"
+  ]
+ },
+ {
+  "slug": "how-to-cook-eggs-six-ways",
+  "title": "How to Cook Eggs Six Ways",
+  "category": "nutrition",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Boiled, scrambled, fried, poached, baked and omelet: simple timing, heat and technique tips to cook eggs the way you like them every time.",
+  "tags": [
+   "how to cook eggs",
+   "boiled eggs",
+   "scrambled eggs",
+   "poached eggs",
+   "egg recipes"
+  ]
+ },
+ {
+  "slug": "calcium-sources-beyond-dairy",
+  "title": "Calcium Sources Beyond Dairy",
+  "category": "nutrition",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Dairy is not the only way to get calcium. Plant foods, fish and fortified products that help you meet your needs, plus tips for better absorption.",
+  "tags": [
+   "calcium",
+   "dairy-free calcium",
+   "bone health",
+   "plant-based calcium",
+   "vitamin D"
+  ]
+ },
+ {
+  "slug": "how-to-single-task-and-focus-in-a-distracted-world",
+  "title": "How to Single-Task and Focus in a Distracted World",
+  "category": "wellness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Multitasking drains attention and quality. Practical ways to work on one thing at a time, tame notifications and build lasting focus.",
+  "tags": [
+   "focus",
+   "single-tasking",
+   "deep work",
+   "distraction",
+   "attention"
+  ]
+ },
+ {
+  "slug": "how-to-say-no-without-guilt",
+  "title": "How to Say No Without Guilt",
+  "category": "wellness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Overcommitting wears you down. Learn why saying no feels hard, simple phrases that stay kind and how to protect your time and energy.",
+  "tags": [
+   "saying no",
+   "boundaries",
+   "people pleasing",
+   "time management",
+   "stress relief"
+  ]
+ },
+ {
+  "slug": "how-to-stop-doomscrolling-before-bed",
+  "title": "How to Stop Doomscrolling Before Bed",
+  "category": "wellness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Late-night scrolling keeps the mind wired and cuts sleep. Why it happens and a realistic plan to replace it with a calmer night routine.",
+  "tags": [
+   "doomscrolling",
+   "phone before bed",
+   "screen time",
+   "sleep",
+   "digital wellbeing"
+  ]
+ },
+ {
+  "slug": "how-to-make-friends-as-an-adult",
+  "title": "How to Make Friends as an Adult",
+  "category": "wellness",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Friendship gets harder after school. Why it is tricky and practical steps for meeting people, building connection and turning acquaintances into friends.",
+  "tags": [
+   "making friends",
+   "adult friendships",
+   "loneliness",
+   "social connection",
+   "community"
+  ]
+ },
+ {
+  "slug": "how-to-shape-and-groom-eyebrows-at-home",
+  "title": "How to Shape and Groom Your Eyebrows at Home",
+  "category": "beauty",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "A simple guide to finding your natural brow shape, tidying stray hairs safely and filling sparse areas for a soft, balanced look.",
+  "tags": [
+   "eyebrow shaping",
+   "eyebrow grooming",
+   "brow pencil",
+   "tweezing",
+   "natural brows"
+  ]
+ },
+ {
+  "slug": "dry-shampoo-how-to-use-it-without-damaging-your-hair",
+  "title": "Dry Shampoo: How to Use It Without Damaging Your Hair",
+  "category": "beauty",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Dry shampoo can stretch a blowout, but overuse irritates the scalp. Learn how it works, how to apply it and when to wash instead.",
+  "tags": [
+   "dry shampoo",
+   "oily hair",
+   "scalp care",
+   "hair washing",
+   "haircare tips"
+  ]
+ },
+ {
+  "slug": "how-to-clean-your-laptop-and-keyboard-safely",
+  "title": "How to Clean Your Laptop and Keyboard Safely",
+  "category": "technology",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Dust, crumbs and fingerprints build up fast. A safe step-by-step method for cleaning the keyboard, screen, ports and vents without damaging your laptop.",
+  "tags": [
+   "clean laptop",
+   "clean keyboard",
+   "laptop maintenance",
+   "screen cleaning",
+   "computer care"
+  ]
+ },
+ {
+  "slug": "how-to-spot-fake-online-reviews",
+  "title": "How to Spot Fake Online Reviews",
+  "category": "technology",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Fake reviews can steer you toward poor products. Learn the warning signs, how to read ratings critically and where to find more trustworthy opinions.",
+  "tags": [
+   "fake reviews",
+   "online shopping",
+   "product reviews",
+   "consumer tips",
+   "scam awareness"
+  ]
+ },
+ {
+  "slug": "cloud-storage-explained-how-to-use-it-wisely",
+  "title": "Cloud Storage Explained: How to Use It Wisely",
+  "category": "technology",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "What cloud storage is, how syncing differs from backup, how to stay private and secure and how to pick a plan that fits your needs.",
+  "tags": [
+   "cloud storage",
+   "cloud backup",
+   "file sync",
+   "online storage",
+   "data security"
+  ]
+ },
+ {
+  "slug": "how-promotion-and-relegation-work-in-football",
+  "title": "How Promotion and Relegation Work in Football",
+  "category": "football",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "Football leagues are linked by a ladder. How teams move up and down, how playoffs work and why the system shapes every season.",
+  "tags": [
+   "promotion and relegation",
+   "football leagues",
+   "playoffs",
+   "football league system",
+   "relegation battle"
+  ]
+ },
+ {
+  "slug": "football-fouls-and-cards-explained",
+  "title": "Football Fouls and Cards Explained",
+  "category": "football",
+  "date": "November 30, 2026",
+  "lastmod": "2026-11-30",
+  "readTime": "6 min read",
+  "excerpt": "What counts as a foul, when a referee shows a yellow or red card, how free kicks and penalties are awarded and what advantage means.",
+  "tags": [
+   "football fouls",
+   "yellow card",
+   "red card",
+   "free kick",
+   "football rules"
+  ]
+ },
+ {
   "slug": "blood-sugar-and-energy-crashes-explained",
   "title": "Blood Sugar and Energy Crashes, Explained",
   "category": "health",
