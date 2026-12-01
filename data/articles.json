@@ -1,5 +1,197 @@
 [
  {
+  "slug": "normal-body-temperature-what-is-normal-and-when-its-a-fever",
+  "title": "Normal Body Temperature: What Is Normal and When Is It a Fever?",
+  "category": "health",
+  "date": "December 1, 2026",
+  "lastmod": "2026-12-01",
+  "readTime": "6 min read",
+  "excerpt": "The famous 98.6°F (37°C) is an average, not a rule. What counts as normal, where a fever starts, how readings differ by thermometer, and when to call a doctor.",
+  "tags": [
+   "normal body temperature",
+   "fever temperature",
+   "98.6",
+   "how to take temperature",
+   "when to see a doctor"
+  ]
+ },
+ {
+  "slug": "how-long-does-a-cold-last-day-by-day-timeline",
+  "title": "How Long Does a Cold Last? A Day-by-Day Timeline",
+  "category": "health",
+  "date": "December 1, 2026",
+  "lastmod": "2026-12-01",
+  "readTime": "6 min read",
+  "excerpt": "Most colds clear in 7 to 10 days, but the cough can hang around for weeks. A day-by-day guide to what to expect, how long you are contagious and when to see a doctor.",
+  "tags": [
+   "how long does a cold last",
+   "cold symptoms timeline",
+   "common cold",
+   "cough after cold",
+   "contagious"
+  ]
+ },
+ {
+  "slug": "how-many-steps-a-day-do-you-really-need",
+  "title": "How Many Steps a Day Do You Really Need?",
+  "category": "fitness",
+  "date": "December 1, 2026",
+  "lastmod": "2026-12-01",
+  "readTime": "6 min read",
+  "excerpt": "The 10,000-step target began as a marketing slogan. What large studies show about the number of steps linked to better health, and how to add more without a gym.",
+  "tags": [
+   "how many steps a day",
+   "10000 steps",
+   "daily step goal",
+   "walking for health",
+   "step count research"
+  ]
+ },
+ {
+  "slug": "how-to-squat-correctly-form-depth-and-common-mistakes",
+  "title": "How to Squat Correctly: Form, Depth and Common Mistakes",
+  "category": "fitness",
+  "date": "December 1, 2026",
+  "lastmod": "2026-12-01",
+  "readTime": "7 min read",
+  "excerpt": "A step-by-step guide to a safe bodyweight squat, how deep to go, the mistakes that cause pain, and simple progressions for beginners.",
+  "tags": [
+   "how to squat",
+   "squat form",
+   "squat depth",
+   "bodyweight squat",
+   "squat mistakes"
+  ]
+ },
+ {
+  "slug": "how-to-treat-sunburn-fast-relief-and-what-to-avoid",
+  "title": "How to Treat Sunburn: Fast Relief and What to Avoid",
+  "category": "skincare",
+  "date": "December 1, 2026",
+  "lastmod": "2026-12-01",
+  "readTime": "6 min read",
+  "excerpt": "Cool the skin, moisturize, drink water and stay out of the sun. A practical guide to sunburn relief, how long it lasts, and the warning signs that need medical care.",
+  "tags": [
+   "how to treat sunburn",
+   "sunburn relief",
+   "aloe vera",
+   "sunburn peeling",
+   "sun protection"
+  ]
+ },
+ {
+  "slug": "potassium-rich-foods-how-much-you-need-and-who-should-be-careful",
+  "title": "Potassium: Rich Foods, How Much You Need and Who Should Be Careful",
+  "category": "nutrition",
+  "date": "December 1, 2026",
+  "lastmod": "2026-12-01",
+  "readTime": "6 min read",
+  "excerpt": "Most adults fall short on potassium. The daily targets, the best food sources, how it helps blood pressure, and the people who need to check with a doctor first.",
+  "tags": [
+   "potassium rich foods",
+   "how much potassium per day",
+   "potassium and blood pressure",
+   "hyperkalemia",
+   "DASH diet"
+  ]
+ },
+ {
+  "slug": "how-long-does-it-take-to-form-a-habit-what-the-research-says",
+  "title": "How Long Does It Take to Form a Habit? What the Research Says",
+  "category": "wellness",
+  "date": "December 1, 2026",
+  "lastmod": "2026-12-01",
+  "readTime": "6 min read",
+  "excerpt": "Forget the 21-day myth. A study from University College London found it took a median of 66 days, with a huge range. What that means for building habits that stick.",
+  "tags": [
+   "how long to form a habit",
+   "66 days habit",
+   "21 day habit myth",
+   "habit formation research",
+   "automaticity"
+  ]
+ },
+ {
+  "slug": "makeup-and-skincare-shelf-life-when-to-throw-things-away",
+  "title": "Makeup and Skincare Shelf Life: When to Throw Things Away",
+  "category": "beauty",
+  "date": "December 1, 2026",
+  "lastmod": "2026-12-01",
+  "readTime": "5 min read",
+  "excerpt": "Mascara every three months, sponges washed weekly, and the little open-jar symbol explained. A practical guide to how long beauty products last and the signs they have gone off.",
+  "tags": [
+   "makeup shelf life",
+   "how often to replace mascara",
+   "period after opening",
+   "skincare expiration",
+   "beauty hygiene"
+  ]
+ },
+ {
+  "slug": "what-is-a-vpn-and-do-you-actually-need-one",
+  "title": "What Is a VPN and Do You Actually Need One?",
+  "category": "technology",
+  "date": "December 1, 2026",
+  "lastmod": "2026-12-01",
+  "readTime": "7 min read",
+  "excerpt": "A VPN encrypts your connection and hides your IP address from websites, but it is not a privacy cure-all. What it does, what it does not, and when it is worth using.",
+  "tags": [
+   "what is a VPN",
+   "do I need a VPN",
+   "VPN privacy",
+   "VPN public wifi",
+   "free VPN risks"
+  ]
+ },
+ {
+  "slug": "how-gps-works-satellites-signals-and-accuracy",
+  "title": "How GPS Works: Satellites, Signals and Accuracy",
+  "category": "technology",
+  "date": "December 1, 2026",
+  "lastmod": "2026-12-01",
+  "readTime": "6 min read",
+  "excerpt": "About 31 satellites, four signals and a lot of precise timing. How your phone finds its location, how accurate it is, why it struggles between tall buildings, and what GPS does not do.",
+  "tags": [
+   "how GPS works",
+   "GPS satellites",
+   "GPS accuracy",
+   "GNSS",
+   "trilateration"
+  ]
+ },
+ {
+  "slug": "football-pitch-size-and-markings-explained",
+  "title": "Football Pitch Size and Markings Explained",
+  "category": "football",
+  "date": "December 1, 2026",
+  "lastmod": "2026-12-01",
+  "readTime": "6 min read",
+  "excerpt": "How big is a football pitch? The official limits, the 105 by 68 metre standard, the penalty area, goal size and what every line on the pitch means.",
+  "tags": [
+   "football pitch size",
+   "football pitch dimensions",
+   "football pitch markings",
+   "penalty area size",
+   "laws of the game"
+  ]
+ },
+ {
+  "slug": "football-substitution-rules-how-many-subs-and-when",
+  "title": "Football Substitution Rules: How Many Subs and When",
+  "category": "football",
+  "date": "December 1, 2026",
+  "lastmod": "2026-12-01",
+  "readTime": "6 min read",
+  "excerpt": "How many substitutes can a team use? Five substitutions in three windows, concussion subs, extra time and how a substitution actually works.",
+  "tags": [
+   "football substitution rules",
+   "how many substitutes",
+   "five substitutions rule",
+   "concussion substitutes",
+   "laws of the game"
+  ]
+ },
+ {
   "slug": "headaches-common-types-and-when-to-see-a-doctor",
   "title": "Headaches: Common Types and When to See a Doctor",
   "category": "health",
