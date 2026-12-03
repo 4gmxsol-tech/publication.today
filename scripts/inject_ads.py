@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ensure every Publication Today article loads its consent-gated ad controller."""
+"""Ensure every Publication Today article loads its ad controller."""
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -10,7 +10,7 @@ def inject_ads(root=ROOT):
     root = Path(root)
     controller = root / "assets" / "js" / "adsterra-ads.js"
     if not controller.is_file():
-        raise ValueError("Consent controller is missing: assets/js/adsterra-ads.js")
+        raise ValueError("Ad controller is missing: assets/js/adsterra-ads.js")
 
     pages = sorted(page for page in (root / "articles").glob("*.html") if page.name.lower() != "index.html")
     injected = 0
@@ -33,4 +33,4 @@ def inject_ads(root=ROOT):
 
 if __name__ == "__main__":
     added, total = inject_ads()
-    print(f"Consent-gated Adsterra controller verified on {total} article pages; {added} newly injected.")
+    print(f"Adsterra controller verified on {total} article pages; {added} newly injected.")
