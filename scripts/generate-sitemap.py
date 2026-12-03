@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
-"""Generate the canonical XML sitemap for Publication.today.
+"""Rebuild sitemap.xml for Publication.today from the pages on disk.
 
-Article page URLs come from data/articles.json. The script checks that each
-listed HTML page exists and writes only canonical, same-domain URLs.
+Every indexable page is listed once with its canonical URL. lastmod is the date
+of the last git commit that changed that page (falls back to no lastmod). Pages
+that are not indexable landing pages (404, the article template, the generic
+section.html that serves ?category= variants, index.html which is the root URL)
+are left out.
 """
 from __future__ import annotations
 
-import json
 import pathlib
-from datetime import datetime
+import re
+import subprocess
 import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -16,67 +19,74 @@ BASE = "https://publication.today"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 
-# Keep lastmod aligned with the latest substantive content commit for core pages.
-# Update these dates whenever the corresponding page content changes.
-CORE_PAGES = [
-    ("", "1.0", "2026-11-26"),
-    ("section-fitness.html", "0.8", "2026-11-21"),
-    ("section-health.html", "0.8", ""),
-    ("section-skincare.html", "0.8", ""),
-    ("section-nutrition.html", "0.8", "2026-11-17"),
-    ("section-wellness.html", "0.8", "2026-11-26"),
-    ("section-beauty.html", "0.8", ""),
-    ("section-football.html", "0.8", "2026-11-26"),
-    ("section-technology.html", "0.8", "2026-11-21"),
-    ("privacy.html", "0.3", ""),
-    ("2027-goals-planner.html", "0.8", "2026-11-24"),
+CORE = [
+    ("", "index.html", "1.0"),
+    ("section-fitness.html", "section-fitness.html", "0.8"),
+    ("section-health.html", "section-health.html", "0.8"),
+    ("section-skincare.html", "section-skincare.html", "0.8"),
+    ("section-nutrition.html", "section-nutrition.html", "0.8"),
+    ("section-wellness.html", "section-wellness.html", "0.8"),
+    ("section-beauty.html", "section-beauty.html", "0.8"),
+    ("section-football.html", "section-football.html", "0.8"),
+    ("section-technology.html", "section-technology.html", "0.8"),
+    ("shop.html", "shop.html", "0.5"),
+    ("2027-goals-planner.html", "2027-goals-planner.html", "0.8"),
+    ("privacy.html", "privacy.html", "0.3"),
 ]
 
 
-def lastmod_for(item: dict) -> str:
-    explicit = item.get("lastmod", "")
-    if explicit:
-        try:
-            return datetime.strptime(explicit, "%Y-%m-%d").date().isoformat()
-        except (TypeError, ValueError) as exc:
-            raise SystemExit(
-                f"Invalid explicit lastmod for {item.get('slug', 'unknown')}: {explicit}"
-            ) from exc
+def _is_shallow() -> bool:
+    out = subprocess.run(["git", "rev-parse", "--is-shallow-repository"],
+                         cwd=ROOT, capture_output=True, text=True, check=False).stdout.strip()
+    return out == "true"
 
-    value = item.get("date", "")
+
+def _existing_lastmods() -> dict:
+    # In a shallow checkout (CI) git history is missing, so keep the lastmod
+    # already recorded in sitemap.xml instead of inventing a different one.
     try:
-        return datetime.strptime(value, "%B %d, %Y").date().isoformat()
-    except (TypeError, ValueError):
-        # Broad dates such as "October 2026" don't provide a precise modified date.
-        return ""
+        tree = ET.parse(ROOT / "sitemap.xml")
+    except (OSError, ET.ParseError):
+        return {}
+    ns = {"s": NS}
+    return {u.findtext("s:loc", "", ns): u.findtext("s:lastmod", "", ns)
+            for u in tree.getroot().findall("s:url", ns)}
+
+
+SHALLOW = _is_shallow()
+OLD_LASTMODS = _existing_lastmods() if SHALLOW else {}
+
+
+def git_lastmod(path: pathlib.Path, url: str = "") -> str:
+    if SHALLOW:
+        return OLD_LASTMODS.get(url, "")
+    out = subprocess.run(
+        ["git", "log", "-1", "--format=%cs", "--", str(path.relative_to(ROOT))],
+        cwd=ROOT, capture_output=True, text=True, check=False,
+    ).stdout.strip()
+    return out if re.fullmatch(r"\d{4}-\d{2}-\d{2}", out) else ""
+
+
+def canonical_ok(path: pathlib.Path, url: str) -> bool:
+    match = re.search(r'<link rel="canonical" href="([^"]*)"', path.read_text(encoding="utf-8"))
+    return bool(match) and match.group(1) == url
 
 
 def main() -> None:
-    feed = json.loads((ROOT / "data" / "articles.json").read_text(encoding="utf-8"))
-    slugs = [item.get("slug", "") for item in feed]
-    if not all(slugs):
-        raise SystemExit("Every article must have a non-empty slug.")
-    if len(slugs) != len(set(slugs)):
-        raise SystemExit("Duplicate article slugs found in data/articles.json.")
-
     entries: list[tuple[str, str, str]] = []
-    for relative, priority, lastmod in CORE_PAGES:
-        target = ROOT / (relative or "index.html")
+    for relative, source, priority in CORE:
+        target = ROOT / source
         if not target.is_file():
-            raise SystemExit(f"Core page is missing: {target.relative_to(ROOT)}")
-        if lastmod:
-            try:
-                lastmod = datetime.strptime(lastmod, "%Y-%m-%d").date().isoformat()
-            except (TypeError, ValueError) as exc:
-                page_name = relative or "index.html"
-                raise SystemExit(f"Invalid core-page lastmod for {page_name}: {lastmod}") from exc
-        entries.append((f"{BASE}/" if not relative else f"{BASE}/{relative}", lastmod, priority))
+            raise SystemExit(f"Core page is missing: {source}")
+        entries.append((f"{BASE}/{relative}", git_lastmod(target, f"{BASE}/{relative}"), priority))
 
-    for item in feed:
-        relative = pathlib.Path("articles") / f"{item['slug']}.html"
-        if not (ROOT / relative).is_file():
-            raise SystemExit(f"Article feed item has no static page: {relative}")
-        entries.append((f"{BASE}/{relative.as_posix()}", lastmod_for(item), "0.7"))
+    for page in sorted((ROOT / "articles").glob("*.html")):
+        url = f"{BASE}/articles/{page.name}"
+        if page.name.startswith("."):
+            continue
+        if not canonical_ok(page, url):
+            raise SystemExit(f"Canonical tag does not match URL: {page.name}")
+        entries.append((url, git_lastmod(page, url), "0.7"))
 
     locs = [entry[0] for entry in entries]
     if len(locs) != len(set(locs)):
@@ -91,12 +101,10 @@ def main() -> None:
         ET.SubElement(node, f"{{{NS}}}priority").text = priority
 
     ET.indent(urlset, space="  ")
-    ET.ElementTree(urlset).write(
-        ROOT / "sitemap.xml", encoding="utf-8", xml_declaration=True
-    )
+    ET.ElementTree(urlset).write(ROOT / "sitemap.xml", encoding="utf-8", xml_declaration=True)
     with open(ROOT / "sitemap.xml", "a", encoding="utf-8") as handle:
         handle.write("\n")
-    print(f"Generated sitemap.xml with {len(entries)} URLs ({len(feed)} articles).")
+    print(f"Generated sitemap.xml with {len(entries)} URLs.")
 
 
 if __name__ == "__main__":
