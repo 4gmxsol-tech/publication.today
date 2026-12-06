@@ -111,6 +111,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/alt-text-for-images-how-to-write-useful-descriptions.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/arsenal-vs-borussia-dortmund-champions-league-matchday-5-preview-november-24-2026.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
@@ -311,6 +315,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/css-box-model-margin-border-padding-content-explained.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/css-selectors-class-id-and-attribute-explained.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/css-specificity-cascade-inheritance-explained.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/cycling-for-fitness-a-beginners-guide.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
@@ -458,6 +474,10 @@
   <url>
     <loc>https://publication.today/articles/file-extensions-explained-what-jpg-docx-zip-and-mp4-mean.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/flexbox-vs-grid-which-css-layout-to-use.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1106,6 +1126,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/html-form-labels-placeholder-and-accessible-inputs.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/html-semantic-elements-article-section-and-main-explained.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/http-caching-etag-cache-control-explained.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/http-status-codes-explained-200-301-404-500-and-more.html</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
@@ -1156,6 +1188,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/json-vs-csv-which-data-format-to-use.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/julian-vs-gregorian-calendar-why-the-dates-differ.html</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
@@ -1188,6 +1224,10 @@
   <url>
     <loc>https://publication.today/articles/lip-care-why-lips-get-chapped-and-what-helps.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/localstorage-vs-sessionstorage-browser-data-explained.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1423,6 +1463,14 @@
   <url>
     <loc>https://publication.today/articles/resistance-band-workouts-for-beginners.html</loc>
     <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/responsive-images-srcset-sizes-and-picture-explained.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/responsive-web-design-media-queries-and-fluid-layouts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
