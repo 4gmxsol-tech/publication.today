@@ -161,6 +161,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/binary-and-hexadecimal-explained-how-computers-count.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/blood-sugar-and-energy-crashes-explained.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
@@ -448,6 +453,11 @@
   <url>
     <loc>https://publication.today/articles/fiber-foods-and-digestion.html</loc>
     <lastmod>2026-10-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/file-extensions-explained-what-jpg-docx-zip-and-mp4-mean.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1096,6 +1106,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/http-status-codes-explained-200-301-404-500-and-more.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/hyaluronic-acid-what-it-does-how-to-use.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
@@ -1138,6 +1153,11 @@
   <url>
     <loc>https://publication.today/articles/jpg-vs-png-vs-webp-vs-gif-which-image-format-to-use.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/julian-vs-gregorian-calendar-why-the-dates-differ.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1208,6 +1228,11 @@
   <url>
     <loc>https://publication.today/articles/mesh-wi-fi-vs-range-extender-which-one-fixes-dead-zones.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/metric-vs-imperial-units-conversion-table-and-history.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1298,6 +1323,11 @@
   <url>
     <loc>https://publication.today/articles/overnight-oats-basic-recipe-and-variations.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/parts-of-a-url-how-to-read-a-web-address.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1496,6 +1526,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/solstices-and-equinoxes-explained-why-we-have-seasons.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/sore-throat-home-remedies-what-helps-and-when-to-see-a-doctor.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
@@ -1571,6 +1606,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/time-zones-explained-utc-gmt-and-how-offsets-work.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/track-fitness-progress-without-a-scale.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
@@ -1593,6 +1633,11 @@
   <url>
     <loc>https://publication.today/articles/understanding-sunscreen-labels.html</loc>
     <lastmod>2026-10-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/unicode-and-utf-8-explained-why-text-turns-into-strange-symbols.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1691,6 +1736,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-pdf-and-when-to-use-it-instead-of-word.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-a-vpn-and-do-you-actually-need-one.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
@@ -1701,8 +1751,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-an-api-explained-with-everyday-examples.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-an-ip-address-ipv4-ipv6-public-and-private-explained.html</loc>
     <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-cloud-computing-saas-paas-and-iaas-explained.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
