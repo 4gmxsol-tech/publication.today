@@ -1,5 +1,197 @@
 [
   {
+    "slug": "html-button-vs-link-choose-correct-element",
+    "title": "HTML Button vs Link: Choose the Right Element for the Action",
+    "category": "technology",
+    "date": "December 7, 2026",
+    "lastmod": "2026-12-07",
+    "readTime": "6 min read",
+    "excerpt": "Use a link to navigate to a destination and a button to trigger an action on the current page. The distinction improves keyboard behavior, semantics and expectations for users.",
+    "tags": [
+      "HTML button vs link",
+      "anchor element",
+      "button element",
+      "semantic HTML",
+      "web accessibility"
+    ]
+  },
+  {
+    "slug": "html-time-datetime-machine-readable-dates",
+    "title": "The HTML time Element: Make Dates and Times Machine-Readable",
+    "category": "technology",
+    "date": "December 7, 2026",
+    "lastmod": "2026-12-07",
+    "readTime": "6 min read",
+    "excerpt": "The time element marks a human-readable date or time and can provide a machine-readable datetime value. Learn which values are valid and when a plain span is more accurate.",
+    "tags": [
+      "HTML time element",
+      "datetime attribute",
+      "machine-readable dates",
+      "semantic HTML",
+      "time markup"
+    ]
+  },
+  {
+    "slug": "html-picture-srcset-responsive-images-guide",
+    "title": "The HTML picture Element: Choose Responsive Images by Context",
+    "category": "technology",
+    "date": "December 7, 2026",
+    "lastmod": "2026-12-07",
+    "readTime": "7 min read",
+    "excerpt": "The picture element lets a browser choose among image sources using source conditions such as media or type, with an img element as the fallback. Learn when it helps and how it differs from srcset and sizes.",
+    "tags": [
+      "HTML picture element",
+      "responsive images",
+      "srcset and sizes",
+      "art direction",
+      "web performance"
+    ]
+  },
+  {
+    "slug": "fetch-api-javascript-http-requests-response-handling",
+    "title": "The Fetch API: Make HTTP Requests and Check Responses",
+    "category": "technology",
+    "date": "December 7, 2026",
+    "lastmod": "2026-12-07",
+    "readTime": "7 min read",
+    "excerpt": "The Fetch API makes requests from JavaScript and returns a promise that resolves to a Response. Learn why you must check response.ok, handle errors and read the body in the expected format.",
+    "tags": [
+      "Fetch API",
+      "JavaScript fetch",
+      "HTTP requests",
+      "response.ok",
+      "web APIs"
+    ]
+  },
+  {
+    "slug": "urlsearchparams-query-string-javascript-guide",
+    "title": "URLSearchParams: Read and Build Query Strings in JavaScript",
+    "category": "technology",
+    "date": "December 7, 2026",
+    "lastmod": "2026-12-07",
+    "readTime": "6 min read",
+    "excerpt": "URLSearchParams provides methods for working with URL query parameters without splitting strings by hand. Learn how to read repeated keys, set values and combine it safely with a URL.",
+    "tags": [
+      "URLSearchParams",
+      "JavaScript query strings",
+      "URL API",
+      "query parameters",
+      "web development"
+    ]
+  },
+  {
+    "slug": "javascript-script-async-defer-module-explained",
+    "title": "async, defer and type=module: How HTML Scripts Load",
+    "category": "technology",
+    "date": "December 7, 2026",
+    "lastmod": "2026-12-07",
+    "readTime": "7 min read",
+    "excerpt": "Classic external scripts can use async or defer to change when they execute relative to HTML parsing. Module scripts have different defaults, so choose the attribute that matches the dependencies and order your page needs.",
+    "tags": [
+      "async defer scripts",
+      "script type module",
+      "HTML script loading",
+      "JavaScript execution order",
+      "web performance"
+    ]
+  },
+  {
+    "slug": "html-dialog-element-modal-accessible-guide",
+    "title": "The HTML dialog Element: A Practical Guide to Modal Dialogs",
+    "category": "technology",
+    "date": "December 7, 2026",
+    "lastmod": "2026-12-07",
+    "readTime": "7 min read",
+    "excerpt": "The native dialog element provides a browser-managed dialog, and showModal() opens it modally. Learn how to label it, close it intentionally and restore a useful focus path.",
+    "tags": [
+      "HTML dialog element",
+      "showModal",
+      "modal dialog HTML",
+      "accessible dialogs",
+      "JavaScript dialog"
+    ]
+  },
+  {
+    "slug": "html-details-summary-disclosure-widget-guide",
+    "title": "HTML details and summary: Build a Native Disclosure Widget",
+    "category": "technology",
+    "date": "December 7, 2026",
+    "lastmod": "2026-12-07",
+    "readTime": "6 min read",
+    "excerpt": "The details and summary elements create a native disclosure widget that users can open and close. Learn the required markup, accessible labeling and when an accordion needs additional behavior.",
+    "tags": [
+      "HTML details element",
+      "HTML summary element",
+      "disclosure widget",
+      "native HTML accordion",
+      "accessible HTML"
+    ]
+  },
+  {
+    "slug": "prefers-reduced-motion-css-accessible-animation",
+    "title": "prefers-reduced-motion: How to Respect Motion Preferences in CSS",
+    "category": "technology",
+    "date": "December 7, 2026",
+    "lastmod": "2026-12-07",
+    "readTime": "6 min read",
+    "excerpt": "The prefers-reduced-motion media feature lets a page adapt when a user asks the operating system for less motion. Learn how to reduce nonessential animation while preserving useful state changes.",
+    "tags": [
+      "prefers-reduced-motion",
+      "reduced motion CSS",
+      "accessible animation",
+      "CSS media queries",
+      "web accessibility"
+    ]
+  },
+  {
+    "slug": "focus-visible-keyboard-focus-styles-explained",
+    "title": "CSS :focus-visible: Clear Keyboard Focus Without Guesswork",
+    "category": "technology",
+    "date": "December 7, 2026",
+    "lastmod": "2026-12-07",
+    "readTime": "6 min read",
+    "excerpt": "The :focus-visible pseudo-class styles a focused control when the browser determines that a visible focus cue is useful. Learn how it differs from :focus and how to keep keyboard navigation clear.",
+    "tags": [
+      ":focus-visible",
+      "CSS focus styles",
+      "keyboard accessibility",
+      "focus indicator",
+      "web accessibility"
+    ]
+  },
+  {
+    "slug": "css-container-queries-responsive-components",
+    "title": "CSS Container Queries: Responsive Components Without Viewport Guesswork",
+    "category": "technology",
+    "date": "December 7, 2026",
+    "lastmod": "2026-12-07",
+    "readTime": "7 min read",
+    "excerpt": "Container size queries let a component respond to the space available to its container, rather than only to the viewport. Learn how to establish a query container and write a clear component rule.",
+    "tags": [
+      "CSS container queries",
+      "container-type",
+      "container-name",
+      "responsive components",
+      "CSS queries"
+    ]
+  },
+  {
+    "slug": "css-custom-properties-theme-tokens-explained",
+    "title": "CSS Custom Properties Explained: Theme Tokens and var()",
+    "category": "technology",
+    "date": "December 7, 2026",
+    "lastmod": "2026-12-07",
+    "readTime": "6 min read",
+    "excerpt": "CSS custom properties store reusable values that cascade through the document. Learn how var() resolves them, how inheritance works, and how to build maintainable theme tokens.",
+    "tags": [
+      "CSS custom properties",
+      "CSS variables",
+      "var() CSS",
+      "CSS theme tokens",
+      "CSS cascade"
+    ]
+  },
+  {
     "slug": "http-caching-etag-cache-control-explained",
     "title": "HTTP Caching Explained: Cache-Control, ETag and 304",
     "category": "technology",
