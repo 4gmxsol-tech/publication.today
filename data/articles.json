@@ -1,5 +1,173 @@
 [
   {
+    "slug": "http-status-codes-202-204-304-429-explained",
+    "title": "HTTP Status Codes 202, 204, 304 and 429 Explained",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "HTTP status codes describe how a server handled a request, and the code’s meaning depends on the request and response. Beyond familiar 200 and 404 results, 202 means accepted for later processing, 204 has no response content, 304 supports cache validation, and 429 indicates rate limiting.",
+    "tags": [
+      "HTTP status codes 202 204 304 429",
+      "web development",
+      "browser APIs"
+    ]
+  },
+  {
+    "slug": "content-security-policy-csp-header-guide",
+    "title": "Content Security Policy: Reduce Script Injection Risk",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "Content Security Policy (CSP) is a response-header policy that lets a site restrict where certain resources can load or execute. A carefully tested policy can reduce the impact of injection bugs, but it does not replace safe output handling, secure coding or other protections.",
+    "tags": [
+      "Content Security Policy CSP",
+      "web development",
+      "browser APIs"
+    ]
+  },
+  {
+    "slug": "http-redirects-301-302-307-308",
+    "title": "HTTP Redirects: When to Use 301, 302, 307 or 308",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "HTTP redirects tell a client that a resource is available at another URL, with status codes expressing whether the move is temporary or permanent and whether the request method is preserved. Choose the code that matches the intended change, especially when redirecting requests other than GET.",
+    "tags": [
+      "HTTP redirect status codes",
+      "web development",
+      "browser APIs"
+    ]
+  },
+  {
+    "slug": "cors-cross-origin-resource-sharing-explained",
+    "title": "CORS Explained: When Browsers Allow Cross-Origin Requests",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "Cross-Origin Resource Sharing (CORS) is a browser-enforced mechanism that uses HTTP response headers to control whether scripts can read cross-origin responses. The server must send the appropriate headers; changing client JavaScript or using a no-cors request does not grant access to the response body.",
+    "tags": [
+      "CORS cross-origin resource sharing",
+      "web development",
+      "browser APIs"
+    ]
+  },
+  {
+    "slug": "service-workers-offline-web-apps",
+    "title": "Service Workers: Cache Resources and Support Offline Pages",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "A service worker is a script that can intercept eligible requests for its scope and coordinate caching or offline behavior. It runs separately from a page, requires a secure context in normal deployment, and updates through a lifecycle that developers should test carefully.",
+    "tags": [
+      "service worker API offline caching",
+      "web development",
+      "browser APIs"
+    ]
+  },
+  {
+    "slug": "indexeddb-browser-database-transactions",
+    "title": "IndexedDB: Store Structured Data in the Browser",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "IndexedDB is an asynchronous, transactional browser database for structured data, including larger collections and blobs. It is suited to local app data that needs indexes and queries, while localStorage is simpler for small string values. Browser storage is still subject to origin boundaries and storage policies.",
+    "tags": [
+      "IndexedDB API browser storage",
+      "web development",
+      "browser APIs"
+    ]
+  },
+  {
+    "slug": "intersection-observer-lazy-loading-visibility",
+    "title": "IntersectionObserver: Detect Visibility Efficiently",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "IntersectionObserver asynchronously reports when a target intersects a root element or viewport. It can support lazy loading, scroll-aware UI and visibility-based work without repeatedly measuring every element in a scroll handler. Choose a sensible root and threshold, and unobserve targets when they no longer need tracking.",
+    "tags": [
+      "Intersection Observer API",
+      "web development",
+      "browser APIs"
+    ]
+  },
+  {
+    "slug": "resize-observer-respond-to-element-size",
+    "title": "ResizeObserver: Respond to an Element’s Size",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "ResizeObserver notifies JavaScript when an observed element’s box changes size, which is useful when a component must react to its own container rather than the whole window. Observe only the elements you need, update layout without creating resize feedback loops, and disconnect the observer when it is no longer needed.",
+    "tags": [
+      "ResizeObserver API",
+      "web development",
+      "browser APIs"
+    ]
+  },
+  {
+    "slug": "javascript-intl-datetimeformat-localized-dates",
+    "title": "Intl.DateTimeFormat: Format Dates for Locale and Time Zone",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "JavaScript’s Intl.DateTimeFormat formats dates and times using a chosen locale and options, including a time zone. It avoids hard-coding date punctuation and month names, but applications should choose the intended locale and zone instead of assuming the device defaults match the event.",
+    "tags": [
+      "JavaScript Intl DateTimeFormat",
+      "web development",
+      "browser APIs"
+    ]
+  },
+  {
+    "slug": "html-form-validation-constraints-server-checks",
+    "title": "HTML Form Validation: Constraints and Server Checks",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "HTML form validation uses input types and attributes such as required, min, max and pattern to catch common input problems in the browser. It improves feedback, but it cannot replace server-side validation because clients can alter or bypass the form.",
+    "tags": [
+      "HTML form validation constraint validation",
+      "web development",
+      "browser APIs"
+    ]
+  },
+  {
+    "slug": "css-cascade-layers-organize-styles",
+    "title": "CSS Cascade Layers: Organize Styles with @layer",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "CSS cascade layers let authors group rules into named precedence layers, making it easier to control how base styles, components and overrides interact. The layer order is considered before selector specificity, so a selector in a later layer can win over a more specific selector in an earlier layer.",
+    "tags": [
+      "CSS @layer cascade layers",
+      "web development",
+      "browser APIs"
+    ]
+  },
+  {
+    "slug": "css-subgrid-align-nested-layouts",
+    "title": "CSS Subgrid Explained: Align Nested Layouts",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "CSS subgrid lets a nested grid use tracks defined by its parent, so content in separate cards can line up across shared columns or rows. Use it when nested pieces need the parent’s alignment; use an ordinary nested grid when the child needs independent tracks.",
+    "tags": [
+      "CSS Grid subgrid",
+      "web development",
+      "browser APIs"
+    ]
+  },
+  {
     "slug": "html-button-vs-link-choose-correct-element",
     "title": "HTML Button vs Link: Choose the Right Element for the Action",
     "category": "technology",

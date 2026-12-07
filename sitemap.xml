@@ -311,8 +311,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/content-security-policy-csp-header-guide.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/core-stability-why-it-matters-three-exercises.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/cors-cross-origin-resource-sharing-explained.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -321,11 +329,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/css-cascade-layers-organize-styles.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/css-container-queries-responsive-components.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/css-custom-properties-theme-tokens-explained.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -336,6 +350,10 @@
   <url>
     <loc>https://publication.today/articles/css-specificity-cascade-inheritance-explained.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/css-subgrid-align-nested-layouts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -370,7 +388,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/days-between-dates-calculator.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -480,6 +498,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/fetch-api-javascript-http-requests-response-handling.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -504,6 +523,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/focus-visible-keyboard-focus-styles-explained.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1148,14 +1168,17 @@
   </url>
   <url>
     <loc>https://publication.today/articles/html-button-vs-link-choose-correct-element.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/html-details-summary-disclosure-widget-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/html-dialog-element-modal-accessible-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1164,7 +1187,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/html-form-validation-constraints-server-checks.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/html-picture-srcset-responsive-images-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1174,11 +1202,20 @@
   </url>
   <url>
     <loc>https://publication.today/articles/html-time-datetime-machine-readable-dates.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/http-caching-etag-cache-control-explained.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/http-redirects-301-302-307-308.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/http-status-codes-202-204-304-429-explained.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1207,8 +1244,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/indexeddb-browser-database-transactions.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/inter-vs-stuttgart-champions-league-matchday-5-preview-november-25-2026.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/intersection-observer-lazy-loading-visibility.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1222,7 +1267,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/javascript-intl-datetimeformat-localized-dates.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/javascript-script-async-defer-module-explained.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1462,6 +1512,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/prefers-reduced-motion-css-accessible-animation.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1517,6 +1568,10 @@
   <url>
     <loc>https://publication.today/articles/resistance-band-workouts-for-beginners.html</loc>
     <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/resize-observer-respond-to-element-size.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1582,6 +1637,10 @@
   <url>
     <loc>https://publication.today/articles/sensitive-skin-building-a-gentle-routine.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/service-workers-offline-web-apps.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1746,6 +1805,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/urlsearchparams-query-string-javascript-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
