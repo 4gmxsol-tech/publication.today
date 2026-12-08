@@ -8163,5 +8163,85 @@
       "AI agent examples",
       "AI automation"
     ]
+  },
+  {
+    "slug": "celsius-to-fahrenheit-chart-0-to-100-printable-table",
+    "title": "Celsius to Fahrenheit Chart: 0°C to 100°C Conversion Table",
+    "category": "technology",
+    "date": "December 8, 2026",
+    "lastmod": "2026-12-08",
+    "readTime": "4 min read",
+    "excerpt": "A full Celsius to Fahrenheit chart for every degree from 0°C to 100°C, plus negative and high-temperature tables, the formula and a quick way to read it.",
+    "tags": [
+      "Celsius to Fahrenheit chart",
+      "C to F chart",
+      "temperature conversion table",
+      "0 to 100 Celsius in Fahrenheit",
+      "Celsius Fahrenheit table"
+    ]
+  },
+  {
+    "slug": "oven-temperature-conversion-chart-celsius-fahrenheit-gas-mark",
+    "title": "Oven Temperature Conversion Chart: °C, °F and Gas Mark",
+    "category": "technology",
+    "date": "December 8, 2026",
+    "lastmod": "2026-12-08",
+    "readTime": "4 min read",
+    "excerpt": "Convert oven temperatures between Celsius, Fahrenheit and gas mark with a clear chart, exact values, and a note on fan ovens. Includes 180°C, 200°C and 350°F.",
+    "tags": [
+      "oven temperature conversion",
+      "180 C to F",
+      "gas mark conversion",
+      "350 F to C",
+      "fan oven temperature"
+    ]
+  },
+  {
+    "slug": "weather-temperatures-celsius-to-fahrenheit-what-it-feels-like",
+    "title": "Weather Temperatures in Celsius and Fahrenheit: What They Feel Like",
+    "category": "technology",
+    "date": "December 8, 2026",
+    "lastmod": "2026-12-08",
+    "readTime": "4 min read",
+    "excerpt": "Translate weather forecasts between Celsius and Fahrenheit. See what 0°C, 10°C, 20°C, 30°C and 40°C feel like in °F, with exact values and a quick ladder to memorize.",
+    "tags": [
+      "weather Celsius to Fahrenheit",
+      "20 C in F",
+      "30 C in F",
+      "40 C in F",
+      "what does 25 degrees Celsius feel like"
+    ]
+  },
+  {
+    "slug": "kelvin-celsius-fahrenheit-conversion-formulas-and-chart",
+    "title": "Kelvin to Celsius to Fahrenheit: Formulas, Examples and Chart",
+    "category": "technology",
+    "date": "December 8, 2026",
+    "lastmod": "2026-12-08",
+    "readTime": "4 min read",
+    "excerpt": "Convert between Kelvin, Celsius and Fahrenheit with all six formulas, worked examples and a reference chart from absolute zero to boiling water.",
+    "tags": [
+      "Kelvin to Celsius",
+      "Celsius to Kelvin",
+      "Kelvin to Fahrenheit",
+      "temperature scale formulas",
+      "absolute zero"
+    ]
+  },
+  {
+    "slug": "convert-celsius-to-fahrenheit-in-your-head-mental-math-tricks",
+    "title": "Convert Celsius to Fahrenheit in Your Head: Quick Mental Math",
+    "category": "technology",
+    "date": "December 8, 2026",
+    "lastmod": "2026-12-08",
+    "readTime": "3 min read",
+    "excerpt": "Two easy mental tricks for Celsius to Fahrenheit: double and add 30 for a fast estimate, or double, subtract a tenth and add 32 for the exact answer.",
+    "tags": [
+      "Celsius to Fahrenheit mental math",
+      "C to F trick",
+      "convert Celsius to Fahrenheit quickly",
+      "double and add 30",
+      "temperature conversion shortcut"
+    ]
   }
 ]
