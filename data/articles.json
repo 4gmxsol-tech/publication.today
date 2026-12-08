@@ -1,5 +1,173 @@
 [
   {
+    "slug": "javascript-promise-all-allsettled-race-any-compared",
+    "title": "Promise.all vs allSettled vs race vs any in JavaScript",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "JavaScript has four Promise combinators that take several promises and return one. Promise.all waits for every promise to fulfill, Promise.allSettled waits for every promise to finish, Promise.race follows the first one to settle, and Promise.any follows the first one to fulfill.",
+    "tags": [
+      "JavaScript Promise.all allSettled",
+      "web development",
+      "JavaScript"
+    ]
+  },
+  {
+    "slug": "css-clamp-min-max-fluid-sizes-without-media-queries",
+    "title": "CSS clamp(), min() and max(): Fluid Sizes Without Media Queries",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "CSS clamp() picks a value between a minimum and a maximum, using a preferred value in the middle. For example, font-size: clamp(1rem, 2.5vw, 2rem) never goes below 1rem or above 2rem. The min() and max() functions are the simpler one-sided versions.",
+    "tags": [
+      "CSS clamp",
+      "web development",
+      "responsive design"
+    ]
+  },
+  {
+    "slug": "http-1-1-vs-http-2-vs-http-3-what-changed",
+    "title": "HTTP/1.1 vs HTTP/2 vs HTTP/3: What Changed",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "HTTP/1.1 sends text messages over TCP, HTTP/2 sends binary frames over TCP and multiplexes many requests on one connection, and HTTP/3 does the same over QUIC, which runs on UDP. The current specifications are RFC 9112, RFC 9113 and RFC 9114, all published in 2022.",
+    "tags": [
+      "HTTP/2 HTTP/3 comparison",
+      "web development",
+      "networking"
+    ]
+  },
+  {
+    "slug": "semantic-versioning-explained-major-minor-patch",
+    "title": "Semantic Versioning Explained: MAJOR.MINOR.PATCH",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "Semantic versioning writes a release as MAJOR.MINOR.PATCH, such as 2.4.1. Increase MAJOR for incompatible API changes, MINOR for backward-compatible new features, and PATCH for backward-compatible bug fixes. The rules are defined in version 2.0.0 of the Semantic Versioning specification.",
+    "tags": [
+      "semantic versioning",
+      "software development",
+      "version control"
+    ]
+  },
+  {
+    "slug": "git-merge-vs-rebase-differences-and-when-to-use-each",
+    "title": "Git Merge vs Rebase: Differences and When to Use Each",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "Git merge joins two branches by creating a merge commit that has two parents, which keeps the history exactly as it happened. Git rebase replays your commits on top of another branch, which creates new commits and a straighter history. Do not rebase commits that others already use.",
+    "tags": [
+      "git merge rebase",
+      "software development",
+      "version control"
+    ]
+  },
+  {
+    "slug": "dns-record-types-a-aaaa-cname-mx-txt-explained",
+    "title": "DNS Record Types Explained: A, AAAA, CNAME, MX and TXT",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "DNS records tell the internet what to do with a domain name. An A record points a name to an IPv4 address, AAAA to an IPv6 address, CNAME to another name, MX to a mail server, and TXT holds text such as email authentication and ownership checks.",
+    "tags": [
+      "DNS record types",
+      "web hosting",
+      "networking"
+    ]
+  },
+  {
+    "slug": "css-is-where-has-selectors-what-they-do",
+    "title": "CSS :is(), :where() and :has(): What They Do",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "The :is() and :where() selectors match any element that fits one of the selectors in their list, which shortens long selectors. They differ in specificity: :where() always adds zero, while :is() uses its most specific argument. The :has() selector matches an element based on what it contains.",
+    "tags": [
+      "CSS :is :where :has",
+      "web development",
+      "CSS selectors"
+    ]
+  },
+  {
+    "slug": "javascript-optional-chaining-and-nullish-coalescing-explained",
+    "title": "JavaScript Optional Chaining (?.) and Nullish Coalescing (??) Explained",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "Optional chaining (?.) stops reading a property chain and returns undefined if the value before it is null or undefined. Nullish coalescing (??) returns its right side only when the left side is null or undefined. Together they replace many manual checks, and both were added in ES2020.",
+    "tags": [
+      "JavaScript optional chaining nullish",
+      "web development",
+      "JavaScript"
+    ]
+  },
+  {
+    "slug": "robots-txt-explained-what-it-controls-and-what-it-does-not",
+    "title": "robots.txt Explained: What It Controls and What It Does Not",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "A robots.txt file tells well-behaved crawlers which paths on a site they may not fetch. It is a request, not access control, and blocking a page from crawling does not guarantee it stays out of search results. The format is standardized in RFC 9309.",
+    "tags": [
+      "robots.txt",
+      "SEO basics",
+      "web development"
+    ]
+  },
+  {
+    "slug": "sha-256-vs-md5-hash-functions-compared",
+    "title": "SHA-256 vs MD5: Hash Functions Compared",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "A hash function turns any input into a fixed-length fingerprint. SHA-256 produces a 256-bit result, shown as 64 hexadecimal characters, and is still considered secure. MD5 produces 128 bits, or 32 hex characters, and is broken for security uses because collisions can be created.",
+    "tags": [
+      "SHA-256 vs MD5",
+      "cybersecurity",
+      "cryptography"
+    ]
+  },
+  {
+    "slug": "cookie-samesite-strict-lax-none-explained",
+    "title": "Cookie SameSite Attribute: Strict, Lax and None Explained",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "The SameSite cookie attribute controls whether a browser sends a cookie on cross-site requests. Strict sends it only for same-site requests, Lax also sends it on top-level navigations that use safe methods such as GET, and None sends it everywhere but requires the Secure attribute.",
+    "tags": [
+      "SameSite cookies",
+      "web security",
+      "web development"
+    ]
+  },
+  {
+    "slug": "tcp-vs-udp-differences-and-when-each-is-used",
+    "title": "TCP vs UDP: Differences and When Each Is Used",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "TCP provides a reliable, ordered stream between two programs, and retransmits lost data. UDP sends independent datagrams with no connection, no ordering and no retransmission, which keeps delay low. Web pages and email use TCP, while video calls, games and DNS often use UDP.",
+    "tags": [
+      "TCP vs UDP",
+      "networking",
+      "internet protocols"
+    ]
+  },
+  {
     "slug": "http-status-codes-202-204-304-429-explained",
     "title": "HTTP Status Codes 202, 204, 304 and 429 Explained",
     "category": "technology",
