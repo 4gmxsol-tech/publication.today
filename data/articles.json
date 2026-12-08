@@ -1,5 +1,173 @@
 [
   {
+    "slug": "dns-ttl-explained-how-long-dns-changes-take-to-show-up",
+    "title": "DNS TTL Explained: How Long DNS Changes Take to Show Up",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "DNS TTL (time to live) is the number of seconds a resolver may keep a DNS answer in its cache before asking again. A change to a record becomes visible to a given user only after that user's cached copy expires, so a lower TTL means faster changes and more lookups.",
+    "tags": [
+      "DNS TTL explained",
+      "DNS",
+      "networking"
+    ]
+  },
+  {
+    "slug": "linux-file-permissions-chmod-755-644-explained",
+    "title": "Linux File Permissions: What chmod 755 and 644 Mean",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "Unix-style permissions give read (4), write (2) and execute (1) rights to three groups: the owner, the group and everyone else. chmod 755 means the owner can read, write and execute while others can only read and execute, and chmod 644 means the owner can read and write while others can only read.",
+    "tags": [
+      "chmod",
+      "Linux permissions",
+      "command line"
+    ]
+  },
+  {
+    "slug": "cron-expressions-explained-the-five-fields",
+    "title": "Cron Expressions Explained: The Five Fields and Common Schedules",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "A standard cron expression has five fields: minute, hour, day of month, month and day of week. A job runs when the current time matches all of them, so 30 2 * * 1 means 02:30 every Monday.",
+    "tags": [
+      "cron expressions",
+      "crontab",
+      "scheduling"
+    ]
+  },
+  {
+    "slug": "iso-8601-dates-and-times-how-to-write-them-unambiguously",
+    "title": "ISO 8601 Dates and Times: How to Write Them Unambiguously",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "ISO 8601 writes a date as year-month-day, such as 2026-12-08, and a date with time as 2026-12-08T21:30:00Z. The largest unit comes first, so the text sorts correctly and no one has to guess whether 08/12 means 8 December or 12 August.",
+    "tags": [
+      "ISO 8601",
+      "date format",
+      "timestamps"
+    ]
+  },
+  {
+    "slug": "json-vs-yaml-vs-toml-choosing-a-configuration-format",
+    "title": "JSON vs YAML vs TOML: Choosing a Configuration Format",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "JSON is the strict format best for data exchange between programs, YAML is indentation-based and flexible but easy to get wrong, and TOML is a simple key-value format designed for configuration files. For files people edit by hand, TOML or YAML is usually friendlier because they allow comments.",
+    "tags": [
+      "JSON",
+      "YAML",
+      "TOML"
+    ]
+  },
+  {
+    "slug": "base64-encoding-explained-what-it-does-and-does-not-do",
+    "title": "Base64 Encoding Explained: What It Does and Does Not Do",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "Base64 turns binary data into text using 64 safe characters, so files and keys can travel through systems that only handle text. It is an encoding, not encryption: anyone can reverse it, and it makes data about one third larger.",
+    "tags": [
+      "Base64",
+      "encoding",
+      "data formats"
+    ]
+  },
+  {
+    "slug": "http-methods-get-post-put-patch-delete-safe-and-idempotent",
+    "title": "HTTP Methods: GET, POST, PUT, PATCH and DELETE, Safe vs Idempotent",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "HTTP methods tell a server what action a request wants. GET reads, POST creates or triggers processing, PUT replaces, PATCH changes part of a resource, and DELETE removes it. Safe methods do not change server state and idempotent methods give the same result when repeated.",
+    "tags": [
+      "HTTP methods",
+      "REST",
+      "web development"
+    ]
+  },
+  {
+    "slug": "common-network-ports-22-25-53-80-443-and-what-they-are-for",
+    "title": "Common Network Ports: 22, 25, 53, 80, 443 and What They Are For",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "A port is a 16-bit number from 0 to 65535 that tells a device which service on it should receive a connection. Well-known ports include 22 for SSH, 53 for DNS, 80 for HTTP and 443 for HTTPS.",
+    "tags": [
+      "network ports",
+      "TCP",
+      "networking"
+    ]
+  },
+  {
+    "slug": "floating-point-numbers-why-0-1-plus-0-2-is-not-0-3",
+    "title": "Floating-Point Numbers: Why 0.1 + 0.2 Is Not Exactly 0.3",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "Most programming languages store decimals as binary floating-point numbers, and 0.1 and 0.2 cannot be written exactly in binary. Adding them gives 0.30000000000000004 in JavaScript and Python, a tiny rounding error and not a bug.",
+    "tags": [
+      "floating point",
+      "IEEE 754",
+      "programming"
+    ]
+  },
+  {
+    "slug": "unix-epoch-time-explained-and-the-year-2038-problem",
+    "title": "Unix Epoch Time Explained and the Year 2038 Problem",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "Unix time counts the seconds since 00:00:00 UTC on January 1, 1970, ignoring leap seconds. Systems that store it in a signed 32-bit integer run out at 03:14:07 UTC on January 19, 2038, which is the Year 2038 problem.",
+    "tags": [
+      "Unix time",
+      "epoch",
+      "Year 2038"
+    ]
+  },
+  {
+    "slug": "mime-types-explained-what-content-type-tells-the-browser",
+    "title": "MIME Types Explained: What Content-Type Tells the Browser",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "A MIME type is a label in the form type/subtype, such as text/html or image/png, that tells software what kind of data it received. Servers send it in the Content-Type header, and browsers use it to decide whether to render, play or download the response.",
+    "tags": [
+      "MIME types",
+      "Content-Type",
+      "HTTP headers"
+    ]
+  },
+  {
+    "slug": "what-is-a-cdn-how-content-delivery-networks-speed-up-websites",
+    "title": "What Is a CDN? How Content Delivery Networks Speed Up Websites",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "A content delivery network (CDN) is a group of servers in many locations that keep copies of a site's files and serve each visitor from a nearby server. This shortens the distance data travels, reduces load on the original server and can absorb traffic spikes.",
+    "tags": [
+      "CDN",
+      "web performance",
+      "caching"
+    ]
+  },
+  {
     "slug": "javascript-promise-all-allsettled-race-any-compared",
     "title": "Promise.all vs allSettled vs race vs any in JavaScript",
     "category": "technology",
