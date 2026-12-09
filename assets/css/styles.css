@@ -147,3 +147,13 @@ input,select,textarea{font-size:16px} /* stops iOS auto-zoom on focus */
 @media(prefers-reduced-motion:reduce){
   .article-card,.article-card:hover{transform:none!important}
 }
+
+/* --- Article-page visual: fill the column and show the whole image ---
+   The shared .article-visual rule sets aspect-ratio:1.25/1, and article pages
+   also set an inline height, so the box was sized from that ratio (about 325px
+   wide instead of the full 790px column) and the image was cropped by
+   object-fit:cover. On article pages the visual now takes the column width and
+   the image keeps its own proportions. Card thumbnails are unaffected. */
+.article-page .article-visual:has(>img){width:100%;height:auto!important;aspect-ratio:auto}
+.article-page .article-visual>img{position:static;inset:auto;width:100%;height:auto;object-fit:initial}
+.article-page .article-visual:has(>img)>.visual-glyph{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
