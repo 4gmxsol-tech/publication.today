@@ -1,5 +1,197 @@
 [
   {
+    "slug": "what-causes-the-northern-lights-solar-wind-and-aurora-colours",
+    "title": "What Causes the Northern Lights? Solar Wind, Oxygen and Aurora Colours",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "Auroras glow when energetic particles hit gases in Earth's upper atmosphere. Green comes from oxygen 100-200 km up, red from oxygen above 200 km.",
+    "tags": [
+      "northern lights",
+      "aurora borealis",
+      "what causes auroras",
+      "solar wind",
+      "aurora colours"
+    ]
+  },
+  {
+    "slug": "why-runway-markings-are-white-and-taxiway-markings-are-yellow",
+    "title": "Why Runway Markings Are White and Taxiway Markings Are Yellow",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "Runway markings are white and taxiway markings are yellow under FAA standards. Runway numbers are the magnetic heading divided by ten, with L, C or R for parallel runways.",
+    "tags": [
+      "runway markings",
+      "taxiway markings",
+      "runway numbers meaning",
+      "runway designator",
+      "airport pavement markings"
+    ]
+  },
+  {
+    "slug": "how-does-a-canal-lock-work-step-by-step",
+    "title": "How Does a Canal Lock Work? The Step-by-Step Cycle",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "A canal lock is a stretch of canal closed by gates at both ends. Water is let in or drained out until the level matches, letting boats climb or descend a hill.",
+    "tags": [
+      "canal lock",
+      "how locks work",
+      "pound lock",
+      "canal engineering",
+      "lock gates"
+    ]
+  },
+  {
+    "slug": "magnetic-declination-explained-why-compass-does-not-point-to-true-north",
+    "title": "Magnetic Declination Explained: Why a Compass Misses True North",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "Magnetic declination is the angle between magnetic north and true north. It is positive east of true north, negative west, and changes with place and date.",
+    "tags": [
+      "magnetic declination",
+      "magnetic variation",
+      "compass true north",
+      "declination angle",
+      "navigation"
+    ]
+  },
+  {
+    "slug": "fog-vs-mist-what-the-1000-metre-visibility-line-means",
+    "title": "Fog vs Mist: What the 1,000 Metre Visibility Line Means",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "Fog is obscurity that cuts visibility below 1,000 metres; mist is the same obscurity with visibility of 1,000 metres or more. Dense fog is below 100 metres.",
+    "tags": [
+      "fog vs mist",
+      "visibility definition",
+      "dense fog",
+      "radiation fog",
+      "haze"
+    ]
+  },
+  {
+    "slug": "how-fast-do-glaciers-move",
+    "title": "How Fast Do Glaciers Move? Normal Flow, Surges and Calving",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "Glaciers flow downhill under their own weight and slide on their beds. A surge can cover more than 100 metres a day, as the Kutiah Glacier did in 1953.",
+    "tags": [
+      "how fast do glaciers move",
+      "glacier surge",
+      "glacial calving",
+      "glacier definition",
+      "Kutiah Glacier"
+    ]
+  },
+  {
+    "slug": "iceberg-vs-sea-ice-what-is-the-difference",
+    "title": "Iceberg vs Sea Ice: What Is the Difference?",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "Sea ice freezes out of seawater; icebergs break off glaciers and ice shelves built from snow on land. Multiyear sea ice is typically 2 to 4 metres thick.",
+    "tags": [
+      "iceberg vs sea ice",
+      "how sea ice forms",
+      "multiyear ice thickness",
+      "glacial calving",
+      "frazil ice"
+    ]
+  },
+  {
+    "slug": "how-does-a-suspension-bridge-work",
+    "title": "How Does a Suspension Bridge Work? Cables, Towers and Anchorages",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "A suspension bridge hangs its deck from main cables that pass over the towers and are tied into anchorages at each end. Typical spans run 2,000 to 7,000 feet.",
+    "tags": [
+      "suspension bridge",
+      "how suspension bridges work",
+      "main cable",
+      "anchorage",
+      "Akashi Kaikyo span"
+    ]
+  },
+  {
+    "slug": "how-does-a-rainbow-form-and-why-is-it-a-circle",
+    "title": "How Does a Rainbow Form, and Why Is It a Circle?",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "Sunlight bends and reflects inside raindrops to make a rainbow at about 42 degrees from the point opposite the Sun. A second bow appears near 50 degrees, reversed.",
+    "tags": [
+      "how does a rainbow form",
+      "42 degrees rainbow",
+      "double rainbow",
+      "why is a rainbow a circle",
+      "secondary bow"
+    ]
+  },
+  {
+    "slug": "why-are-there-two-high-tides-a-day",
+    "title": "Why Are There Two High Tides a Day?",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "Two tidal bulges form because the Moon's gravity pulls water on the near side while inertia wins on the far side. A lunar day lasts 24 hours 50 minutes.",
+    "tags": [
+      "two high tides a day",
+      "why tides happen",
+      "lunar day",
+      "semidiurnal tide",
+      "tidal bulge"
+    ]
+  },
+  {
+    "slug": "meteoroid-vs-meteor-vs-meteorite-what-is-the-difference",
+    "title": "Meteoroid vs Meteor vs Meteorite: What Is the Difference?",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "A meteoroid is a space rock, a meteor is that rock burning up in the atmosphere, and a meteorite is what survives to the ground. About 48.5 tons arrives daily.",
+    "tags": [
+      "meteoroid vs meteor vs meteorite",
+      "what is a meteor",
+      "fireball",
+      "meteor shower",
+      "fusion crust"
+    ]
+  },
+  {
+    "slug": "how-is-a-skyscrapers-height-measured",
+    "title": "How Is a Skyscraper's Height Measured? Three Official Measures",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "Skyscraper height is measured three ways: to the architectural top with spires but not antennae, to the highest occupied floor, and to the tip. The Burj Khalifa is 828 m.",
+    "tags": [
+      "how is skyscraper height measured",
+      "architectural top",
+      "supertall",
+      "megatall",
+      "Burj Khalifa height"
+    ]
+  },
+  {
     "slug": "saffir-simpson-hurricane-wind-scale-categories-1-to-5-explained",
     "title": "Saffir-Simpson Hurricane Wind Scale: Categories 1 to 5 Explained",
     "category": "technology",
