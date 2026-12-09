@@ -152,6 +152,11 @@
   </url>
   <url>
     <loc>https://publication.today/articles/base64-encoding-explained-what-it-does-and-does-not-do.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/beaufort-wind-force-scale-0-to-12-explained.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -311,6 +316,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/common-network-ports-22-25-53-80-443-and-what-they-are-for.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -326,6 +332,10 @@
   <url>
     <loc>https://publication.today/articles/content-security-policy-csp-header-guide.html</loc>
     <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/continuous-utc-leap-seconds-what-the-2026-cgpm-decision-says.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -350,6 +360,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/cron-expressions-explained-the-five-fields.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -469,6 +480,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/dns-ttl-explained-how-long-dns-changes-take-to-show-up.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -504,6 +516,10 @@
   <url>
     <loc>https://publication.today/articles/electrolytes-what-they-are-and-when-you-need-them.html</loc>
     <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/enhanced-fujita-scale-ef0-to-ef5-how-tornadoes-are-rated.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -568,6 +584,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/floating-point-numbers-why-0-1-plus-0-2-is-not-0-3.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -792,7 +809,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/hiv-prevention-testing-treatment-guide.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1277,6 +1294,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/http-methods-get-post-put-patch-delete-safe-and-idempotent.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1292,6 +1310,10 @@
   <url>
     <loc>https://publication.today/articles/http-status-codes-explained-200-301-404-500-and-more.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/hurricane-vs-typhoon-vs-tropical-cyclone-same-storm-different-names.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1341,6 +1363,11 @@
   </url>
   <url>
     <loc>https://publication.today/articles/iso-8601-dates-and-times-how-to-write-them-unambiguously.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/iso-a-series-paper-sizes-a4-a3-a5-dimensions-and-the-square-root-of-two.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1380,6 +1407,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/json-vs-yaml-vs-toml-choosing-a-configuration-format.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1390,6 +1418,10 @@
   <url>
     <loc>https://publication.today/articles/jump-rope-workouts-for-beginners.html</loc>
     <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/karman-line-where-space-begins-100-km-altitude-boundary.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1419,6 +1451,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/linux-file-permissions-chmod-755-644-explained.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1478,6 +1511,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/mime-types-explained-what-content-type-tells-the-browser.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1488,6 +1522,14 @@
   <url>
     <loc>https://publication.today/articles/mobility-versus-flexibility.html</loc>
     <lastmod>2026-10-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/mohs-hardness-scale-10-minerals-and-everyday-tests.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/moment-magnitude-vs-richter-scale-earthquake-magnitudes-explained.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1731,6 +1773,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/saffir-simpson-hurricane-wind-scale-categories-1-to-5-explained.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/salicylic-acid-for-acne-prone-skin-how-to-use-it.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
@@ -1813,6 +1859,10 @@
   <url>
     <loc>https://publication.today/articles/snacks-that-actually-keep-you-full.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/solar-eclipse-vs-lunar-eclipse-differences-types-and-eye-safety.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1906,6 +1956,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/torino-impact-hazard-scale-0-to-10-how-asteroid-threats-are-rated.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/track-fitness-progress-without-a-scale.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
@@ -1937,11 +1991,16 @@
   </url>
   <url>
     <loc>https://publication.today/articles/unix-epoch-time-explained-and-the-year-2038-problem.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/urlsearchparams-query-string-javascript-guide.html</loc>
     <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/us-daylight-saving-time-rules-dates-and-state-exemptions.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2026,6 +2085,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-a-cdn-how-content-delivery-networks-speed-up-websites.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

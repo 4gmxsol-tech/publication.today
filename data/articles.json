@@ -1,5 +1,173 @@
 [
   {
+    "slug": "saffir-simpson-hurricane-wind-scale-categories-1-to-5-explained",
+    "title": "Saffir-Simpson Hurricane Wind Scale: Categories 1 to 5 Explained",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "The Saffir-Simpson Hurricane Wind Scale rates hurricanes from 1 to 5 using only maximum sustained wind speed. Category 1 starts at 74 mph (119 km/h), and Category 3 and higher count as major hurricanes. The scale does not measure storm surge, rainfall flooding or tornadoes.",
+    "tags": [
+      "Saffir-Simpson scale",
+      "hurricane categories",
+      "Category 5 hurricane wind speed"
+    ]
+  },
+  {
+    "slug": "beaufort-wind-force-scale-0-to-12-explained",
+    "title": "Beaufort Wind Force Scale: What Force 0 to 12 Means",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "The Beaufort scale is an empirical way to describe wind intensity from observed sea conditions, and it runs from Force 0 (calm) to Force 12 (hurricane). The UK Met Office uses it in marine forecasts. Force 8, a gale, covers winds of 34 to 40 knots.",
+    "tags": [
+      "Beaufort scale",
+      "Beaufort force 8",
+      "gale force wind speed"
+    ]
+  },
+  {
+    "slug": "moment-magnitude-vs-richter-scale-earthquake-magnitudes-explained",
+    "title": "Moment Magnitude vs Richter Scale: How Earthquake Size Is Measured",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "Moment magnitude (Mw) is the scale seismologists now use for most earthquakes, and it replaced the Richter scale for everything except small local events. Each whole-number step up means a tenfold increase in measured amplitude and about 32 times more energy released, according to the U.S. Geological Survey.",
+    "tags": [
+      "moment magnitude scale",
+      "Richter scale",
+      "earthquake magnitude energy"
+    ]
+  },
+  {
+    "slug": "enhanced-fujita-scale-ef0-to-ef5-how-tornadoes-are-rated",
+    "title": "Enhanced Fujita Scale: How Tornadoes Are Rated From EF0 to EF5",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "The Enhanced Fujita (EF) scale rates tornadoes from EF0 to EF5 based on the damage they cause. It replaced the original Fujita scale in the United States on 1 February 2007. The wind speeds are estimates inferred from damage, not direct measurements.",
+    "tags": [
+      "Enhanced Fujita scale",
+      "EF5 tornado wind speed",
+      "tornado rating"
+    ]
+  },
+  {
+    "slug": "mohs-hardness-scale-10-minerals-and-everyday-tests",
+    "title": "Mohs Hardness Scale: The 10 Minerals and Everyday Scratch Tests",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "The Mohs hardness scale ranks minerals from 1 (talc) to 10 (diamond) by their resistance to scratching. A harder mineral scratches a softer one. Geologists use common objects such as a fingernail or a steel nail to estimate hardness in the field.",
+    "tags": [
+      "Mohs scale",
+      "Mohs hardness of quartz",
+      "mineral hardness test"
+    ]
+  },
+  {
+    "slug": "karman-line-where-space-begins-100-km-altitude-boundary",
+    "title": "Kármán Line: Where Does Space Begin? The 100 km Boundary Explained",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "The Kármán line is the altitude of 100 km (about 62 miles) that the World Air Sports Federation (FAI) uses as the boundary between aeronautics and astronautics. It is named for Theodore von Karman. It is a practical convention, not a physical wall in the sky.",
+    "tags": [
+      "Karman line",
+      "where does space begin",
+      "100 km edge of space"
+    ]
+  },
+  {
+    "slug": "continuous-utc-leap-seconds-what-the-2026-cgpm-decision-says",
+    "title": "Continuous UTC and the End of Leap Seconds: What the 2026 CGPM Decision Says",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "Resolution 5 of the 28th General Conference on Weights and Measures (CGPM, 2026) decides that continuous UTC will become effective on 20 May 2027. It sets the maximum difference between UT1 and UTC at 3,600 seconds (one hour). The resolution's stated aim is a UTC that needs no future leap-second adjustment.",
+    "tags": [
+      "leap second",
+      "continuous UTC",
+      "UT1-UTC"
+    ]
+  },
+  {
+    "slug": "us-daylight-saving-time-rules-dates-and-state-exemptions",
+    "title": "US Daylight Saving Time Rules: Dates, Federal Law and State Exemptions",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "Under federal law, daylight saving time in the United States starts at 2:00 a.m. on the second Sunday of March and ends at 2:00 a.m. on the first Sunday of November. A state may exempt itself from observing it, but it cannot choose permanent daylight saving time. The Department of Transportation oversees time zones and uniform observance.",
+    "tags": [
+      "daylight saving time dates US",
+      "Uniform Time Act",
+      "second Sunday of March"
+    ]
+  },
+  {
+    "slug": "iso-a-series-paper-sizes-a4-a3-a5-dimensions-and-the-square-root-of-two",
+    "title": "ISO A-Series Paper Sizes: A4, A3, A5 Dimensions and Why They Fit Together",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "5 min read",
+    "excerpt": "A4 paper measures 210 by 297 mm. In the ISO paper system every size has a height-to-width ratio of the square root of two (1.4142), so cutting a sheet in half across its long side gives the next size down with the same proportions. A0 has an area of one square metre.",
+    "tags": [
+      "A4 size in mm",
+      "ISO 216",
+      "A series paper sizes"
+    ]
+  },
+  {
+    "slug": "torino-impact-hazard-scale-0-to-10-how-asteroid-threats-are-rated",
+    "title": "Torino Scale: How Asteroid and Comet Impact Threats Are Rated From 0 to 10",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "The Torino Scale, adopted by the International Astronomical Union in 1999, rates potential asteroid or comet impact events from 0 to 10. It combines the likelihood of a collision with how bad the consequences would be, and it is meant mainly to help the impact hazard monitoring community communicate with the public.",
+    "tags": [
+      "Torino scale",
+      "asteroid impact hazard scale",
+      "Torino scale level 1"
+    ]
+  },
+  {
+    "slug": "solar-eclipse-vs-lunar-eclipse-differences-types-and-eye-safety",
+    "title": "Solar Eclipse vs Lunar Eclipse: Differences, Types and Eye Safety",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "A solar eclipse happens at new moon and a lunar eclipse happens at full moon, according to NASA. There are four types of solar eclipse and three types of lunar eclipse. It is always safe to look at a lunar eclipse with the naked eye, but never at a solar eclipse without proper protection.",
+    "tags": [
+      "solar vs lunar eclipse",
+      "eclipse types",
+      "eclipse eye safety"
+    ]
+  },
+  {
+    "slug": "hurricane-vs-typhoon-vs-tropical-cyclone-same-storm-different-names",
+    "title": "Hurricane vs Typhoon vs Tropical Cyclone: Same Storm, Different Names",
+    "category": "technology",
+    "date": "December 2026",
+    "lastmod": "December 2026",
+    "readTime": "4 min read",
+    "excerpt": "Hurricanes and typhoons are the same weather phenomenon: tropical cyclones. The only difference is where the storm occurs. NOAA says a tropical cyclone with sustained winds of 74 mph or more is called a hurricane in the Atlantic and eastern Pacific, a typhoon in the Northwest Pacific, and a tropical cyclone in the South Pacific and Indian Ocean.",
+    "tags": [
+      "hurricane vs typhoon",
+      "tropical cyclone",
+      "tropical storm 39 mph"
+    ]
+  },
+  {
     "slug": "dns-ttl-explained-how-long-dns-changes-take-to-show-up",
     "title": "DNS TTL Explained: How Long DNS Changes Take to Show Up",
     "category": "technology",
