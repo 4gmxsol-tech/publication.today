@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://publication.today/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://publication.today/section-wellness.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://publication.today/section-football.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -47,12 +47,12 @@
   </url>
   <url>
     <loc>https://publication.today/shop.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://publication.today/2027-goals-planner.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -582,6 +582,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/fire-extinguisher-classes-a-b-c-d-k-explained.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -821,6 +822,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/hiv-prevention-options-for-women.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -834,12 +836,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/how-deep-is-the-ocean-average-depth-and-challenger-deep.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/how-does-a-canal-lock-work-step-by-step.html</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/how-does-a-jet-engine-work-thrust-compressor-and-turbine.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1169,6 +1176,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/how-to-read-tire-sidewall-numbers-and-the-dot-date-code.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1503,6 +1511,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/laundry-care-symbols-explained-washing-bleach-drying-ironing.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1892,6 +1901,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/severe-thunderstorm-watch-vs-warning-what-each-means.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2150,12 +2160,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-causes-thunder-and-lightning-heat-and-sound.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-does-a-football-captain-do-role-armband-and-rules.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/what-does-a-vin-mean-17-characters-explained.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2179,6 +2194,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-dead-zone-ocean-hypoxia-explained.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-a-derby-in-football-famous-local-rivalries-explained.html</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
@@ -2199,8 +2218,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-nautical-mile-and-why-1852-metres.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-a-pdf-and-when-to-use-it-instead-of-word.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-a-rip-current-and-how-to-escape-one.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-a-sonic-boom-and-why-it-is-continuous.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-a-tsunami-causes-speed-and-warning-signs.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2269,7 +2304,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-the-jet-stream-polar-and-subtropical.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-the-mercator-projection-and-why-is-it-distorted.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-the-ring-of-fire-pacific-plate-boundary.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2288,7 +2332,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/why-are-stop-signs-red-and-octagonal-mutcd.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/why-are-tennis-balls-yellow-rules-on-colour-size-and-weight.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2297,7 +2346,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/why-do-leaves-change-color-in-autumn-pigments.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/why-do-ships-measure-speed-in-knots.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/why-do-we-only-see-one-side-of-the-moon-tidal-locking.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2307,14 +2365,17 @@
   </url>
   <url>
     <loc>https://publication.today/articles/why-is-the-flag-flown-at-half-staff-and-for-how-long.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/why-is-the-sea-salty-salt-from-rocks-and-seafloor-vents.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/why-is-the-sky-blue-light-scattering-explained.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
