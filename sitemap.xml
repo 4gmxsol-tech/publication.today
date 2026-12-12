@@ -126,6 +126,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/auracast-broadcast-audio-how-it-works.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/away-goals-rule-explained-why-uefa-scrapped-it.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
@@ -491,6 +496,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/displayport-alt-mode-usb-c-explained.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/dns-record-types-a-aaaa-cname-mx-txt-explained.html</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
@@ -498,6 +508,11 @@
   <url>
     <loc>https://publication.today/articles/dns-ttl-explained-how-long-dns-changes-take-to-show-up.html</loc>
     <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/dnssec-explained-how-dns-signatures-protect-lookups.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -548,6 +563,11 @@
   <url>
     <loc>https://publication.today/articles/enhanced-fujita-scale-ef0-to-ef5-how-tornadoes-are-rated.html</loc>
     <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/esim-remote-sim-provisioning-explained.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -776,6 +796,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/gs1-datamatrix-barcode-how-it-works.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/gta-6-release-date-platforms-price.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
@@ -908,6 +933,11 @@
   <url>
     <loc>https://publication.today/articles/how-does-a-suspension-bridge-work.html</loc>
     <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/how-e-ink-displays-work-electronic-paper.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1401,6 +1431,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/http-3-quic-explained-how-it-differs-from-http-2.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/http-caching-etag-cache-control-explained.html</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
@@ -1581,6 +1616,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/leo-vs-geostationary-satellite-internet-explained.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/linux-file-permissions-chmod-755-644-explained.html</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
@@ -1751,6 +1791,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/ois-vs-ibis-image-stabilization-how-it-works.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/oled-vs-lcd-how-the-two-screen-types-differ.html</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
@@ -1783,6 +1828,11 @@
   <url>
     <loc>https://publication.today/articles/password-managers-explained.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/payment-tokenization-how-card-tokens-work.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2201,6 +2251,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/usb-power-delivery-how-usb-c-charging-negotiates.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/uv-index-explained-what-the-scale-means.html</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
@@ -2253,6 +2308,11 @@
   <url>
     <loc>https://publication.today/articles/weather-temperatures-celsius-to-fahrenheit-what-it-feels-like.html</loc>
     <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/web-push-notifications-how-the-push-api-works.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

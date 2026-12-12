@@ -1,5 +1,185 @@
 [
  {
+  "slug": "leo-vs-geostationary-satellite-internet-explained",
+  "title": "LEO vs Geostationary Satellite Internet: What Changes?",
+  "category": "technology",
+  "date": "December 12, 2026",
+  "lastmod": "2026-12-12",
+  "readTime": "5 min read",
+  "excerpt": "Low Earth orbit satellite systems use satellites much closer to Earth than geostationary systems, often in moving constellations. The geometry changes coverage, handoffs and delay, while actual service depends on the operator, terminal, spectrum and local conditions.",
+  "tags": [
+   "LEO satellites",
+   "geostationary orbit",
+   "satellite internet",
+   "NGSO"
+  ]
+ },
+ {
+  "slug": "http-3-quic-explained-how-it-differs-from-http-2",
+  "title": "What Is HTTP/3 and How Is It Different from HTTP/2?",
+  "category": "technology",
+  "date": "December 12, 2026",
+  "lastmod": "2026-12-12",
+  "readTime": "5 min read",
+  "excerpt": "HTTP/3 carries HTTP semantics over QUIC instead of TCP. QUIC provides multiplexed streams and flow control at the transport layer, so loss affecting one stream need not block unrelated streams in the same way as TCP-level head-of-line blocking.",
+  "tags": [
+   "HTTP/3",
+   "QUIC",
+   "HTTP/2",
+   "web protocols"
+  ]
+ },
+ {
+  "slug": "gs1-datamatrix-barcode-how-it-works",
+  "title": "How Does a GS1 DataMatrix Barcode Work?",
+  "category": "technology",
+  "date": "December 12, 2026",
+  "lastmod": "2026-12-12",
+  "readTime": "5 min read",
+  "excerpt": "A GS1 DataMatrix is a two-dimensional barcode that stores data in a grid of dark and light modules. A camera-based reader captures the full symbol, locates its finder pattern and decodes the data using the relevant standard.",
+  "tags": [
+   "GS1 DataMatrix",
+   "2D barcode",
+   "barcode scanning",
+   "GS1"
+  ]
+ },
+ {
+  "slug": "ois-vs-ibis-image-stabilization-how-it-works",
+  "title": "OIS vs IBIS: How Camera Image Stabilization Works",
+  "category": "technology",
+  "date": "December 12, 2026",
+  "lastmod": "2026-12-12",
+  "readTime": "5 min read",
+  "excerpt": "Optical image stabilization moves a lens element to counter camera shake, while in-body stabilization moves the camera sensor. Both can reduce blur from hand movement, but neither freezes a moving subject or guarantees a sharp frame.",
+  "tags": [
+   "OIS",
+   "IBIS",
+   "image stabilization",
+   "camera shake"
+  ]
+ },
+ {
+  "slug": "usb-power-delivery-how-usb-c-charging-negotiates",
+  "title": "How Does USB Power Delivery Negotiate Charging?",
+  "category": "technology",
+  "date": "December 12, 2026",
+  "lastmod": "2026-12-12",
+  "readTime": "5 min read",
+  "excerpt": "USB Power Delivery is a protocol that lets a source advertise power options and a connected device request one it can use. A higher-wattage charger does not force that power into a phone; the devices and cable must support a compatible negotiated mode.",
+  "tags": [
+   "USB Power Delivery",
+   "USB-C charging",
+   "USB PD",
+   "charger wattage"
+  ]
+ },
+ {
+  "slug": "displayport-alt-mode-usb-c-explained",
+  "title": "How Does DisplayPort over USB-C Work?",
+  "category": "technology",
+  "date": "December 12, 2026",
+  "lastmod": "2026-12-12",
+  "readTime": "5 min read",
+  "excerpt": "DisplayPort Alt Mode lets a compatible USB-C port carry DisplayPort video signals through selected connector lanes. The connector shape alone does not promise monitor output, so check the computer, cable, adapter and display for support.",
+  "tags": [
+   "DisplayPort Alt Mode",
+   "USB-C video",
+   "USB-C monitor",
+   "VESA"
+  ]
+ },
+ {
+  "slug": "web-push-notifications-how-the-push-api-works",
+  "title": "How Do Web Push Notifications Work?",
+  "category": "technology",
+  "date": "December 12, 2026",
+  "lastmod": "2026-12-12",
+  "readTime": "5 min read",
+  "excerpt": "Web push lets a server send a message through a push service to a browser, which wakes the site’s service worker to handle it. The browser may show a notification, but users must grant permission and the site must protect subscription details.",
+  "tags": [
+   "web push",
+   "Push API",
+   "service worker",
+   "browser notifications"
+  ]
+ },
+ {
+  "slug": "dnssec-explained-how-dns-signatures-protect-lookups",
+  "title": "What Is DNSSEC and How Does It Protect DNS Lookups?",
+  "category": "technology",
+  "date": "December 12, 2026",
+  "lastmod": "2026-12-12",
+  "readTime": "5 min read",
+  "excerpt": "DNSSEC adds digital signatures to DNS data so a validating resolver can check that a response matches the domain owner’s signed information. It helps detect forged or altered DNS answers, but it does not encrypt DNS traffic or make a website safe.",
+  "tags": [
+   "DNSSEC",
+   "DNS security",
+   "DNS signatures",
+   "domain lookups"
+  ]
+ },
+ {
+  "slug": "how-e-ink-displays-work-electronic-paper",
+  "title": "How Do E Ink Displays Work?",
+  "category": "technology",
+  "date": "December 12, 2026",
+  "lastmod": "2026-12-12",
+  "readTime": "5 min read",
+  "excerpt": "E Ink screens form images by moving charged pigment particles inside tiny capsules or cells with electric fields. The particles remain visible after the field changes, which is why an e-paper screen can hold an image without continuously refreshing it like a conventional display.",
+  "tags": [
+   "E Ink",
+   "electronic paper",
+   "e-reader display",
+   "electrophoretic display"
+  ]
+ },
+ {
+  "slug": "payment-tokenization-how-card-tokens-work",
+  "title": "What Is Payment Tokenization and How Does It Work?",
+  "category": "technology",
+  "date": "December 12, 2026",
+  "lastmod": "2026-12-12",
+  "readTime": "5 min read",
+  "excerpt": "Payment tokenization replaces a card’s primary account number with a constrained alternative value for transactions. A token can be limited to a device, merchant or transaction context, so exposure may be less useful than exposure of the underlying card number.",
+  "tags": [
+   "payment tokenization",
+   "EMV token",
+   "card security",
+   "digital wallet"
+  ]
+ },
+ {
+  "slug": "esim-remote-sim-provisioning-explained",
+  "title": "How Does eSIM Remote SIM Provisioning Work?",
+  "category": "technology",
+  "date": "December 12, 2026",
+  "lastmod": "2026-12-12",
+  "readTime": "5 min read",
+  "excerpt": "An eSIM lets a device securely download a mobile operator profile instead of relying only on a removable SIM card. Remote provisioning delivers and activates that profile, while the carrier still controls whether the plan can use its network.",
+  "tags": [
+   "eSIM",
+   "remote SIM provisioning",
+   "mobile operator profile",
+   "SIM card"
+  ]
+ },
+ {
+  "slug": "auracast-broadcast-audio-how-it-works",
+  "title": "How Does Auracast Broadcast Audio Work?",
+  "category": "technology",
+  "date": "December 12, 2026",
+  "lastmod": "2026-12-12",
+  "readTime": "5 min read",
+  "excerpt": "Auracast is Bluetooth broadcast audio: a transmitter advertises a stream, and compatible receivers join it through an assistant device. Here is how the three parts work and what the standard does not promise about every headset.",
+  "tags": [
+   "Auracast",
+   "Bluetooth broadcast audio",
+   "LE Audio",
+   "public audio streams"
+  ]
+ },
+ {
   "slug": "what-causes-thunder-and-lightning-heat-and-sound",
   "title": "What Causes Thunder and Lightning? Heat, Sound and Distance",
   "category": "technology",
