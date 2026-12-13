@@ -1,5 +1,185 @@
 [
  {
+  "slug": "raid-levels-explained-0-1-5-6-and-10",
+  "title": "RAID Levels Explained: 0, 1, 5, 6 and 10 Compared",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "6 min read",
+  "excerpt": "RAID combines two or more drives into one logical volume so the system sees a single disk. RAID 0 stripes data with no redundancy, RAID 1 mirrors it, RAID 5 and RAID 6 spread parity across the drives, and RAID 10 mirrors first and then stripes. RAID protects against a drive failure, not against a deleted file, a bad write or a lost array.",
+  "tags": [
+   "RAID",
+   "RAID 5",
+   "RAID 10",
+   "disk redundancy"
+  ]
+ },
+ {
+  "slug": "what-is-a-subnet-mask-and-cidr-notation",
+  "title": "What Is a Subnet Mask? What /24 Means in CIDR Notation",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "5 min read",
+  "excerpt": "A subnet mask marks which bits of an IP address identify the network and which identify the host. CIDR notation writes the same information as a slash and a number, so /24 means the first 24 bits are the network part and the last 8 are left for hosts, giving a block of 256 addresses.",
+  "tags": [
+   "subnet mask",
+   "CIDR",
+   "IPv4",
+   "networking"
+  ]
+ },
+ {
+  "slug": "what-is-ntp-and-why-computer-clocks-drift",
+  "title": "What Is NTP and Why Do Computer Clocks Drift?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "6 min read",
+  "excerpt": "NTP, the Network Time Protocol, keeps computer clocks aligned over a network. A client measures how far its own clock is from one or more time servers and disciplines it toward the correct time. Drift is the error that builds up between those corrections, because a real oscillator never runs at exactly the rate it should.",
+  "tags": [
+   "NTP",
+   "time synchronisation",
+   "stratum",
+   "clock drift"
+  ]
+ },
+ {
+  "slug": "what-is-a-tls-certificate-and-how-the-chain-of-trust-works",
+  "title": "What Is a TLS Certificate and How Does the Chain of Trust Work?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "6 min read",
+  "excerpt": "A TLS certificate binds a public key to a domain name and is signed by a certificate authority. Your browser and operating system already trust a small set of authority keys, and a server proves its identity by presenting a chain of certificates that leads back to one of them. The browser checks the signatures, the names and the validity dates before it accepts the connection.",
+  "tags": [
+   "TLS certificate",
+   "chain of trust",
+   "X.509",
+   "HTTPS"
+  ]
+ },
+ {
+  "slug": "what-is-a-ddos-attack-and-how-mitigation-works",
+  "title": "What Is a DDoS Attack and How Does Mitigation Work?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "6 min read",
+  "excerpt": "A denial-of-service attack makes a service unavailable to the people who need it by flooding it with traffic. When many machines attack together, usually a botnet of compromised devices, it is a distributed denial-of-service attack. Mitigation means filtering or rerouting the traffic, and having a recovery plan ready before an attack starts.",
+  "tags": [
+   "DDoS",
+   "denial of service",
+   "botnet",
+   "network security"
+  ]
+ },
+ {
+  "slug": "what-is-encrypted-dns-doh-and-dot",
+  "title": "What Is Encrypted DNS? DoH and DoT Explained",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "6 min read",
+  "excerpt": "Ordinary DNS queries travel across the network unencrypted, so anything on the path can read them or tamper with the answers. DNS over TLS wraps queries in an encrypted connection on port 853, and DNS over HTTPS sends them as HTTPS requests using the application/dns-message format. Both protect the query between your device and the resolver, not the rest of the connection.",
+  "tags": [
+   "DNS over HTTPS",
+   "DNS over TLS",
+   "DoH",
+   "encrypted DNS"
+  ]
+ },
+ {
+  "slug": "how-does-a-wind-turbine-work",
+  "title": "How Does a Wind Turbine Work?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "5 min read",
+  "excerpt": "A wind turbine turns the movement of air into electricity. Wind passing over the blades creates a pressure difference that produces lift, the rotor spins a generator, and the generator's output feeds the grid. Utility turbines range from about 100 kilowatts to several megawatts, and small machines below 100 kilowatts serve homes, farms and small businesses.",
+  "tags": [
+   "wind turbine",
+   "wind power",
+   "renewable energy",
+   "generator"
+  ]
+ },
+ {
+  "slug": "how-does-a-nuclear-power-plant-work",
+  "title": "How Does a Nuclear Power Plant Work?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "6 min read",
+  "excerpt": "A nuclear power plant makes electricity from the heat released when uranium atoms split. That heat boils water into steam, the steam spins a turbine, and the turbine drives a generator. The difference from a coal or gas plant is the heat source; the steam cycle that follows is the same.",
+  "tags": [
+   "nuclear power",
+   "nuclear fission",
+   "reactor",
+   "electricity generation"
+  ]
+ },
+ {
+  "slug": "ev-charging-levels-1-2-and-dc-fast-explained",
+  "title": "EV Charging Levels Explained: Level 1, Level 2 and DC Fast",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "6 min read",
+  "excerpt": "Electric cars charge at three levels. Level 1 uses a 120-volt household outlet, Level 2 uses 240-volt service and is the usual home setup, and DC fast charging can take under 20 minutes where Level 1 can take 20 hours or more. Actual speed also depends on the car's onboard charger and the battery's state of charge.",
+  "tags": [
+   "EV charging",
+   "Level 2 charger",
+   "DC fast charging",
+   "electric vehicles"
+  ]
+ },
+ {
+  "slug": "how-does-desalination-work",
+  "title": "How Does Desalination Work?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "6 min read",
+  "excerpt": "Desalination removes dissolved salt from water so it can be used for drinking, irrigation or industry. Most modern plants either force seawater through a membrane under pressure, which is reverse osmosis, or boil it and condense the vapour, which is distillation. Both need a lot of energy, which is why desalinated water usually costs more than water from rivers or aquifers.",
+  "tags": [
+   "desalination",
+   "reverse osmosis",
+   "seawater",
+   "water supply"
+  ]
+ },
+ {
+  "slug": "how-does-an-mri-scanner-work",
+  "title": "How Does an MRI Scanner Work?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "6 min read",
+  "excerpt": "An MRI scanner builds images from the magnetic behaviour of hydrogen nuclei in the water in your body. A strong magnet lines the protons up, a radiofrequency pulse knocks them out of alignment, and sensors record the energy released as they relax. Different tissues relax at different rates, and that difference is the contrast in the image.",
+  "tags": [
+   "MRI",
+   "medical imaging",
+   "magnetic resonance",
+   "fMRI"
+  ]
+ },
+ {
+  "slug": "how-does-a-lithium-ion-battery-work",
+  "title": "How Does a Lithium-Ion Battery Work?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "5 min read",
+  "excerpt": "A rechargeable lithium-ion battery stores energy by moving charged particles between two electrodes. Electrons travel through the external circuit while ions move through the electrolyte, and reversing that flow charges the cell. Over many cycles the chemistry does not reverse perfectly, which is why capacity and safety margins change with age.",
+  "tags": [
+   "lithium-ion battery",
+   "battery chemistry",
+   "rechargeable battery",
+   "energy storage"
+  ]
+ },
+ {
   "slug": "leo-vs-geostationary-satellite-internet-explained",
   "title": "LEO vs Geostationary Satellite Internet: What Changes?",
   "category": "technology",
