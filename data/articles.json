@@ -1,5 +1,185 @@
 [
  {
+  "slug": "what-are-spf-dkim-and-dmarc-email-authentication",
+  "title": "SPF, DKIM and DMARC Explained: How Email Authentication Works",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "4 min read",
+  "excerpt": "SPF lists the mail servers a domain allows to send on its behalf, DKIM attaches a cryptographic signature to each message, and DMARC publishes a policy that tells receivers what to do when those checks fail. Together they let a receiving server decide whether a message claiming to come from your domain really did. None of the three encrypts anything.",
+  "tags": [
+   "SPF",
+   "DKIM",
+   "DMARC",
+   "email authentication"
+  ]
+ },
+ {
+  "slug": "forward-proxy-vs-reverse-proxy-what-is-the-difference",
+  "title": "Forward Proxy vs Reverse Proxy: What Is the Difference?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "4 min read",
+  "excerpt": "A forward proxy sits in front of clients and makes requests on their behalf, so the server sees the proxy instead of the user. A reverse proxy sits in front of servers and answers clients on their behalf, so the client sees the proxy instead of the server. RFC 9110 calls the first a proxy and the second a gateway.",
+  "tags": [
+   "forward proxy",
+   "reverse proxy",
+   "nginx",
+   "web architecture"
+  ]
+ },
+ {
+  "slug": "what-is-a-json-web-token-and-how-does-it-work",
+  "title": "What Is a JSON Web Token (JWT) and How Does It Work?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "4 min read",
+  "excerpt": "A JSON Web Token is a compact, URL-safe string that carries claims about a subject, such as who a user is and when the token expires. It is a base64url-encoded header, payload and signature joined by periods, and the signature lets the receiver check that nothing was altered. A signed token is readable by anyone who holds it, so it hides nothing.",
+  "tags": [
+   "JWT",
+   "authentication",
+   "API security",
+   "JSON Web Token"
+  ]
+ },
+ {
+  "slug": "how-the-oauth-2-0-authorization-code-flow-works",
+  "title": "How the OAuth 2.0 Authorization Code Flow Works",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "4 min read",
+  "excerpt": "The authorization code flow lets an app get an access token without ever seeing the user's password. The app sends the user to the authorization server, the user approves, the server redirects back with a short-lived code, and the app exchanges that code for a token over a direct connection. RFC 6749 defines the flow and the four roles in it.",
+  "tags": [
+   "OAuth 2.0",
+   "authorization code",
+   "PKCE",
+   "access tokens"
+  ]
+ },
+ {
+  "slug": "what-is-webassembly-and-when-should-you-use-it",
+  "title": "What Is WebAssembly and When Should You Use It?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "4 min read",
+  "excerpt": "WebAssembly is a low-level bytecode format that browsers compile and run at near-native speed, and it is built as a compilation target for languages such as C, C++, Rust and C#. It does not replace JavaScript: a module is loaded and called from JavaScript, and the two share functions and memory. It pays off for heavy computation, not for ordinary page interactivity.",
+  "tags": [
+   "WebAssembly",
+   "Wasm",
+   "JavaScript",
+   "web performance"
+  ]
+ },
+ {
+  "slug": "how-search-engines-crawl-and-index-web-pages",
+  "title": "How Search Engines Crawl and Index Web Pages",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "4 min read",
+  "excerpt": "A search engine finds pages by following links and reading sitemaps, downloads them with a crawler, and stores an analysed copy in an index that answers queries. Google describes three stages: crawling, indexing and serving. Not every page that is crawled gets indexed, and no payment buys a faster crawl.",
+  "tags": [
+   "search engine",
+   "crawling",
+   "indexing",
+   "Googlebot"
+  ]
+ },
+ {
+  "slug": "json-ld-structured-data-how-to-add-it-and-what-it-does",
+  "title": "JSON-LD Structured Data: How to Add It and What It Does",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "4 min read",
+  "excerpt": "JSON-LD is a way to describe a page's content in a script tag using schema.org vocabulary, so search engines can read facts such as an article's author or a recipe's cook time without guessing from the text. Google supports three formats and recommends JSON-LD as the easiest to maintain. It can make a page eligible for rich results, but it does not guarantee them.",
+  "tags": [
+   "JSON-LD",
+   "structured data",
+   "schema.org",
+   "SEO"
+  ]
+ },
+ {
+  "slug": "load-balancing-algorithms-explained-round-robin-least-connections-and-ip-hash",
+  "title": "Load Balancing Algorithms Explained: Round Robin, Least Connections and IP Hash",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "4 min read",
+  "excerpt": "A load balancer spreads requests across several servers so no single one is overwhelmed. Round robin hands them out in turn, least connections sends each request to the server with the fewest active connections, and IP hash picks a server from a hash of the client's address so the same client keeps landing on it. nginx uses round robin by default.",
+  "tags": [
+   "load balancing",
+   "round robin",
+   "least connections",
+   "nginx"
+  ]
+ },
+ {
+  "slug": "wcag-contrast-ratio-how-to-check-text-against-4-5-1",
+  "title": "WCAG Contrast Ratio: How to Check Text Against 4.5:1",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "4 min read",
+  "excerpt": "WCAG's contrast minimum asks for a ratio of at least 4.5:1 between text and its background, and 3:1 for large text, which the guidelines define as 18 point or 14 point bold. The ratio compares the relative luminance of the two colours. The values are thresholds, not targets: 4.499:1 does not meet 4.5:1.",
+  "tags": [
+   "WCAG",
+   "contrast ratio",
+   "accessibility",
+   "colour"
+  ]
+ },
+ {
+  "slug": "how-to-test-your-home-internet-speed-and-read-the-results",
+  "title": "How to Test Your Home Internet Speed and Read the Results",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "4 min read",
+  "excerpt": "A speed test measures latency, download speed and upload speed, in milliseconds and megabits per second. Test on a wired connection when you can, run it more than once at different times, and compare the result with what your plan promises rather than with a headline number. The FCC's current benchmark for fixed broadband is 100 Mbps down and 20 Mbps up.",
+  "tags": [
+   "internet speed",
+   "speed test",
+   "broadband",
+   "Wi-Fi"
+  ]
+ },
+ {
+  "slug": "what-is-the-polar-vortex-and-why-it-brings-cold-snaps",
+  "title": "What Is the Polar Vortex and Why Does It Bring Cold Snaps?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "4 min read",
+  "excerpt": "The polar vortex is a band of strong westerly winds in the stratosphere, roughly 10 to 30 miles above the North Pole, that forms every winter around a pool of extremely cold air. When it weakens, shifts or splits, the polar jet stream below often turns wavy and cold air can spill into the mid-latitudes. It is not a storm that travels south.",
+  "tags": [
+   "polar vortex",
+   "stratosphere",
+   "jet stream",
+   "winter weather"
+  ]
+ },
+ {
+  "slug": "what-is-lake-effect-snow-and-how-does-it-form",
+  "title": "What Is Lake-Effect Snow and How Does It Form?",
+  "category": "technology",
+  "date": "December 13, 2026",
+  "lastmod": "2026-12-13",
+  "readTime": "4 min read",
+  "excerpt": "Lake-effect snow forms when cold air moves over a large, unfrozen lake, picks up warmth and moisture from the water, and releases it as snow on the downwind shore. It falls in narrow, intense bands that can bury one town and leave the next one clear. Wind direction decides who gets hit.",
+  "tags": [
+   "lake-effect snow",
+   "Great Lakes",
+   "winter weather",
+   "snow bands"
+  ]
+ },
+ {
   "slug": "raid-levels-explained-0-1-5-6-and-10",
   "title": "RAID Levels Explained: 0, 1, 5, 6 and 10 Compared",
   "category": "technology",
