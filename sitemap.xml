@@ -576,6 +576,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/ev-charging-levels-1-2-and-dc-fast-explained.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/evening-routine-for-better-sleep.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
@@ -921,8 +926,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/how-does-a-lithium-ion-battery-work.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/how-does-a-microwave-oven-heat-food.html</loc>
     <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/how-does-a-nuclear-power-plant-work.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -933,6 +948,21 @@
   <url>
     <loc>https://publication.today/articles/how-does-a-suspension-bridge-work.html</loc>
     <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/how-does-a-wind-turbine-work.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/how-does-an-mri-scanner-work.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/how-does-desalination-work.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1901,6 +1931,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/raid-levels-explained-0-1-5-6-and-10.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/razor-bumps-causes-prevention-and-how-to-treat-them.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
@@ -2361,6 +2396,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-ddos-attack-and-how-mitigation-works.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-a-dead-zone-ocean-hypoxia-explained.html</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
@@ -2406,6 +2446,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-subnet-mask-and-cidr-notation.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-a-tls-certificate-and-how-the-chain-of-trust-works.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-a-tsunami-causes-speed-and-warning-signs.html</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
@@ -2441,6 +2491,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-encrypted-dns-doh-and-dot.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-end-to-end-encryption-and-which-messaging-apps-use-it.html</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
@@ -2458,6 +2513,11 @@
   <url>
     <loc>https://publication.today/articles/what-is-nfc-how-tap-to-pay-works-and-whether-it-is-safe.html</loc>
     <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-ntp-and-why-computer-clocks-drift.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
