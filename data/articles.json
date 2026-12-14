@@ -1,5 +1,185 @@
 [
  {
+  "slug": "containers-vs-virtual-machines-what-is-the-difference",
+  "title": "Containers vs Virtual Machines: What Is the Difference?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "5 min read",
+  "excerpt": "A container is an ordinary process that runs in isolation and shares the host machine's kernel. A virtual machine boots its own complete operating system, including its own kernel, on top of a hypervisor. That one difference, a shared kernel versus a separate one, explains why a container starts in about a second while a VM takes far longer, and why a VM's isolation is stronger.",
+  "tags": [
+   "containers",
+   "virtual machines",
+   "docker",
+   "virtualisation"
+  ]
+ },
+ {
+  "slug": "what-is-retrieval-augmented-generation-and-how-does-it-work",
+  "title": "What Is Retrieval-Augmented Generation and How Does It Work?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "Retrieval-augmented generation pairs a language model with a search step: before the model answers, a retriever finds relevant documents and those passages go into the prompt. The model then writes from the material it was given rather than from its training weights alone. The term comes from a 2020 paper by Patrick Lewis and colleagues, who combined a pre-trained sequence-to-sequence model with a dense vector index of Wikipedia.",
+  "tags": [
+   "RAG",
+   "retrieval",
+   "language models",
+   "vector search"
+  ]
+ },
+ {
+  "slug": "what-is-a-bloom-filter-and-how-does-it-work",
+  "title": "What Is a Bloom Filter and How Does It Work?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "5 min read",
+  "excerpt": "A Bloom filter is a probabilistic data structure that answers one question, whether an item is in a set, using a fixed and small amount of memory. It can prove an item is absent, but it can only estimate that an item is present. Redis's documentation states the trade-off directly: it stores hashed representations instead of the items, which is why it is fast and compact and why false positives are possible.",
+  "tags": [
+   "bloom filter",
+   "data structures",
+   "redis",
+   "caching"
+  ]
+ },
+ {
+  "slug": "websockets-vs-server-sent-events-which-to-use",
+  "title": "WebSockets vs Server-Sent Events: Which Should You Use?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "5 min read",
+  "excerpt": "A WebSocket is a two-way connection: the browser and the server can each send messages at any time. Server-sent events are one-way, a single HTTP response the server keeps open to push updates to the browser. If only the server talks, server-sent events are simpler to run; if both sides need to talk, you need a WebSocket or a comparable transport.",
+  "tags": [
+   "websockets",
+   "server-sent events",
+   "realtime",
+   "http"
+  ]
+ },
+ {
+  "slug": "what-is-anycast-and-how-does-it-route-traffic",
+  "title": "What Is Anycast and How Does It Route Traffic?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "5 min read",
+  "excerpt": "Anycast means advertising the same IP address from several separate locations, so each packet is delivered to whichever location the routing system treats as closest. RFC 4786, the IETF's best-current-practice document for anycast services, defines it as making a service address available in multiple discrete, autonomous locations so that datagrams are routed to one of several available locations. The client asks for one address and never learns which site answered.",
+  "tags": [
+   "anycast",
+   "routing",
+   "BGP",
+   "networking"
+  ]
+ },
+ {
+  "slug": "what-is-a-vector-database-and-how-does-similarity-search-work",
+  "title": "What Is a Vector Database and How Does Similarity Search Work?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "A vector database stores lists of numbers, called embeddings, and finds the ones closest to a query vector. Closeness is measured by a distance function such as cosine distance or L2 distance, and an index makes the search fast enough to run over millions of rows. pgvector, the Postgres extension, supports both exact and approximate nearest-neighbour search over single-precision, half-precision, binary and sparse vectors.",
+  "tags": [
+   "vector database",
+   "embeddings",
+   "pgvector",
+   "similarity search"
+  ]
+ },
+ {
+  "slug": "git-cherry-pick-how-to-copy-a-commit-to-another-branch",
+  "title": "Git Cherry-Pick: How to Copy a Commit to Another Branch",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "5 min read",
+  "excerpt": "Cherry-pick applies the change a commit introduced onto your current branch and records a new commit for it. The original commit stays where it was, so you end up with two commits carrying the same change and different hashes. Git's documentation defines the command as taking one or more existing commits, applying the change each introduces, and recording a new commit for each.",
+  "tags": [
+   "git",
+   "cherry-pick",
+   "version control",
+   "backporting"
+  ]
+ },
+ {
+  "slug": "how-to-write-a-gitignore-that-works",
+  "title": "How to Write a .gitignore That Works",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "5 min read",
+  "excerpt": "A .gitignore file lists patterns for paths Git should not track, and Git applies those patterns in a fixed order of precedence. Most broken files fail for one of two reasons: a negation rule that cannot work because a parent directory is excluded, or a file that was already committed and is therefore still tracked. Both behaviours are documented, not bugs.",
+  "tags": [
+   "git",
+   "gitignore",
+   "version control",
+   "workflow"
+  ]
+ },
+ {
+  "slug": "token-bucket-vs-leaky-bucket-vs-sliding-window-rate-limiting",
+  "title": "Token Bucket vs Leaky Bucket vs Sliding Window: Rate Limiting Compared",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "A token bucket fills with tokens at a steady rate and spends one per request, so it allows short bursts up to the bucket size. A leaky bucket smooths traffic to a fixed output rate and delays or rejects the excess. A sliding window counts requests over a moving interval, which makes it the better fit when you need a hard limit per period.",
+  "tags": [
+   "rate limiting",
+   "token bucket",
+   "api",
+   "traffic"
+  ]
+ },
+ {
+  "slug": "what-is-a-merkle-tree-and-how-does-it-verify-data",
+  "title": "What Is a Merkle Tree and How Does It Verify Data?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "A Merkle tree is a binary tree in which every node is a hash of its children, ending in a single root hash that stands for the whole data set. Proving that one item is included needs only the hashes along its path to the root, not the other items. Certificate Transparency is built on this structure, and RFC 9162 defines the hash tree it uses.",
+  "tags": [
+   "merkle tree",
+   "hashing",
+   "certificate transparency",
+   "cryptography"
+  ]
+ },
+ {
+  "slug": "what-is-an-idempotency-key-and-why-payment-apis-require-one",
+  "title": "What Is an Idempotency Key and Why Do Payment APIs Require One?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "5 min read",
+  "excerpt": "An idempotency key is a unique string the client sends with a request so the server can recognise a retry and return the original result instead of doing the work twice. Payment APIs require one because a network timeout tells you nothing about whether the charge happened. Stripe's documentation describes saving the status code and body of the first request and returning that saved response to retries that carry the same key.",
+  "tags": [
+   "idempotency",
+   "payments",
+   "API design",
+   "retries"
+  ]
+ },
+ {
+  "slug": "how-to-set-up-ssh-key-authentication",
+  "title": "How to Set Up SSH Key Authentication",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "5 min read",
+  "excerpt": "SSH key authentication replaces a password with a key pair: a private key that stays on your machine and a public key you hand to the server. You generate the pair once, add the public half to the service, and every later connection is proved by signing a challenge with the private half. The private key never travels.",
+  "tags": [
+   "ssh",
+   "authentication",
+   "git",
+   "security"
+  ]
+ },
+ {
   "slug": "what-are-spf-dkim-and-dmarc-email-authentication",
   "title": "SPF, DKIM and DMARC Explained: How Email Authentication Works",
   "category": "technology",
