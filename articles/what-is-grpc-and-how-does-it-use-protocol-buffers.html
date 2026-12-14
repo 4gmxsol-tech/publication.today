@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Is gRPC and How Does It Use Protocol Buffers?</title><meta name="description" content="gRPC lets a client call a method on a server in another process as though it were a local function, with the service and its messages defined in a .proto file. A compiler plugin generates client and server code from that file, and the messages travel as Protocol Buffers over HTTP/2 framing. The result is a typed contract both sides compile against instead of hand-written request code.">
+<link rel="canonical" href="https://publication.today/articles/what-is-grpc-and-how-does-it-use-protocol-buffers.html"><meta property="og:type" content="article"><meta property="og:site_name" content="Publication Today"><meta property="og:title" content="What Is gRPC and How Does It Use Protocol Buffers?"><meta property="og:description" content="gRPC lets a client call a method on a server in another process as though it were a local function, with the service and its messages defined in a .proto file. A compiler plugin generates client and server code from that file, and the messages travel as Protocol Buffers over HTTP/2 framing. The result is a typed contract both sides compile against instead of hand-written request code."><meta property="og:url" content="https://publication.today/articles/what-is-grpc-and-how-does-it-use-protocol-buffers.html"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is gRPC and How Does It Use Protocol Buffers?", "description": "gRPC lets a client call a method on a server in another process as though it were a local function, with the service and its messages defined in a .proto file. A compiler plugin generates client and server code from that file, and the messages travel as Protocol Buffers over HTTP/2 framing. The result is a typed contract both sides compile against instead of hand-written request code.", "author": {"@type": "Organization", "name": "Publication Today Editorial"}, "publisher": {"@type": "Organization", "name": "Publication Today", "url": "https://publication.today/"}, "datePublished": "2026-12-14", "dateModified": "2026-12-14", "mainEntityOfPage": "https://publication.today/articles/what-is-grpc-and-how-does-it-use-protocol-buffers.html", "articleSection": "Technology", "keywords": "grpc, protocol buffers, grpc vs rest, protobuf, rpc api"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does gRPC only work with Protocol Buffers?", "acceptedAnswer": {"@type": "Answer", "text": "No. Protocol Buffers are the default IDL and message format, but the gRPC introduction says other data formats such as JSON can be used."}}, {"@type": "Question", "name": "Do both sides need the same language?", "acceptedAnswer": {"@type": "Answer", "text": "No. Because the contract is the .proto file, a server written in one supported language can serve clients written in another."}}, {"@type": "Question", "name": "How is gRPC different from a REST call?", "acceptedAnswer": {"@type": "Answer", "text": "A gRPC call invokes a named method with a typed message, while a REST call acts on a resource through HTTP methods. gRPC also supports streaming calls in both directions."}}, {"@type": "Question", "name": "What happens if a call hangs?", "acceptedAnswer": {"@type": "Answer", "text": "The client can set a deadline with each call. The core concepts page describes deadlines and timeouts as part of a call, and the server is told the deadline when the RPC is invoked."}}]}</script><link rel="stylesheet" href="../assets/css/styles.css"></head>
+<body><div class="topline"><div class="container topline-inner"><span>Curiosity for a healthier, better everyday.</span><span>THE DAILY EDIT</span></div></div>
+<header class="site-header"><div class="container header-main"><a class="wordmark" href="../index.html">publication<span>.</span><em>today</em></a><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="../section-health.html">Health</a><a href="../section-nutrition.html">Nutrition</a><a href="../section-wellness.html">Wellness</a><a href="../section-technology.html">Technology</a></nav><a class="header-cta" href="../index.html#latest">All stories &#8599;</a></div></header>
+<main><div class="container"><article class="article-page"><div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../section-technology.html">Technology</a></div><p class="eyebrow">TECHNOLOGY &middot; 6 MIN READ &middot; DECEMBER 14, 2026</p><h1>What Is gRPC and How Does It Use Protocol Buffers?</h1><p class="article-lead">gRPC lets a client call a method on a server in another process as though it were a local function, with the service and its messages defined in a .proto file. A compiler plugin generates client and server code from that file, and the messages travel as Protocol Buffers over HTTP/2 framing. The result is a typed contract both sides compile against instead of hand-written request code.</p><div class="article-meta"><span>Publication Today Editorial</span><span>Published December 14, 2026</span></div><div class="article-visual visual-technology" style="height:300px;margin:28px 0"><img src="../assets/images/technology.svg" alt="Technology editorial illustration" loading="lazy"><span class="visual-glyph" aria-hidden="true">&#9636;</span></div><div class="article-body"><h2>What is gRPC?</h2>
+<p>gRPC is a framework for remote procedure calls. The official introduction describes the basic idea: a client application can call a method on a server application on a different machine as if it were a local object.</p>
+<p>You define a service and its methods, with their parameters and return types, and both sides work from that definition. On the server side, the server implements the interface. On the client side, a stub provides the same methods.</p>
+<h2>Where do Protocol Buffers fit in?</h2>
+<p>Protocol Buffers are the default interface definition language and message format. You write a <code>.proto</code> file describing messages as records of named fields, and a compiler plugin generates the code that reads, writes and serialises them.</p>
+<pre><code>service Greeter {
+  rpc SayHello (HelloRequest) returns (HelloReply) {}
+}
+
+message HelloRequest {
+  string name = 1;
+}
+
+message HelloReply {
+  string message = 1;
+}</code></pre>
+<p>Running <code>protoc</code> on that file produces data access classes in your chosen language, with accessors for each field and methods to serialise the whole structure to bytes and parse it back.</p>
+<p>The format is not mandatory. The introduction says other data formats, such as JSON, can be used, but Protocol Buffers are the default.</p>
+<h2>What do the four kinds of call look like?</h2>
+<table>
+<thead><tr><th>Type</th><th>Client sends</th><th>Server sends</th></tr></thead>
+<tbody>
+<tr><td>Unary</td><td>One request</td><td>One response, like a normal function call</td></tr>
+<tr><td>Server streaming</td><td>One request</td><td>A stream of messages, read until it ends</td></tr>
+<tr><td>Client streaming</td><td>A stream of messages</td><td>One response, typically after the stream ends</td></tr>
+<tr><td>Bidirectional streaming</td><td>A read-write stream</td><td>A read-write stream, both sides independent</td></tr>
+</tbody>
+</table>
+<p>Ordering is guaranteed within an individual call. The documentation says so for server-streaming and client-streaming calls, and for bidirectional calls it says the order of messages in each stream is preserved even though the two streams operate independently.</p>
+<h2>What carries the bytes?</h2>
+<p>HTTP/2. The gRPC over HTTP2 document describes gRPC as carried over HTTP/2 framing, with each request sent as HTTP/2 headers followed by length-prefixed messages, and the method posted as <code>:method POST</code>.</p>
+<p>That choice matters in practice: HTTP/2 multiplexes several calls over one connection, which is why many small RPCs do not each pay for a new connection.</p>
+<h2>How do you handle a slow call?</h2>
+<p>With a deadline. The core concepts page describes deadlines and timeouts as part of a call, and in the unary flow the server is notified of the deadline when the RPC is invoked. Metadata travels with the call too, both from client to server and in the server's initial and trailing metadata.</p>
+<h2>Why use it instead of plain HTTP endpoints?</h2>
+<ul>
+<li>The contract is a file both sides compile against, so a field type mismatch is caught when you build, not when a request arrives.</li>
+<li>Generated client code means no hand-written request and parsing layer per language.</li>
+<li>Streaming is part of the model rather than an add-on.</li>
+<li>A server in one supported language can serve clients in another, which is the case the documentation gives with a Java server and Go, Python or Ruby clients.</li>
+</ul>
+<p>The trade-off is the tooling. gRPC needs generated code and an HTTP/2-capable stack, so a simple public endpoint that a browser calls directly is often still served over plain HTTP.</p>
+<h2>Source and verification</h2>
+<p>The call model, the <code>.proto</code> example, the four call types and the ordering guarantee come from the gRPC introduction and core concepts pages. The HTTP/2 framing description comes from the gRPC over HTTP2 protocol document.</p>
+<ul>
+<li><a href="https://grpc.io/docs/what-is-grpc/introduction/" rel="noopener">gRPC: Introduction</a></li>
+<li><a href="https://grpc.io/docs/what-is-grpc/core-concepts/" rel="noopener">gRPC: Core concepts</a></li>
+<li><a href="https://github.com/grpc/grpc/blob/master/doc/PROTOCOL-HTTP2.md" rel="noopener">gRPC over HTTP2 protocol document</a></li>
+</ul>
+<h2>Related guides</h2>
+<ul>
+<li><a href="what-is-an-api-explained-with-everyday-examples.html">What Is an API? Explained With Everyday Examples</a></li>
+<li><a href="http-1-1-vs-http-2-vs-http-3-what-changed.html">HTTP/1.1 vs HTTP/2 vs HTTP/3: What Changed</a></li>
+<li><a href="what-is-a-json-web-token-and-how-does-it-work.html">What Is a JSON Web Token and How Does It Work?</a></li>
+</ul><h2>Frequently asked questions</h2><h3>Does gRPC only work with Protocol Buffers?</h3><p>No. Protocol Buffers are the default IDL and message format, but the gRPC introduction says other data formats such as JSON can be used.</p><h3>Do both sides need the same language?</h3><p>No. Because the contract is the .proto file, a server written in one supported language can serve clients written in another.</p><h3>How is gRPC different from a REST call?</h3><p>A gRPC call invokes a named method with a typed message, while a REST call acts on a resource through HTTP methods. gRPC also supports streaming calls in both directions.</p><h3>What happens if a call hangs?</h3><p>The client can set a deadline with each call. The core concepts page describes deadlines and timeouts as part of a call, and the server is told the deadline when the RPC is invoked.</p></div><div class="article-disclaimer">Editorial note: The description of gRPC and Protocol Buffers follows the official gRPC introduction and core concepts pages and the gRPC over HTTP2 protocol document, read on December 14, 2026. Implementations and language support differ, so check your runtime's documentation.</div></article></div></main>
+<footer class="site-footer"><div class="container footer-top"><a class="wordmark wordmark-footer" href="../index.html">publication<span>.</span><em>today</em></a><p>Ideas for a better everyday.</p><a class="back-top" href="#">Back to top &#8593;</a></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> Publication Today</span><span>Independent ideas. Everyday perspective.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script src="/assets/js/adsterra-ads.js" defer></script>
+</body></html>

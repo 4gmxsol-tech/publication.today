@@ -1,5 +1,187 @@
 [
  {
+  "slug": "what-is-a-kubernetes-pod-and-how-does-it-differ-from-a-container",
+  "title": "What Is a Kubernetes Pod and How Does It Differ from a Container?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "5 min read",
+  "excerpt": "A Pod is the smallest unit Kubernetes creates and manages, and it wraps one or more containers that share a network address, storage and a schedule. A container is a single isolated process; a Pod is the group Kubernetes places on a node together. The Kubernetes documentation calls a Pod an application-specific logical host and says the one-container-per-Pod model is the most common case.",
+  "tags": [
+   "kubernetes",
+   "containers",
+   "pods",
+   "orchestration"
+  ]
+ },
+ {
+  "slug": "what-is-a-database-index-and-how-does-a-b-tree-make-queries-faster",
+  "title": "What Is a Database Index and How Does a B-Tree Make Queries Faster?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "An index is a separate structure that lets the database find rows without reading the whole table. PostgreSQL creates a B-tree by default, and a B-tree keeps keys in sorted order so an equality or range lookup walks a few levels of the tree instead of scanning every row. The cost is that every insert, update and delete has to maintain the index too.",
+  "tags": [
+   "databases",
+   "indexes",
+   "b-tree",
+   "postgresql",
+   "sql"
+  ]
+ },
+ {
+  "slug": "how-does-apache-kafka-work-topics-partitions-and-ordering",
+  "title": "How Does Apache Kafka Work? Topics, Partitions and Ordering",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "Kafka stores events in topics, splits each topic into partitions spread across brokers, and appends every new event to one of those partitions. Events that share a key always land in the same partition, which is how Kafka guarantees that a consumer reads one partition's events in the order they were written. Each partition is replicated across brokers, and the documentation calls a replication factor of three a common production setting.",
+  "tags": [
+   "kafka",
+   "event streaming",
+   "distributed systems",
+   "messaging"
+  ]
+ },
+ {
+  "slug": "what-is-zero-trust-architecture-and-how-does-it-work",
+  "title": "What Is Zero Trust Architecture and How Does It Work?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "Zero trust architecture is a security model that grants no implicit trust based on where a device or account sits on the network, and instead authenticates and authorizes every request to a resource. NIST Special Publication 800-207 defines it around seven tenets and a policy decision point that evaluates each access request before a policy enforcement point lets it through. The publication is explicit that it is not a single deployment plan.",
+  "tags": [
+   "security",
+   "zero trust",
+   "networking",
+   "nist"
+  ]
+ },
+ {
+  "slug": "how-to-prevent-sql-injection-with-prepared-statements",
+  "title": "How Do Prepared Statements Prevent SQL Injection?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "SQL injection happens when untrusted data becomes part of a query's syntax, so the attacker's text changes the logic of the statement. A prepared statement avoids that by sending the query structure and the data values separately, so a value like tom' or '1'='1 is compared as a literal string instead of being parsed as SQL. OWASP's guidance is to parameterize every dynamic value and to map anything that cannot be parameterized, such as a column name, to a fixed list the application controls.",
+  "tags": [
+   "security",
+   "sql",
+   "sql injection",
+   "owasp",
+   "databases"
+  ]
+ },
+ {
+  "slug": "blue-green-vs-canary-deployment-what-is-the-difference",
+  "title": "Blue-Green vs Canary Deployment: What Is the Difference?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "Blue-green deployment runs two production environments and switches all traffic from one to the other at cut-over, which makes rollback a matter of switching back. A canary release sends the change to a small part of the service first, compares it against the unchanged control, and decides from that whether to continue. Blue-green is a switch; canary is a measured partial rollout.",
+  "tags": [
+   "deployment",
+   "devops",
+   "release engineering",
+   "sre"
+  ]
+ },
+ {
+  "slug": "what-is-grpc-and-how-does-it-use-protocol-buffers",
+  "title": "What Is gRPC and How Does It Use Protocol Buffers?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "gRPC lets a client call a method on a server in another process as though it were a local function, with the service and its messages defined in a .proto file. A compiler plugin generates client and server code from that file, and the messages travel as Protocol Buffers over HTTP/2 framing. The result is a typed contract both sides compile against instead of hand-written request code.",
+  "tags": [
+   "grpc",
+   "protocol buffers",
+   "apis",
+   "microservices"
+  ]
+ },
+ {
+  "slug": "graphql-vs-rest-what-is-the-difference",
+  "title": "GraphQL vs REST: What Is the Difference?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "REST exposes resources at URLs and uses HTTP methods to act on them, while GraphQL exposes one typed schema and lets the client name exactly the fields it wants. A GraphQL server returns data in the shape of the query and puts any errors in a separate top-level key. REST spreads a response across endpoints; GraphQL can follow relationships in a single request.",
+  "tags": [
+   "graphql",
+   "rest",
+   "apis",
+   "web development"
+  ]
+ },
+ {
+  "slug": "what-is-eventual-consistency-and-what-the-cap-theorem-says",
+  "title": "What Is Eventual Consistency and What Does the CAP Theorem Say?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "7 min read",
+  "excerpt": "The CAP theorem says a networked shared-data system can have at most two of consistency, availability and partition tolerance, and in practice partitions happen, so designers choose how to behave while one is under way. Eventual consistency is the choice to keep answering requests and let replicas converge afterwards. Eric Brewer, who formulated CAP, has argued that the familiar two-of-three shorthand misleads, because partitions are rare and the trade-off can be made per operation.",
+  "tags": [
+   "distributed systems",
+   "cap theorem",
+   "databases",
+   "consistency"
+  ]
+ },
+ {
+  "slug": "what-is-webrtc-and-how-does-a-browser-video-call-connect",
+  "title": "What Is WebRTC and How Does a Browser Video Call Connect?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "WebRTC is a set of protocols and browser APIs that let two browsers send audio, video and data directly to each other. A signaling channel, usually a web server or WebSocket, carries the session descriptions and network candidates, and then the media itself takes a direct path between the peers. If no direct path exists, a relay carries the traffic instead.",
+  "tags": [
+   "webrtc",
+   "video calls",
+   "networking",
+   "browsers"
+  ]
+ },
+ {
+  "slug": "what-are-container-image-layers-and-how-do-digests-work",
+  "title": "What Are Container Image Layers and How Do Digests Work?",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "A container image is a manifest, a configuration and an ordered set of filesystem layers, and each layer is a tar archive holding only the changes made by one build step. Every layer is named by a digest, which is a hash of its bytes, so a client can download a layer from anywhere and check that it arrived unmodified. The OCI Image Format Specification defines these parts so different tools can build, move and run the same image.",
+  "tags": [
+   "containers",
+   "docker",
+   "oci",
+   "images"
+  ]
+ },
+ {
+  "slug": "how-to-create-an-ssh-tunnel-local-and-remote-port-forwarding",
+  "title": "How to Create an SSH Tunnel with Local and Remote Port Forwarding",
+  "category": "technology",
+  "date": "December 14, 2026",
+  "lastmod": "2026-12-14",
+  "readTime": "6 min read",
+  "excerpt": "An SSH tunnel carries another connection inside an encrypted SSH session, so a service that is only reachable from one machine can be used from another. Local forwarding (-L) listens on your machine and sends the traffic out from the remote end; remote forwarding (-R) does the reverse. The OpenSSH manual describes both as port forwardings over the secure channel.",
+  "tags": [
+   "ssh",
+   "networking",
+   "security",
+   "linux"
+  ]
+ },
+ {
   "slug": "containers-vs-virtual-machines-what-is-the-difference",
   "title": "Containers vs Virtual Machines: What Is the Difference?",
   "category": "technology",
