@@ -1,5 +1,195 @@
 [
  {
+  "slug": "what-are-caa-records-and-how-do-they-restrict-certificate-issuance",
+  "title": "What Are CAA Records and How Do They Restrict Certificate Issuance?",
+  "category": "technology",
+  "date": "December 15, 2026",
+  "lastmod": "2026-12-15",
+  "readTime": "6 min read",
+  "excerpt": "A CAA record is a DNS record in which a domain holder names the certificate authorities allowed to issue certificates for that domain. Before issuing, a compliant CA must look up the relevant CAA set and must not issue unless the request fits it. CAA narrows who may issue; it plays no part in certificate validation, and the specification calls conformance necessary but not sufficient for issuance.",
+  "tags": [
+   "dns",
+   "certificates",
+   "caa",
+   "tls",
+   "security"
+  ]
+ },
+ {
+  "slug": "what-is-the-tcp-three-way-handshake",
+  "title": "What Is the TCP Three-Way Handshake?",
+  "category": "technology",
+  "date": "December 15, 2026",
+  "lastmod": "2026-12-15",
+  "readTime": "6 min read",
+  "excerpt": "The three-way handshake is the exchange that opens a TCP connection: each side sends its initial sequence number and receives confirmation that the other side got it. It takes three messages because the second and third steps of the sequence can travel in one segment. The handshake exists because sequence numbers are not tied to a global clock, so a receiver has to ask the sender to verify the opening segment.",
+  "tags": [
+   "tcp",
+   "networking",
+   "protocols",
+   "internet"
+  ]
+ },
+ {
+  "slug": "what-is-punycode-and-how-do-internationalized-domain-names-work",
+  "title": "What Is Punycode and How Do Internationalized Domain Names Work?",
+  "category": "technology",
+  "date": "December 15, 2026",
+  "lastmod": "2026-12-15",
+  "readTime": "6 min read",
+  "excerpt": "Punycode is a transfer encoding that turns a Unicode string into an ASCII string, reversibly and uniquely, so a name written in any script can be carried in the domain name system. ASCII characters stay as they are and the rest are represented with characters allowed in a host name label. IDNA puts the prefix xn-- in front of the encoded label, and RFC 5890 limits the encoded part to 59 characters because a DNS label cannot exceed 63 octets.",
+  "tags": [
+   "dns",
+   "idna",
+   "punycode",
+   "domains",
+   "unicode"
+  ]
+ },
+ {
+  "slug": "what-is-hsts-and-how-does-strict-transport-security-work",
+  "title": "What Is HSTS and How Does Strict-Transport-Security Work?",
+  "category": "technology",
+  "date": "December 15, 2026",
+  "lastmod": "2026-12-15",
+  "readTime": "6 min read",
+  "excerpt": "HTTP Strict Transport Security is a policy a site states in a response header, and once a browser has noted it, insecure references to that host are rewritten to secure ones. The header has one required directive, max-age in seconds, and one optional directive, includeSubDomains. It protects against protocol downgrade and cookie hijacking, but only for a host the browser has already recorded, and a header received over plain HTTP is ignored.",
+  "tags": [
+   "https",
+   "hsts",
+   "security",
+   "http",
+   "browsers"
+  ]
+ },
+ {
+  "slug": "what-is-certificate-transparency-and-how-do-ct-logs-work",
+  "title": "What Is Certificate Transparency and How Do CT Logs Work?",
+  "category": "technology",
+  "date": "December 15, 2026",
+  "lastmod": "2026-12-15",
+  "readTime": "6 min read",
+  "excerpt": "Certificate Transparency is a system of public, append-only logs that record the certificates certificate authorities issue. A log answers a submission with a signed certificate timestamp, a promise to include the certificate in its Merkle tree within a fixed maximum merge delay. The logs do not stop a misissued certificate, but they make it discoverable by anyone watching for names they own.",
+  "tags": [
+   "tls",
+   "certificates",
+   "security",
+   "transparency",
+   "logs"
+  ]
+ },
+ {
+  "slug": "what-is-subresource-integrity-and-how-does-the-integrity-attribute-work",
+  "title": "What Is Subresource Integrity and How Does the Integrity Attribute Work?",
+  "category": "technology",
+  "date": "December 15, 2026",
+  "lastmod": "2026-12-15",
+  "readTime": "6 min read",
+  "excerpt": "Subresource Integrity lets a page state the cryptographic digest a script or stylesheet must have, so the browser refuses to run or apply it if the bytes do not match. The integrity attribute carries a base64 digest with an algorithm token, and sha256, sha384 and sha512 are the allowed tokens. It only works with CORS, and a failed check produces a network error rather than a silently degraded page.",
+  "tags": [
+   "security",
+   "web",
+   "html",
+   "csp",
+   "cdn"
+  ]
+ },
+ {
+  "slug": "what-is-a-webhook-and-how-does-it-differ-from-polling-an-api",
+  "title": "What Is a Webhook and How Does It Differ from Polling an API?",
+  "category": "technology",
+  "date": "December 15, 2026",
+  "lastmod": "2026-12-15",
+  "readTime": "5 min read",
+  "excerpt": "A webhook is a subscription: you give a service a URL and a list of events, and it sends an HTTP request to that URL when one of those events happens. Polling asks the API again and again whether anything is new. Webhooks use fewer requests and arrive close to real time, but the receiver has to verify that each delivery really came from the sender.",
+  "tags": [
+   "webhooks",
+   "apis",
+   "integration",
+   "security"
+  ]
+ },
+ {
+  "slug": "what-is-a-message-queue-and-how-does-amqp-route-messages",
+  "title": "What Is a Message Queue and How Does AMQP Route Messages?",
+  "category": "technology",
+  "date": "December 15, 2026",
+  "lastmod": "2026-12-15",
+  "readTime": "6 min read",
+  "excerpt": "A message queue holds messages between the application that produces them and the application that processes them, so the two do not have to run at the same time or the same speed. In AMQP 0-9-1 a publisher sends to an exchange, bindings decide which queues get a copy, and consumers read from queues with acknowledgements. The exchange type, direct, fanout, topic or headers, sets the routing rule.",
+  "tags": [
+   "messaging",
+   "amqp",
+   "rabbitmq",
+   "architecture",
+   "queues"
+  ]
+ },
+ {
+  "slug": "how-does-http-compression-work-gzip-vs-brotli",
+  "title": "How Does HTTP Compression Work? gzip vs Brotli",
+  "category": "technology",
+  "date": "December 15, 2026",
+  "lastmod": "2026-12-15",
+  "readTime": "6 min read",
+  "excerpt": "HTTP compression works by negotiation: the client lists the content codings it accepts in Accept-Encoding, and the response names the one the server applied. gzip is a stream format built from members, each with a header, DEFLATE data, a CRC-32 and the original size. Brotli combines LZ77 with Huffman coding and adds a built-in static dictionary, which is what makes it strong on small files.",
+  "tags": [
+   "http",
+   "compression",
+   "gzip",
+   "brotli",
+   "performance"
+  ]
+ },
+ {
+  "slug": "how-are-passwords-stored-hashing-salting-and-work-factors",
+  "title": "How Are Passwords Stored? Hashing, Salting and Work Factors",
+  "category": "technology",
+  "date": "December 15, 2026",
+  "lastmod": "2026-12-15",
+  "readTime": "7 min read",
+  "excerpt": "Passwords should be stored as slow, salted hashes, never as plain text and never as reversible ciphertext. A unique salt per user stops one computation from cracking a whole table, and a work factor makes every guess expensive. OWASP's current advice names Argon2id first, then scrypt, bcrypt for legacy systems and PBKDF2 where FIPS-140 compliance is required.",
+  "tags": [
+   "security",
+   "passwords",
+   "hashing",
+   "authentication",
+   "owasp"
+  ]
+ },
+ {
+  "slug": "what-is-slaac-and-how-do-ipv6-hosts-autoconfigure-addresses",
+  "title": "What Is SLAAC and How Do IPv6 Hosts Autoconfigure Addresses?",
+  "category": "technology",
+  "date": "December 15, 2026",
+  "lastmod": "2026-12-15",
+  "readTime": "6 min read",
+  "excerpt": "SLAAC is how an IPv6 host builds its own addresses: routers advertise prefixes, the host generates an interface identifier, and the two combine into a global address. Before using an address the host runs duplicate address detection, whether the address came from autoconfiguration or DHCPv6. No server tracks which host holds which address, which is what stateless means.",
+  "tags": [
+   "ipv6",
+   "networking",
+   "slaac",
+   "dhcp",
+   "protocols"
+  ]
+ },
+ {
+  "slug": "what-is-a-certificate-signing-request-and-what-goes-in-it",
+  "title": "What Is a Certificate Signing Request and What Goes in It?",
+  "category": "technology",
+  "date": "December 15, 2026",
+  "lastmod": "2026-12-15",
+  "readTime": "5 min read",
+  "excerpt": "A certificate signing request is the file a certificate authority turns into a certificate: a distinguished name, a public key and optional attributes, signed by the party asking for certification. The signature covers the encoded request, so the name and key cannot be altered in transit. The request carries the public key only; the private key never leaves the machine that generated it.",
+  "tags": [
+   "tls",
+   "certificates",
+   "pki",
+   "security",
+   "asn1"
+  ]
+ },
+ {
   "slug": "what-is-a-kubernetes-pod-and-how-does-it-differ-from-a-container",
   "title": "What Is a Kubernetes Pod and How Does It Differ from a Container?",
   "category": "technology",

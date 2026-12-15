@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Is a Certificate Signing Request and What Goes in It?</title><meta name="description" content="A certificate signing request is the file a certificate authority turns into a certificate: a distinguished name, a public key and optional attributes, signed by the party asking for certification. The signature covers the encoded request, so the name and key cannot be altered in transit. The request carries the public key only; the private key never leaves the machine that generated it.">
+<link rel="canonical" href="https://publication.today/articles/what-is-a-certificate-signing-request-and-what-goes-in-it.html"><meta property="og:type" content="article"><meta property="og:site_name" content="Publication Today"><meta property="og:title" content="What Is a Certificate Signing Request and What Goes in It?"><meta property="og:description" content="A certificate signing request is the file a certificate authority turns into a certificate: a distinguished name, a public key and optional attributes, signed by the party asking for certification. The signature covers the encoded request, so the name and key cannot be altered in transit. The request carries the public key only; the private key never leaves the machine that generated it."><meta property="og:url" content="https://publication.today/articles/what-is-a-certificate-signing-request-and-what-goes-in-it.html"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is a Certificate Signing Request and What Goes in It?", "description": "A certificate signing request is the file a certificate authority turns into a certificate: a distinguished name, a public key and optional attributes, signed by the party asking for certification. The signature covers the encoded request, so the name and key cannot be altered in transit. The request carries the public key only; the private key never leaves the machine that generated it.", "author": {"@type": "Organization", "name": "Publication Today Editorial"}, "publisher": {"@type": "Organization", "name": "Publication Today", "url": "https://publication.today/"}, "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": "https://publication.today/articles/what-is-a-certificate-signing-request-and-what-goes-in-it.html", "articleSection": "Technology", "keywords": "certificate signing request, csr, pkcs 10, certification request"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does a CSR contain my private key?", "acceptedAnswer": {"@type": "Answer", "text": "No. It carries the public key and a signature made with the private key. The private key stays where the key pair was generated."}}, {"@type": "Question", "name": "What is a challenge password in a CSR?", "acceptedAnswer": {"@type": "Answer", "text": "An optional attribute the requester can include so it can later prove it made the request, for example when asking for revocation. The RFC names it as one of the reasons attributes exist."}}, {"@type": "Question", "name": "Is a CSR the same as a certificate?", "acceptedAnswer": {"@type": "Answer", "text": "No. A request is what you send; a certificate is what the authority issues after validating it. The RFC leaves the form of the reply outside its scope."}}, {"@type": "Question", "name": "Can I reuse a CSR?", "acceptedAnswer": {"@type": "Answer", "text": "A request is tied to one public key and one subject. If you generate a new key pair, you need a new request to match it."}}]}</script><link rel="stylesheet" href="../assets/css/styles.css"></head>
+<body><div class="topline"><div class="container topline-inner"><span>Curiosity for a healthier, better everyday.</span><span>THE DAILY EDIT</span></div></div>
+<header class="site-header"><div class="container header-main"><a class="wordmark" href="../index.html">publication<span>.</span><em>today</em></a><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="../section-health.html">Health</a><a href="../section-nutrition.html">Nutrition</a><a href="../section-wellness.html">Wellness</a><a href="../section-technology.html">Technology</a></nav><a class="header-cta" href="../index.html#latest">All stories &#8599;</a></div></header>
+<main><div class="container"><article class="article-page"><div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../section-technology.html">Technology</a></div><p class="eyebrow">TECHNOLOGY &middot; 5 MIN READ &middot; DECEMBER 15, 2026</p><h1>What Is a Certificate Signing Request and What Goes in It?</h1><p class="article-lead">A certificate signing request is the file a certificate authority turns into a certificate: a distinguished name, a public key and optional attributes, signed by the party asking for certification. The signature covers the encoded request, so the name and key cannot be altered in transit. The request carries the public key only; the private key never leaves the machine that generated it.</p><div class="article-meta"><span>Publication Today Editorial</span><span>Published December 15, 2026</span></div><div class="article-visual visual-technology" style="height:300px;margin:28px 0"><img src="../assets/images/technology.svg" alt="Technology editorial illustration" loading="lazy"><span class="visual-glyph" aria-hidden="true">&#9636;</span></div><div class="article-body"><h2>What is a certificate signing request?</h2>
+<p>It is the file you send to a certificate authority when you want a certificate. RFC 2986 describes a certification request as a distinguished name, a public key and optionally a set of attributes, all signed by the entity asking for certification.</p>
+<p>The authority takes that request and turns it into an X.509 certificate. How the signed certificate comes back is outside the specification, which notes that a PKCS #7 message is one option.</p>
+<h2>What goes into one?</h2>
+<table>
+<thead><tr><th>Part</th><th>What it holds</th></tr></thead>
+<tbody>
+<tr><td>version</td><td>The version of the structure, written as v1 with the value 0</td></tr>
+<tr><td>subject</td><td>The distinguished name, meaning the identity the certificate is about</td></tr>
+<tr><td>subjectPKInfo</td><td>The public key, as an algorithm identifier plus the key itself as a bit string</td></tr>
+<tr><td>attributes</td><td>An optional set of attributes, which may be empty</td></tr>
+</tbody>
+</table>
+<p>The request wraps that block with a signature algorithm and a signature over the encoded block.</p>
+<h2>Why is the request signed?</h2>
+<p>The signature ties the request to the holder of the private key that matches the public key inside it. It also means the fields cannot be edited on the way to the authority: the signature covers the encoded request information, so a changed subject or key breaks it.</p>
+<h2>What are the attributes for?</h2>
+<p>The RFC gives two purposes. One is to carry other information about the entity, such as a challenge password the entity can later use when asking for revocation. The other is to carry attributes that should appear in the issued X.509 certificate. PKCS #9 lists the attributes that are defined.</p>
+<h2>Does a CSR contain the private key?</h2>
+<p>No. It carries the public key, and the signature is made with the private key without including it. The private key stays on the machine that generated the pair and is what the certificate's key pair is completed by.</p>
+<h2>What does the authority do with it?</h2>
+<p>It validates the request and issues a certificate for the name inside. The RFC notes that authorities may also require non-electronic forms of request and may reply in non-electronic ways, and it leaves that outside its scope.</p>
+<h2>What does the structure look like in ASN.1?</h2>
+<pre><code>CertificationRequestInfo ::= SEQUENCE {
+     version       INTEGER { v1(0) } (v1,...),
+     subject       Name,
+     subjectPKInfo SubjectPublicKeyInfo{{ PKInfoAlgorithms }},
+     attributes    [0] Attributes{{ CRIAttributes }}
+}
+
+CertificationRequest ::= SEQUENCE {
+     certificationRequestInfo CertificationRequestInfo,
+     signatureAlgorithm AlgorithmIdentifier{{ SignatureAlgorithms }},
+     signature          BIT STRING
+}</code></pre>
+<h2>Where does the CSR fit in the certificate process?</h2>
+<p>It sits between generating a key pair and holding a certificate. The private key is generated first, the public half goes into the request, and the certificate that comes back binds that public key to a name the authority has validated.</p>
+<h2>Source and verification</h2>
+<p>The definition, the field list and the ASN.1 above come from the certification request specification.</p>
+<ul>
+<li><a href="https://www.rfc-editor.org/rfc/rfc2986.html" rel="noopener">RFC 2986: PKCS #10, Certification Request Syntax Specification</a></li>
+</ul>
+<h2>Related guides</h2>
+<ul>
+<li><a href="what-is-a-tls-certificate-and-how-the-chain-of-trust-works.html">What Is a TLS Certificate and How Does the Chain of Trust Work?</a></li>
+<li><a href="what-are-caa-records-and-how-do-they-restrict-certificate-issuance.html">What Are CAA Records and How Do They Restrict Certificate Issuance?</a></li>
+<li><a href="what-is-https-and-what-the-browser-padlock-does-not-tell-you.html">What Is HTTPS and What the Browser Padlock Does Not Tell You</a></li>
+</ul><h2>Frequently asked questions</h2><h3>Does a CSR contain my private key?</h3><p>No. It carries the public key and a signature made with the private key. The private key stays where the key pair was generated.</p><h3>What is a challenge password in a CSR?</h3><p>An optional attribute the requester can include so it can later prove it made the request, for example when asking for revocation. The RFC names it as one of the reasons attributes exist.</p><h3>Is a CSR the same as a certificate?</h3><p>No. A request is what you send; a certificate is what the authority issues after validating it. The RFC leaves the form of the reply outside its scope.</p><h3>Can I reuse a CSR?</h3><p>A request is tied to one public key and one subject. If you generate a new key pair, you need a new request to match it.</p></div><div class="article-disclaimer">Editorial note: The definition and structure here follow RFC 2986, PKCS #10 Certification Request Syntax Specification, read on December 15, 2026. Certificate authorities add their own validation steps, so check the issuing authority's requirements.</div></article></div></main>
+<footer class="site-footer"><div class="container footer-top"><a class="wordmark wordmark-footer" href="../index.html">publication<span>.</span><em>today</em></a><p>Ideas for a better everyday.</p><a class="back-top" href="#">Back to top &#8593;</a></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> Publication Today</span><span>Independent ideas. Everyday perspective.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script src="/assets/js/adsterra-ads.js" defer></script>
+</body></html>
