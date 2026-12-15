@@ -2466,8 +2466,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-are-core-web-vitals-and-what-are-the-thresholds.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-are-spf-dkim-and-dmarc-email-authentication.html</loc>
     <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-are-uuid-versions-and-what-changed-in-rfc-9562.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2543,6 +2553,11 @@
   <url>
     <loc>https://publication.today/articles/what-is-a-false-nine-and-how-modern-tactics-use-the-role.html</loc>
     <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-a-file-descriptor-and-what-happens-when-you-run-out.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2651,6 +2666,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-bgp-and-how-do-autonomous-systems-exchange-routes.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-certificate-transparency-and-how-do-ct-logs-work.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
@@ -2686,6 +2706,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-hreflang-and-how-do-you-implement-it.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-hsts-and-how-does-strict-transport-security-work.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
@@ -2716,6 +2741,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-ocsp-stapling-and-why-does-it-speed-up-tls.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-path-mtu-discovery-and-why-do-packets-vanish.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-punycode-and-how-do-internationalized-domain-names-work.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
@@ -2741,6 +2776,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-semantic-versioning-and-what-do-the-numbers-mean.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-server-name-indication-and-how-does-a-server-pick-a-certificate.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-slaac-and-how-do-ipv6-hosts-autoconfigure-addresses.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
@@ -2751,8 +2796,23 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-swap-and-how-does-swappiness-change-memory-pressure.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-tcp-congestion-control-and-how-do-slow-start-and-aimd-work.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-the-coriolis-effect-why-winds-curve.html</loc>
     <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-the-difference-between-a-hard-link-and-a-symbolic-link.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
