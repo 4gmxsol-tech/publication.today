@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Is hreflang and How Do You Implement It?</title><meta name="description" content="hreflang is an annotation that tells a search engine which language and region each version of a page is written for, so an Arabic reader in Sudan and an English reader in the United States can each be sent the right URL. The value is an ISO 639-1 language code with an optional ISO 3166-1 Alpha 2 region, and x-default marks the fallback page for anyone the other annotations do not cover. Google&#x27;s documentation is clear that the annotations must be reciprocal, or they may be ignored.">
+<link rel="canonical" href="https://publication.today/articles/what-is-hreflang-and-how-do-you-implement-it.html"><meta property="og:type" content="article"><meta property="og:site_name" content="Publication Today"><meta property="og:title" content="What Is hreflang and How Do You Implement It?"><meta property="og:description" content="hreflang is an annotation that tells a search engine which language and region each version of a page is written for, so an Arabic reader in Sudan and an English reader in the United States can each be sent the right URL. The value is an ISO 639-1 language code with an optional ISO 3166-1 Alpha 2 region, and x-default marks the fallback page for anyone the other annotations do not cover. Google&#x27;s documentation is clear that the annotations must be reciprocal, or they may be ignored."><meta property="og:url" content="https://publication.today/articles/what-is-hreflang-and-how-do-you-implement-it.html"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is hreflang and How Do You Implement It?", "description": "hreflang is an annotation that tells a search engine which language and region each version of a page is written for, so an Arabic reader in Sudan and an English reader in the United States can each be sent the right URL. The value is an ISO 639-1 language code with an optional ISO 3166-1 Alpha 2 region, and x-default marks the fallback page for anyone the other annotations do not cover. Google's documentation is clear that the annotations must be reciprocal, or they may be ignored.", "author": {"@type": "Organization", "name": "Publication Today Editorial"}, "publisher": {"@type": "Organization", "name": "Publication Today", "url": "https://publication.today/"}, "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": "https://publication.today/articles/what-is-hreflang-and-how-do-you-implement-it.html", "articleSection": "Technology", "keywords": "hreflang, international seo, x-default, iso 639-1, iso 3166-1, multilingual site"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need hreflang if my site is only in one language?", "acceptedAnswer": {"@type": "Answer", "text": "No. It exists to relate alternate language or region versions of the same page. A single-language site has nothing to point at."}}, {"@type": "Question", "name": "Can I use hreflang without a region?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A language code on its own is valid and is the right choice when the content is not tailored to one country."}}, {"@type": "Question", "name": "Does x-default replace the other annotations?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is an extra annotation that names the fallback page, usually a language selector or a global version, for visitors whose language is not listed."}}, {"@type": "Question", "name": "Where can the annotations live?", "acceptedAnswer": {"@type": "Answer", "text": "Three places: link elements in the page head, an HTTP Link header, or the sitemap. Google supports all three."}}]}</script><link rel="stylesheet" href="../assets/css/styles.css"></head>
+<body><div class="topline"><div class="container topline-inner"><span>Curiosity for a healthier, better everyday.</span><span>THE DAILY EDIT</span></div></div>
+<header class="site-header"><div class="container header-main"><a class="wordmark" href="../index.html">publication<span>.</span><em>today</em></a><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="../section-health.html">Health</a><a href="../section-nutrition.html">Nutrition</a><a href="../section-wellness.html">Wellness</a><a href="../section-technology.html">Technology</a></nav><a class="header-cta" href="../index.html#latest">All stories &#8599;</a></div></header>
+<main><div class="container"><article class="article-page"><div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../section-technology.html">Technology</a></div><p class="eyebrow">TECHNOLOGY &middot; 6 MIN READ &middot; DECEMBER 15, 2026</p><h1>What Is hreflang and How Do You Implement It?</h1><p class="article-lead">hreflang is an annotation that tells a search engine which language and region each version of a page is written for, so an Arabic reader in Sudan and an English reader in the United States can each be sent the right URL. The value is an ISO 639-1 language code with an optional ISO 3166-1 Alpha 2 region, and x-default marks the fallback page for anyone the other annotations do not cover. Google&#x27;s documentation is clear that the annotations must be reciprocal, or they may be ignored.</p><div class="article-meta"><span>Publication Today Editorial</span><span>Published December 15, 2026</span></div><div class="article-visual visual-technology" style="height:300px;margin:28px 0"><img src="../assets/images/technology.svg" alt="Technology editorial illustration" loading="lazy"><span class="visual-glyph" aria-hidden="true">&#9636;</span></div><div class="article-body"><h2>What is hreflang?</h2>
+<p>It is an annotation that names the language and, optionally, the region a page version is written for, and points at the other versions of the same page. A site with an Arabic edition and an English edition can tell a search engine that both pages exist and that each is meant for a different audience, instead of letting the engine treat them as duplicates.</p>
+<p>Google's documentation describes it as the way to tell the engine about alternate language and region versions of a page, so a search can return the version that fits the searcher.</p>
+
+<h2>What does the value look like?</h2>
+<p>The value is a language code in ISO 639-1 format, optionally followed by a hyphen and a region code in ISO 3166-1 Alpha 2 format. The language part comes first, and the region part narrows it.</p>
+<table>
+<thead><tr><th>Value</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>en</td><td>English, no region claimed</td></tr>
+<tr><td>en-GB</td><td>English written for the United Kingdom</td></tr>
+<tr><td>ar</td><td>Arabic, no region claimed</td></tr>
+<tr><td>ar-SD</td><td>Arabic written for Sudan</td></tr>
+<tr><td>x-default</td><td>The fallback page for every language the other annotations do not list</td></tr>
+</tbody>
+</table>
+<p>Google's guidance is specific about the format: use ISO 639-1 for the language and ISO 3166-1 Alpha 2 for the region, and do not use codes that are reserved for something else.</p>
+
+<h2>Where do the annotations go?</h2>
+<p>There are three supported placements, and they do the same job:</p>
+<ul>
+<li><strong>Link elements in the page head:</strong> one <code>&lt;link rel="alternate" hreflang="..." href="..."&gt;</code> per version, including a self-reference.</li>
+<li><strong>An HTTP Link header:</strong> the same relationships expressed as a header, which is useful for non-HTML files such as PDFs.</li>
+<li><strong>The sitemap:</strong> alternate links declared as sitemap entries, which keeps the annotations out of the markup.</li>
+</ul>
+<p>Pick one method and be consistent. Mixing methods is allowed, but inconsistent sets are where mistakes creep in.</p>
+
+<h2>What is x-default for?</h2>
+<p>It names the page to serve when no other annotation matches the visitor's language. Language selectors and auto-redirecting home pages are the usual candidates, and Google recommends adding a fallback page for exactly that case.</p>
+<p>x-default is an addition, not a replacement. A page still needs its normal language annotations alongside it.</p>
+
+<h2>What are the most common mistakes?</h2>
+<ul>
+<li><strong>Missing return links.</strong> If page X points at page Y, page Y has to point back at page X. Google's documentation says annotations that break this rule may be ignored or misread.</li>
+<li><strong>Wrong codes.</strong> A region code invented for a market that has no assigned ISO code will not be understood.</li>
+<li><strong>Region without language.</strong> The language code is the required part; the region is the qualifier.</li>
+<li><strong>Pointing at redirects.</strong> Each annotation should name the final URL, not a URL that redirects somewhere else.</li>
+<li><strong>Using it for one language.</strong> A single-language site has no alternates to declare.</li>
+</ul>
+
+<h2>When should you not use it?</h2>
+<p>When the pages are not alternates of each other. hreflang relates versions of the same content; it is not a tool for telling a search engine that two articles are related, and it is not a substitute for a canonical tag on genuinely duplicated pages. If the content is the same language and the same audience, there is nothing to annotate.</p>
+
+<h2>Source and verification</h2>
+<p>The code formats, placements and the return-link rule above come from Google Search Central's documentation, read on December 15, 2026.</p>
+<ul>
+<li><a href="https://developers.google.com/search/docs/specialty/international/localized-versions" rel="noopener">Google Search Central: Tell Google about localized versions of your page</a></li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="robots-txt-explained-what-it-controls-and-what-it-does-not.html">robots.txt Explained: What It Controls and What It Does Not</a></li>
+<li><a href="http-redirects-301-302-307-308.html">HTTP Redirects: 301, 302, 307 and 308</a></li>
+<li><a href="what-are-core-web-vitals-and-what-are-the-thresholds.html">What Are Core Web Vitals and What Are the Thresholds?</a></li>
+</ul><h2>Frequently asked questions</h2><h3>Do I need hreflang if my site is only in one language?</h3><p>No. It exists to relate alternate language or region versions of the same page. A single-language site has nothing to point at.</p><h3>Can I use hreflang without a region?</h3><p>Yes. A language code on its own is valid and is the right choice when the content is not tailored to one country.</p><h3>Does x-default replace the other annotations?</h3><p>No. It is an extra annotation that names the fallback page, usually a language selector or a global version, for visitors whose language is not listed.</p><h3>Where can the annotations live?</h3><p>Three places: link elements in the page head, an HTTP Link header, or the sitemap. Google supports all three.</p></div><div class="article-disclaimer">The rules and code formats here follow Google Search Central's localized versions documentation, read on December 15, 2026. Search engines differ in how strictly they enforce the return-link rule, so test with the tool for each engine you care about.</div></article></div></main>
+<footer class="site-footer"><div class="container footer-top"><a class="wordmark wordmark-footer" href="../index.html">publication<span>.</span><em>today</em></a><p>Ideas for a better everyday.</p><a class="back-top" href="#">Back to top &#8593;</a></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> Publication Today</span><span>Independent ideas. Everyday perspective.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script src="/assets/js/adsterra-ads.js" defer></script>
+</body></html>

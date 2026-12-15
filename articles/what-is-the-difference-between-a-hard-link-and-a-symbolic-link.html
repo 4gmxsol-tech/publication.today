@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Is the Difference Between a Hard Link and a Symbolic Link?</title><meta name="description" content="A hard link is a second name for the same inode, so the file&#x27;s data and metadata are shared and deleting one name leaves the others intact. A symbolic link is a separate small file whose content is a path, so it can point across filesystems, can point at a directory and can dangle when its target disappears. Hard links cannot cross a filesystem boundary or name a directory, which is the reason symbolic links exist at all.">
+<link rel="canonical" href="https://publication.today/articles/what-is-the-difference-between-a-hard-link-and-a-symbolic-link.html"><meta property="og:type" content="article"><meta property="og:site_name" content="Publication Today"><meta property="og:title" content="What Is the Difference Between a Hard Link and a Symbolic Link?"><meta property="og:description" content="A hard link is a second name for the same inode, so the file&#x27;s data and metadata are shared and deleting one name leaves the others intact. A symbolic link is a separate small file whose content is a path, so it can point across filesystems, can point at a directory and can dangle when its target disappears. Hard links cannot cross a filesystem boundary or name a directory, which is the reason symbolic links exist at all."><meta property="og:url" content="https://publication.today/articles/what-is-the-difference-between-a-hard-link-and-a-symbolic-link.html"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is the Difference Between a Hard Link and a Symbolic Link?", "description": "A hard link is a second name for the same inode, so the file's data and metadata are shared and deleting one name leaves the others intact. A symbolic link is a separate small file whose content is a path, so it can point across filesystems, can point at a directory and can dangle when its target disappears. Hard links cannot cross a filesystem boundary or name a directory, which is the reason symbolic links exist at all.", "author": {"@type": "Organization", "name": "Publication Today Editorial"}, "publisher": {"@type": "Organization", "name": "Publication Today", "url": "https://publication.today/"}, "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": "https://publication.today/articles/what-is-the-difference-between-a-hard-link-and-a-symbolic-link.html", "articleSection": "Technology", "keywords": "hard link, symbolic link, symlink, inode, linux filesystem, ln command"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does deleting the original break a hard link?", "acceptedAnswer": {"@type": "Answer", "text": "No. The data survives until the last name is removed, because every hard link is equally the original."}}, {"@type": "Question", "name": "Why can a hard link not point to a directory?", "acceptedAnswer": {"@type": "Answer", "text": "Because directory links would let loops form in the filesystem tree, which many programs cannot handle. Symbolic links to directories are allowed and are the usual workaround."}}, {"@type": "Question", "name": "How do I tell them apart?", "acceptedAnswer": {"@type": "Answer", "text": "ls -l marks symbolic links with an l in the first column and shows the target after an arrow. A hard link looks like an ordinary file with a higher link count."}}, {"@type": "Question", "name": "Do backups and archives preserve links?", "acceptedAnswer": {"@type": "Answer", "text": "Only if the tool is told to. Archivers have flags to store links as links, and without them a hard-linked pair can be restored as two independent copies."}}]}</script><link rel="stylesheet" href="../assets/css/styles.css"></head>
+<body><div class="topline"><div class="container topline-inner"><span>Curiosity for a healthier, better everyday.</span><span>THE DAILY EDIT</span></div></div>
+<header class="site-header"><div class="container header-main"><a class="wordmark" href="../index.html">publication<span>.</span><em>today</em></a><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="../section-health.html">Health</a><a href="../section-nutrition.html">Nutrition</a><a href="../section-wellness.html">Wellness</a><a href="../section-technology.html">Technology</a></nav><a class="header-cta" href="../index.html#latest">All stories &#8599;</a></div></header>
+<main><div class="container"><article class="article-page"><div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../section-technology.html">Technology</a></div><p class="eyebrow">TECHNOLOGY &middot; 6 MIN READ &middot; DECEMBER 15, 2026</p><h1>What Is the Difference Between a Hard Link and a Symbolic Link?</h1><p class="article-lead">A hard link is a second name for the same inode, so the file&#x27;s data and metadata are shared and deleting one name leaves the others intact. A symbolic link is a separate small file whose content is a path, so it can point across filesystems, can point at a directory and can dangle when its target disappears. Hard links cannot cross a filesystem boundary or name a directory, which is the reason symbolic links exist at all.</p><div class="article-meta"><span>Publication Today Editorial</span><span>Published December 15, 2026</span></div><div class="article-visual visual-technology" style="height:300px;margin:28px 0"><img src="../assets/images/technology.svg" alt="Technology editorial illustration" loading="lazy"><span class="visual-glyph" aria-hidden="true">&#9636;</span></div><div class="article-body"><h2>What is a hard link?</h2>
+<p>A hard link is another name for a file that already exists. Both names point at the same inode, which is the record holding the file's metadata and the location of its data, so there is no original and no copy: each name is equally the file. The kernel keeps a count of how many names refer to the inode and frees the data only when the last one is removed.</p>
+<p>The Linux manual page puts it plainly: a hard link is indistinguishable from the original, because it is a reference to the object underlying the name rather than to the name.</p>
+
+<h2>What is a symbolic link?</h2>
+<p>A symbolic link is a small file of its own whose contents are a path. Reading through it means following that path to whatever it currently names. The link and its target are separate objects, which is why the link can outlive the target and end up dangling.</p>
+
+<h2>How do they differ?</h2>
+<table>
+<thead><tr><th></th><th>Hard link</th><th>Symbolic link</th></tr></thead>
+<tbody>
+<tr><td>What it points at</td><td>The inode itself</td><td>A path string</td></tr>
+<tr><td>Across filesystems</td><td>No, inode numbers are not unique across filesystems</td><td>Yes</td></tr>
+<tr><td>To a directory</td><td>No, to prevent loops in the tree</td><td>Yes</td></tr>
+<tr><td>If the target is deleted</td><td>Data survives through the remaining names</td><td>The link dangles</td></tr>
+<tr><td>If the target is replaced</td><td>The name follows the inode</td><td>The name follows the path, so it resolves to the new file</td></tr>
+</tbody>
+</table>
+
+<h2>How do you create each one?</h2>
+<ul>
+<li><strong>Hard link:</strong> <code>ln target newname</code></li>
+<li><strong>Symbolic link:</strong> <code>ln -s target newname</code></li>
+</ul>
+<p>The link count in <code>ls -l</code> tells you how many hard links an ordinary file has. A symbolic link shows an l in the first column and the target after an arrow.</p>
+
+<h2>Which one should you use?</h2>
+<p>Use a symbolic link when you need to point across filesystems, point at a directory, or point at something that may not exist yet. Use a hard link when you want two names for the same data with no indirection, for example to keep a file reachable from two directories on the same volume without duplicating the bytes.</p>
+<p>For deployments, symbolic links are the usual tool: build into a new directory, then repoint a stable link at it. That works because the link follows a path, which is exactly the property a hard link does not have.</p>
+
+<h2>What catches people out?</h2>
+<ul>
+<li><strong>Backups and archives.</strong> A tool that does not preserve links restores a hard-linked pair as two independent copies, and a symlink as a copy of the target.</li>
+<li><strong>Deleting the wrong name.</strong> Removing a hard link does not delete the data while another name exists, which surprises people in both directions.</li>
+<li><strong>Editing through a symlink.</strong> Many editors replace the file on save rather than writing in place, which turns the link into a stale path or breaks the hard link.</li>
+<li><strong>Copying with the wrong flags.</strong> <code>cp</code> without the link-preserving options copies content, not relationships.</li>
+</ul>
+
+<h2>Source and verification</h2>
+<p>The behaviour and the restrictions above come from the Linux symlink(7) manual page, read on December 15, 2026.</p>
+<ul>
+<li><a href="https://man7.org/linux/man-pages/man7/symlink.7.html" rel="noopener">symlink(7): symbolic link handling</a></li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="what-is-a-file-descriptor-and-what-happens-when-you-run-out.html">What Is a File Descriptor and What Happens When You Run Out?</a></li>
+<li><a href="what-is-swap-and-how-does-swappiness-change-memory-pressure.html">What Is Swap and How Does Swappiness Change Memory Pressure?</a></li>
+<li><a href="what-is-semantic-versioning-and-what-do-the-numbers-mean.html">What Is Semantic Versioning and What Do the Numbers Mean?</a></li>
+</ul><h2>Frequently asked questions</h2><h3>Does deleting the original break a hard link?</h3><p>No. The data survives until the last name is removed, because every hard link is equally the original.</p><h3>Why can a hard link not point to a directory?</h3><p>Because directory links would let loops form in the filesystem tree, which many programs cannot handle. Symbolic links to directories are allowed and are the usual workaround.</p><h3>How do I tell them apart?</h3><p>ls -l marks symbolic links with an l in the first column and shows the target after an arrow. A hard link looks like an ordinary file with a higher link count.</p><h3>Do backups and archives preserve links?</h3><p>Only if the tool is told to. Archivers have flags to store links as links, and without them a hard-linked pair can be restored as two independent copies.</p></div><div class="article-disclaimer">The behaviour described here follows the Linux symlink(7) manual page, read on December 15, 2026. Other Unix systems follow the same model with small differences in limits and default behaviour.</div></article></div></main>
+<footer class="site-footer"><div class="container footer-top"><a class="wordmark wordmark-footer" href="../index.html">publication<span>.</span><em>today</em></a><p>Ideas for a better everyday.</p><a class="back-top" href="#">Back to top &#8593;</a></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> Publication Today</span><span>Independent ideas. Everyday perspective.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script src="/assets/js/adsterra-ads.js" defer></script>
+</body></html>

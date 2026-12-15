@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Are UUID Versions and What Changed in RFC 9562?</title><meta name="description" content="A UUID is a 128-bit identifier whose version digit says how the bits were generated: version 4 spends 122 bits on randomness, while version 7 puts a Unix epoch millisecond timestamp first so values sort by creation time. RFC 9562 replaced RFC 4122 in 2024 and formalised versions 6, 7 and 8 alongside the older ones. The practical result is that a database key can now be both unique and index-friendly.">
+<link rel="canonical" href="https://publication.today/articles/what-are-uuid-versions-and-what-changed-in-rfc-9562.html"><meta property="og:type" content="article"><meta property="og:site_name" content="Publication Today"><meta property="og:title" content="What Are UUID Versions and What Changed in RFC 9562?"><meta property="og:description" content="A UUID is a 128-bit identifier whose version digit says how the bits were generated: version 4 spends 122 bits on randomness, while version 7 puts a Unix epoch millisecond timestamp first so values sort by creation time. RFC 9562 replaced RFC 4122 in 2024 and formalised versions 6, 7 and 8 alongside the older ones. The practical result is that a database key can now be both unique and index-friendly."><meta property="og:url" content="https://publication.today/articles/what-are-uuid-versions-and-what-changed-in-rfc-9562.html"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Are UUID Versions and What Changed in RFC 9562?", "description": "A UUID is a 128-bit identifier whose version digit says how the bits were generated: version 4 spends 122 bits on randomness, while version 7 puts a Unix epoch millisecond timestamp first so values sort by creation time. RFC 9562 replaced RFC 4122 in 2024 and formalised versions 6, 7 and 8 alongside the older ones. The practical result is that a database key can now be both unique and index-friendly.", "author": {"@type": "Organization", "name": "Publication Today Editorial"}, "publisher": {"@type": "Organization", "name": "Publication Today", "url": "https://publication.today/"}, "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": "https://publication.today/articles/what-are-uuid-versions-and-what-changed-in-rfc-9562.html", "articleSection": "Technology", "keywords": "uuid, rfc 9562, uuid v4, uuid v7, database keys, identifiers, rfc 4122"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is a version 4 UUID guessable?", "acceptedAnswer": {"@type": "Answer", "text": "It is random rather than sequential, which makes guessing impractical, but randomness is not the same as secrecy. Do not use a UUID as a secret token."}}, {"@type": "Question", "name": "Why do version 7 UUIDs help databases?", "acceptedAnswer": {"@type": "Answer", "text": "Because the timestamp sits at the front, new values sort close together in time. That keeps inserts near the end of a B-tree index instead of scattering them."}}, {"@type": "Question", "name": "What happened to version 2?", "acceptedAnswer": {"@type": "Answer", "text": "It was never widely specified for general use and RFC 9562 does not define it. The defined versions are 1, 3, 4, 5, 6, 7 and 8."}}, {"@type": "Question", "name": "Does RFC 9562 break existing UUIDs?", "acceptedAnswer": {"@type": "Answer", "text": "No. It keeps the earlier formats and adds new ones, so values generated under RFC 4122 remain valid."}}]}</script><link rel="stylesheet" href="../assets/css/styles.css"></head>
+<body><div class="topline"><div class="container topline-inner"><span>Curiosity for a healthier, better everyday.</span><span>THE DAILY EDIT</span></div></div>
+<header class="site-header"><div class="container header-main"><a class="wordmark" href="../index.html">publication<span>.</span><em>today</em></a><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="../section-health.html">Health</a><a href="../section-nutrition.html">Nutrition</a><a href="../section-wellness.html">Wellness</a><a href="../section-technology.html">Technology</a></nav><a class="header-cta" href="../index.html#latest">All stories &#8599;</a></div></header>
+<main><div class="container"><article class="article-page"><div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../section-technology.html">Technology</a></div><p class="eyebrow">TECHNOLOGY &middot; 6 MIN READ &middot; DECEMBER 15, 2026</p><h1>What Are UUID Versions and What Changed in RFC 9562?</h1><p class="article-lead">A UUID is a 128-bit identifier whose version digit says how the bits were generated: version 4 spends 122 bits on randomness, while version 7 puts a Unix epoch millisecond timestamp first so values sort by creation time. RFC 9562 replaced RFC 4122 in 2024 and formalised versions 6, 7 and 8 alongside the older ones. The practical result is that a database key can now be both unique and index-friendly.</p><div class="article-meta"><span>Publication Today Editorial</span><span>Published December 15, 2026</span></div><div class="article-visual visual-technology" style="height:300px;margin:28px 0"><img src="../assets/images/technology.svg" alt="Technology editorial illustration" loading="lazy"><span class="visual-glyph" aria-hidden="true">&#9636;</span></div><div class="article-body"><h2>What is a UUID?</h2>
+<p>A UUID is a 128-bit identifier written as 32 hexadecimal digits in five groups, which comes to 36 characters with the hyphens. The version is encoded in the value itself, so a reader can tell how a given identifier was generated without asking the system that produced it.</p>
+<p>RFC 9562, published in 2024, replaced RFC 4122 and formalised the versions in use today.</p>
+
+<h2>What do the versions mean?</h2>
+<table>
+<thead><tr><th>Version</th><th>Built from</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Timestamp and node identifier</td><td>Legacy time-based identifiers</td></tr>
+<tr><td>3</td><td>MD5 hash of a namespace and name</td><td>Deterministic identifiers</td></tr>
+<tr><td>4</td><td>Random bits</td><td>General purpose identifiers</td></tr>
+<tr><td>5</td><td>SHA-1 hash of a namespace and name</td><td>Deterministic identifiers</td></tr>
+<tr><td>6</td><td>Reordered time-based layout</td><td>Sortable, improved version of version 1</td></tr>
+<tr><td>7</td><td>Unix epoch milliseconds plus random bits</td><td>Database keys</td></tr>
+<tr><td>8</td><td>Implementation-defined</td><td>Vendor-specific layouts</td></tr>
+</tbody>
+</table>
+<p>Version 2 is not defined by RFC 9562, which is why the list skips it.</p>
+
+<h2>How random is version 4?</h2>
+<p>122 bits of the 128 are random. The remaining six are fixed: four for the version number and two for the variant that marks the value as an RFC-compliant UUID. RFC 9562 allows an implementation to generate exactly 122 random bits and then insert the version and variant in their places.</p>
+<p>That is enough randomness that collisions are not a practical concern, but random is not secret. A UUID makes a poor password, session token or access key because it is designed to be unique, not to be unguessable by an attacker who knows the scheme.</p>
+
+<h2>Why do version 7 UUIDs suit databases?</h2>
+<p>Because the timestamp sits at the front of the value, so identifiers created close together in time sort close together. A B-tree index on a random identifier scatters inserts across every page; on a time-ordered one it appends near the end, which is far friendlier to caches and to write throughput.</p>
+<p>The trade is that the creation time becomes visible to anyone holding the identifier. For a public-facing record number that may be more than you want to disclose, which is a reason to keep version 4 for those.</p>
+
+<h2>What changed from RFC 4122?</h2>
+<ul>
+<li>Versions 6, 7 and 8 were formalised rather than left to drafts and vendor conventions.</li>
+<li>The document separates the requirements for generating a UUID from the requirements for storing one.</li>
+<li>The monotonicity and sorting behaviour of the time-based versions was written down.</li>
+<li>Existing values remain valid: the older formats were kept, not replaced.</li>
+</ul>
+
+<h2>Source and verification</h2>
+<p>The version table, the 122 random bits and the change list above come from RFC 9562, read on December 15, 2026.</p>
+<ul>
+<li><a href="https://www.rfc-editor.org/rfc/rfc9562.html" rel="noopener">RFC 9562: Universally Unique IDentifiers (UUIDs)</a></li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="what-is-semantic-versioning-and-what-do-the-numbers-mean.html">What Is Semantic Versioning and What Do the Numbers Mean?</a></li>
+<li><a href="what-is-a-json-web-token-and-how-does-it-work.html">What Is a JSON Web Token and How Does It Work?</a></li>
+<li><a href="base64-encoding-explained-what-it-does-and-does-not-do.html">Base64 Encoding Explained: What It Does and Does Not Do</a></li>
+</ul><h2>Frequently asked questions</h2><h3>Is a version 4 UUID guessable?</h3><p>It is random rather than sequential, which makes guessing impractical, but randomness is not the same as secrecy. Do not use a UUID as a secret token.</p><h3>Why do version 7 UUIDs help databases?</h3><p>Because the timestamp sits at the front, new values sort close together in time. That keeps inserts near the end of a B-tree index instead of scattering them.</p><h3>What happened to version 2?</h3><p>It was never widely specified for general use and RFC 9562 does not define it. The defined versions are 1, 3, 4, 5, 6, 7 and 8.</p><h3>Does RFC 9562 break existing UUIDs?</h3><p>No. It keeps the earlier formats and adds new ones, so values generated under RFC 4122 remain valid.</p></div><div class="article-disclaimer">The layouts and version definitions here come from RFC 9562, read on December 15, 2026. Library support for the newer versions varies, so confirm what your language's UUID package actually generates.</div></article></div></main>
+<footer class="site-footer"><div class="container footer-top"><a class="wordmark wordmark-footer" href="../index.html">publication<span>.</span><em>today</em></a><p>Ideas for a better everyday.</p><a class="back-top" href="#">Back to top &#8593;</a></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> Publication Today</span><span>Independent ideas. Everyday perspective.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script src="/assets/js/adsterra-ads.js" defer></script>
+</body></html>
