@@ -926,6 +926,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/how-are-passwords-stored-hashing-salting-and-work-factors.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/how-deep-is-the-ocean-average-depth-and-challenger-deep.html</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
@@ -993,6 +998,11 @@
   <url>
     <loc>https://publication.today/articles/how-does-desalination-work.html</loc>
     <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/how-does-http-compression-work-gzip-vs-brotli.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2446,6 +2456,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-are-caa-records-and-how-do-they-restrict-certificate-issuance.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-are-container-image-layers-and-how-do-digests-work.html</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
@@ -2501,6 +2516,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-certificate-signing-request-and-what-goes-in-it.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-a-database-index-and-how-does-a-b-tree-make-queries-faster.html</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
@@ -2551,6 +2571,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-message-queue-and-how-does-amqp-route-messages.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-a-nautical-mile-and-why-1852-metres.html</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
@@ -2596,6 +2621,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-webhook-and-how-does-it-differ-from-polling-an-api.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-airplane-mode-and-what-does-it-turn-off.html</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
@@ -2618,6 +2648,11 @@
   <url>
     <loc>https://publication.today/articles/what-is-anycast-and-how-does-it-route-traffic.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-certificate-transparency-and-how-do-ct-logs-work.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2651,6 +2686,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-hsts-and-how-does-strict-transport-security-work.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-https-and-what-the-browser-padlock-does-not-tell-you.html</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
@@ -2676,6 +2716,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-punycode-and-how-do-internationalized-domain-names-work.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-ram-how-much-memory-you-need-on-a-phone-or-computer.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
@@ -2693,6 +2738,16 @@
   <url>
     <loc>https://publication.today/articles/what-is-screen-refresh-rate-60hz-vs-120hz-vs-144hz-explained.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-slaac-and-how-do-ipv6-hosts-autoconfigure-addresses.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-subresource-integrity-and-how-does-the-integrity-attribute-work.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2723,6 +2778,11 @@
   <url>
     <loc>https://publication.today/articles/what-is-the-ring-of-fire-pacific-plate-boundary.html</loc>
     <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-the-tcp-three-way-handshake.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
