@@ -1001,8 +1001,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/how-does-git-store-a-commit-blobs-trees-and-objects.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/how-does-http-compression-work-gzip-vs-brotli.html</loc>
     <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/how-does-raft-elect-a-leader-and-why-random-timeouts.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2046,6 +2056,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/rel-noopener-vs-rel-noreferrer-what-is-the-difference.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/resistance-band-workouts-for-beginners.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
@@ -2168,6 +2183,11 @@
   <url>
     <loc>https://publication.today/articles/sheet-pan-dinners-a-simple-formula.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/sigterm-vs-sigkill-what-is-the-difference.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2641,6 +2661,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-write-ahead-log-and-how-does-it-prevent-data-loss.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-airplane-mode-and-what-does-it-turn-off.html</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
@@ -2676,6 +2701,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-clickjacking-and-how-does-frame-ancestors-stop-it.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-cloud-computing-saas-paas-and-iaas-explained.html</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
@@ -2706,6 +2736,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-hpack-and-how-does-http-2-compress-headers.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-hreflang-and-how-do-you-implement-it.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
@@ -2713,6 +2748,11 @@
   <url>
     <loc>https://publication.today/articles/what-is-hsts-and-how-does-strict-transport-security-work.html</loc>
     <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-http-103-early-hints-and-how-does-it-speed-up-a-page.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2728,6 +2768,11 @@
   <url>
     <loc>https://publication.today/articles/what-is-lake-effect-snow-and-how-does-it-form.html</loc>
     <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-mvcc-and-why-do-readers-never-block-writers.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2753,6 +2798,11 @@
   <url>
     <loc>https://publication.today/articles/what-is-punycode-and-how-do-internationalized-domain-names-work.html</loc>
     <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-qi2-wireless-charging-and-how-fast-is-qi2-25w.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2836,6 +2886,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-the-referrer-policy-header-and-what-does-each-value-do.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-the-ring-of-fire-pacific-plate-boundary.html</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
@@ -2843,6 +2898,11 @@
   <url>
     <loc>https://publication.today/articles/what-is-the-tcp-three-way-handshake.html</loc>
     <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-usb4-and-how-does-it-differ-from-usb-3-2.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
