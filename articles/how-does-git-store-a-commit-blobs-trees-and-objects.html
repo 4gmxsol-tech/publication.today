@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Does Git Store a Commit? Blobs, Trees and the Object Database</title><meta name="description" content="Git stores a commit as a small object that points to a tree, and the tree points to blobs and to other trees. Every object is named by the SHA-1 checksum of its content, which makes the database content-addressable: the same content always produces the same name. Pro Git builds a commit by hand with the plumbing commands to show exactly what lands in .git/objects.">
+<link rel="canonical" href="https://publication.today/articles/how-does-git-store-a-commit-blobs-trees-and-objects.html"><meta property="og:type" content="article"><meta property="og:site_name" content="Publication Today"><meta property="og:title" content="How Does Git Store a Commit? Blobs, Trees and the Object Database"><meta property="og:description" content="Git stores a commit as a small object that points to a tree, and the tree points to blobs and to other trees. Every object is named by the SHA-1 checksum of its content, which makes the database content-addressable: the same content always produces the same name. Pro Git builds a commit by hand with the plumbing commands to show exactly what lands in .git/objects."><meta property="og:url" content="https://publication.today/articles/how-does-git-store-a-commit-blobs-trees-and-objects.html"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How Does Git Store a Commit? Blobs, Trees and the Object Database", "description": "Git stores a commit as a small object that points to a tree, and the tree points to blobs and to other trees. Every object is named by the SHA-1 checksum of its content, which makes the database content-addressable: the same content always produces the same name. Pro Git builds a commit by hand with the plumbing commands to show exactly what lands in .git/objects.", "author": {"@type": "Organization", "name": "Publication Today Editorial"}, "publisher": {"@type": "Organization", "name": "Publication Today", "url": "https://publication.today/"}, "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": "https://publication.today/articles/how-does-git-store-a-commit-blobs-trees-and-objects.html", "articleSection": "Technology", "keywords": "git, version control, sha-1, internals"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the hash a hash of the file?", "acceptedAnswer": {"@type": "Answer", "text": "Of the content plus a header. The filename is not part of a blob, so renaming a file does not change its blob hash."}}, {"@type": "Question", "name": "Why 40 characters?", "acceptedAnswer": {"@type": "Answer", "text": "SHA-1 produces a 160-bit value, which prints as 40 hexadecimal characters."}}, {"@type": "Question", "name": "Where is the filename stored?", "acceptedAnswer": {"@type": "Answer", "text": "In the tree, which pairs each name with a mode, a type and the hash of the blob or subtree."}}, {"@type": "Question", "name": "Can I inspect an object without checking it out?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. git cat-file -p prints an object's content, and git cat-file -t prints its type."}}]}</script><link rel="stylesheet" href="../assets/css/styles.css"></head>
+<body><div class="topline"><div class="container topline-inner"><span>Curiosity for a healthier, better everyday.</span><span>THE DAILY EDIT</span></div></div>
+<header class="site-header"><div class="container header-main"><a class="wordmark" href="../index.html">publication<span>.</span><em>today</em></a><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="../section-health.html">Health</a><a href="../section-nutrition.html">Nutrition</a><a href="../section-wellness.html">Wellness</a><a href="../section-technology.html">Technology</a></nav><a class="header-cta" href="../index.html#latest">All stories &#8599;</a></div></header>
+<main><div class="container"><article class="article-page"><div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../section-technology.html">Technology</a></div><p class="eyebrow">TECHNOLOGY &middot; 6 MIN READ &middot; DECEMBER 16, 2026</p><h1>How Does Git Store a Commit? Blobs, Trees and the Object Database</h1><p class="article-lead">Git stores a commit as a small object that points to a tree, and the tree points to blobs and to other trees. Every object is named by the SHA-1 checksum of its content, which makes the database content-addressable: the same content always produces the same name. Pro Git builds a commit by hand with the plumbing commands to show exactly what lands in .git/objects.</p><div class="article-meta"><span>Publication Today Editorial</span><span>Published December 16, 2026</span></div><div class="article-visual visual-technology" style="height:300px;margin:28px 0"><img src="../assets/images/technology.svg" alt="Technology editorial illustration" loading="lazy"><span class="visual-glyph" aria-hidden="true">&#9636;</span></div><div class="article-body"><h2>What does content-addressable mean?</h2>
+<p>Git's object database is a key-value store: you put content in and get back a key you can use later to retrieve it. Pro Git calls Git a content-addressable filesystem for exactly this reason, and the key is a hash of the content itself.</p>
+
+<h2>What is the key?</h2>
+<p>A 40-character SHA-1 checksum of the content plus a header. The plumbing command <code>git hash-object -w</code> takes content, writes it into the database and prints the key.</p>
+
+<h2>Where does an object live?</h2>
+<p>Under <code>.git/objects</code>, one file per object, named by the checksum: a directory named with the first two characters and a file named with the remaining 38. Pro Git's example stores a short string and ends up with a single file whose path is built that way.</p>
+
+<h2>What are the three main object types?</h2>
+<table>
+<thead><tr><th>Object</th><th>What it holds</th></tr></thead>
+<tbody>
+<tr><td>blob</td><td>File content only. No filename and no permissions.</td></tr>
+<tr><td>tree</td><td>A list of entries, each with a mode, a type, the hash of a blob or subtree, and a filename.</td></tr>
+<tr><td>commit</td><td>The top-level tree, any parent commits, author and committer with timestamps, a blank line, then the message.</td></tr>
+</tbody>
+</table>
+
+<h2>What is inside a tree entry?</h2>
+<p>A mode, a type, a SHA-1 and a filename. Pro Git lists the three modes that are valid for files: <code>100644</code> for a normal file, <code>100755</code> for an executable and <code>120000</code> for a symbolic link. The modes come from UNIX modes but are far less flexible, and directories and submodules use other values.</p>
+<p>A tree can point at another tree, which is how a directory inside a directory is stored. The book prints a tree for a small project and shows the <code>lib</code> entry pointing at a subtree rather than a blob.</p>
+
+<h2>What does a commit actually store?</h2>
+<p>The top-level tree for that snapshot, the parent commits if any, the author and committer names with timestamps, a blank line and the message. That is the whole format. The first commit in a history has no parent line, and every later one names the commit that came before it.</p>
+
+<h2>What does git commit do under the hood?</h2>
+<p>It stores blobs for the files that changed, updates the index, writes trees from the index, and writes a commit object that references the top-level tree and the commits immediately before it. Everything above is what <code>git add</code> and <code>git commit</code> do for you.</p>
+
+<h2>Why does content addressing matter day to day?</h2>
+<p>Because identical content always produces the same key. A file that has not changed between two commits is the same blob object in both, so it is stored once. It also means a commit hash names one exact snapshot of a tree, which is why a hash is enough to check out or compare against.</p>
+
+<h2>How do you look inside?</h2>
+<ul>
+<li><code>git cat-file -t &lt;hash&gt;</code> prints the object's type.</li>
+<li><code>git cat-file -p &lt;hash&gt;</code> prints its content in a readable form.</li>
+<li><code>git hash-object -w --stdin</code> writes new content and returns its key.</li>
+<li><code>git write-tree</code> writes the current index out as a tree object.</li>
+</ul>
+
+<h2>Source and verification</h2>
+<p>The formats, modes and commands above come from chapter 10.2 of Pro Git, read on December 16, 2026.</p>
+<ul>
+<li><a href="https://git-scm.com/book/en/v2/Git-Internals-Git-Objects" rel="noopener">Pro Git: Git Internals, Git Objects</a></li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="git-merge-vs-rebase-differences-and-when-to-use-each.html">Git Merge vs Rebase: Differences and When to Use Each</a></li>
+<li><a href="git-cherry-pick-how-to-copy-a-commit-to-another-branch.html">Git Cherry-Pick: How to Copy a Commit to Another Branch</a></li>
+<li><a href="what-is-the-difference-between-a-hard-link-and-a-symbolic-link.html">What Is the Difference Between a Hard Link and a Symbolic Link?</a></li>
+</ul><h2>Frequently asked questions</h2><h3>Is the hash a hash of the file?</h3><p>Of the content plus a header. The filename is not part of a blob, so renaming a file does not change its blob hash.</p><h3>Why 40 characters?</h3><p>SHA-1 produces a 160-bit value, which prints as 40 hexadecimal characters.</p><h3>Where is the filename stored?</h3><p>In the tree, which pairs each name with a mode, a type and the hash of the blob or subtree.</p><h3>Can I inspect an object without checking it out?</h3><p>Yes. git cat-file -p prints an object's content, and git cat-file -t prints its type.</p></div><div class="article-disclaimer">The object formats and commands above come from Pro Git's Git Internals chapter, read on December 16, 2026. Hash algorithms and repository formats are configuration details, so check the documentation for the Git version you run.</div></article></div></main>
+<footer class="site-footer"><div class="container footer-top"><a class="wordmark wordmark-footer" href="../index.html">publication<span>.</span><em>today</em></a><p>Ideas for a better everyday.</p><a class="back-top" href="#">Back to top &#8593;</a></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> Publication Today</span><span>Independent ideas. Everyday perspective.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script src="/assets/js/adsterra-ads.js" defer></script>
+</body></html>

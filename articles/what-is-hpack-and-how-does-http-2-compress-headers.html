@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Is HPACK and How Does HTTP/2 Compress Headers?</title><meta name="description" content="HPACK is the header compression format HTTP/2 uses to shrink repeated request and response headers before they go on the wire. It combines a fixed table of common fields, a per-connection table that both sides update as they go, and a static Huffman code for strings sent literally. RFC 7541 defines the format, and it exists because HTTP/1.1 sends every header field uncompressed on every request.">
+<link rel="canonical" href="https://publication.today/articles/what-is-hpack-and-how-does-http-2-compress-headers.html"><meta property="og:type" content="article"><meta property="og:site_name" content="Publication Today"><meta property="og:title" content="What Is HPACK and How Does HTTP/2 Compress Headers?"><meta property="og:description" content="HPACK is the header compression format HTTP/2 uses to shrink repeated request and response headers before they go on the wire. It combines a fixed table of common fields, a per-connection table that both sides update as they go, and a static Huffman code for strings sent literally. RFC 7541 defines the format, and it exists because HTTP/1.1 sends every header field uncompressed on every request."><meta property="og:url" content="https://publication.today/articles/what-is-hpack-and-how-does-http-2-compress-headers.html"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is HPACK and How Does HTTP/2 Compress Headers?", "description": "HPACK is the header compression format HTTP/2 uses to shrink repeated request and response headers before they go on the wire. It combines a fixed table of common fields, a per-connection table that both sides update as they go, and a static Huffman code for strings sent literally. RFC 7541 defines the format, and it exists because HTTP/1.1 sends every header field uncompressed on every request.", "author": {"@type": "Organization", "name": "Publication Today Editorial"}, "publisher": {"@type": "Organization", "name": "Publication Today", "url": "https://publication.today/"}, "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": "https://publication.today/articles/what-is-hpack-and-how-does-http-2-compress-headers.html", "articleSection": "Technology", "keywords": "http2, hpack, compression, web performance, rfc 7541"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does HPACK compress the page body?", "acceptedAnswer": {"@type": "Answer", "text": "No. HPACK handles only the header block. The body is compressed separately, for example with gzip or Brotli."}}, {"@type": "Question", "name": "Is the dynamic table shared between requests and responses?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each direction keeps its own table, and the two are independent."}}, {"@type": "Question", "name": "Can the dynamic table grow without limit?", "acceptedAnswer": {"@type": "Answer", "text": "No. Its size is strictly bounded, and the encoder decides how much of that budget it uses."}}, {"@type": "Question", "name": "Does compression change header order?", "acceptedAnswer": {"@type": "Answer", "text": "No. RFC 7541 requires the order of header fields to be preserved after compression and decompression."}}]}</script><link rel="stylesheet" href="../assets/css/styles.css"></head>
+<body><div class="topline"><div class="container topline-inner"><span>Curiosity for a healthier, better everyday.</span><span>THE DAILY EDIT</span></div></div>
+<header class="site-header"><div class="container header-main"><a class="wordmark" href="../index.html">publication<span>.</span><em>today</em></a><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="../section-health.html">Health</a><a href="../section-nutrition.html">Nutrition</a><a href="../section-wellness.html">Wellness</a><a href="../section-technology.html">Technology</a></nav><a class="header-cta" href="../index.html#latest">All stories &#8599;</a></div></header>
+<main><div class="container"><article class="article-page"><div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../section-technology.html">Technology</a></div><p class="eyebrow">TECHNOLOGY &middot; 6 MIN READ &middot; DECEMBER 16, 2026</p><h1>What Is HPACK and How Does HTTP/2 Compress Headers?</h1><p class="article-lead">HPACK is the header compression format HTTP/2 uses to shrink repeated request and response headers before they go on the wire. It combines a fixed table of common fields, a per-connection table that both sides update as they go, and a static Huffman code for strings sent literally. RFC 7541 defines the format, and it exists because HTTP/1.1 sends every header field uncompressed on every request.</p><div class="article-meta"><span>Publication Today Editorial</span><span>Published December 16, 2026</span></div><div class="article-visual visual-technology" style="height:300px;margin:28px 0"><img src="../assets/images/technology.svg" alt="Technology editorial illustration" loading="lazy"><span class="visual-glyph" aria-hidden="true">&#9636;</span></div><div class="article-body"><h2>What is HPACK?</h2>
+<p>HPACK is the compression format that HTTP/2 uses for request and response header fields. RFC 7541 defines it, published in May 2015 as a Standards Track document.</p>
+<p>It works with two tables and one code: a fixed table of common header fields, a per-connection table that grows as fields repeat, and a static Huffman code for strings that are sent literally.</p>
+
+<h2>What problem does it solve?</h2>
+<p>HTTP/1.1 sends header fields uncompressed. RFC 7541 opens by noting that as pages grew to need dozens to hundreds of requests, the redundant header fields in those requests unnecessarily consume bandwidth and measurably increase latency. A browser sends the same User-Agent, Accept and Cookie names on every request to the same host, so repetition is the target.</p>
+
+<h2>Why not just use DEFLATE?</h2>
+<p>SPDY compressed header fields with DEFLATE and it worked well, but the approach exposed the CRIME attack, which turns compression ratio into an information leak. HPACK was designed to keep the compression, limit the exposure to that class of attack, and keep memory use bounded.</p>
+
+<h2>What is in the static table?</h2>
+<p>The static table is a predefined, read-only list of header fields that occur often, most of them with an empty value. Both peers know it without negotiating, and its entries occupy the lowest index numbers.</p>
+<ul>
+<li>It never changes, so it can be shared by every connection.</li>
+<li>Its entries take the low end of the index space, starting at 1.</li>
+<li>The full list is Appendix A of RFC 7541.</li>
+</ul>
+
+<h2>How does the dynamic table work?</h2>
+<p>The dynamic table is a first-in, first-out list that starts empty and is updated while header blocks are decoded. The newest entry sits at the lowest index and the oldest at the highest.</p>
+<p>The encoder decides what to add and the decoder follows the same instructions, so the two tables stay in step without extra messages. Duplicate entries are allowed. The size is strictly bounded, which caps the memory a decoder needs.</p>
+
+<h2>How is one header field encoded?</h2>
+<table>
+<thead><tr><th>Representation</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Indexed</td><td>A reference to an entry in either table, usually a few bits on the wire.</td></tr>
+<tr><td>Literal with incremental indexing</td><td>Sends the name and value and adds the field to the dynamic table for reuse.</td></tr>
+<tr><td>Literal without indexing</td><td>Sends the field but leaves the table alone, for values that will not repeat.</td></tr>
+<tr><td>Literal never indexed</td><td>Same as above, with the extra rule that intermediaries must not index it either.</td></tr>
+</tbody>
+</table>
+<p>Names and values sent literally can use the static Huffman code, which shortens common characters.</p>
+
+<h2>Why does the never indexed form exist?</h2>
+<p>Because a shared compression context can leak. RFC 7541 has a section on probing dynamic table state, where an attacker who can inject content and observe compressed lengths learns something about values it cannot read. Marking a field never indexed keeps a sensitive value out of the table and out of reach of that probe.</p>
+
+<h2>What does a decoder have to keep?</h2>
+<p>Only the dynamic table. Each direction has its own table, so the request table and the response table are independent, and a decoder needs no other state to decompress a header block.</p>
+
+<h2>Source and verification</h2>
+<p>The rules, tables and representation types above come from RFC 7541, read on December 16, 2026.</p>
+<ul>
+<li><a href="https://www.rfc-editor.org/rfc/rfc7541.html" rel="noopener">RFC 7541: HPACK, Header Compression for HTTP/2</a></li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="http-1-1-vs-http-2-vs-http-3-what-changed.html">HTTP/1.1 vs HTTP/2 vs HTTP/3: What Changed</a></li>
+<li><a href="how-does-http-compression-work-gzip-vs-brotli.html">How Does HTTP Compression Work? Gzip vs Brotli</a></li>
+<li><a href="http-3-quic-explained-how-it-differs-from-http-2.html">HTTP/3 and QUIC Explained: How It Differs From HTTP/2</a></li>
+</ul><h2>Frequently asked questions</h2><h3>Does HPACK compress the page body?</h3><p>No. HPACK handles only the header block. The body is compressed separately, for example with gzip or Brotli.</p><h3>Is the dynamic table shared between requests and responses?</h3><p>No. Each direction keeps its own table, and the two are independent.</p><h3>Can the dynamic table grow without limit?</h3><p>No. Its size is strictly bounded, and the encoder decides how much of that budget it uses.</p><h3>Does compression change header order?</h3><p>No. RFC 7541 requires the order of header fields to be preserved after compression and decompression.</p></div><div class="article-disclaimer">The format rules above come from RFC 7541, read on December 16, 2026. Implementations differ in how aggressively they index fields, so the exact bytes on the wire vary between browsers and servers.</div></article></div></main>
+<footer class="site-footer"><div class="container footer-top"><a class="wordmark wordmark-footer" href="../index.html">publication<span>.</span><em>today</em></a><p>Ideas for a better everyday.</p><a class="back-top" href="#">Back to top &#8593;</a></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> Publication Today</span><span>Independent ideas. Everyday perspective.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script src="/assets/js/adsterra-ads.js" defer></script>
+</body></html>

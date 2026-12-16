@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIGTERM vs SIGKILL: What Is the Difference and Which Do You Send First?</title><meta name="description" content="SIGTERM asks a process to stop, and the process can catch it, so it has a chance to save state and close files first. SIGKILL ends the process immediately and cannot be caught, blocked or ignored. On Linux SIGTERM is signal 15 and SIGKILL is signal 9.">
+<link rel="canonical" href="https://publication.today/articles/sigterm-vs-sigkill-what-is-the-difference.html"><meta property="og:type" content="article"><meta property="og:site_name" content="Publication Today"><meta property="og:title" content="SIGTERM vs SIGKILL: What Is the Difference and Which Do You Send First?"><meta property="og:description" content="SIGTERM asks a process to stop, and the process can catch it, so it has a chance to save state and close files first. SIGKILL ends the process immediately and cannot be caught, blocked or ignored. On Linux SIGTERM is signal 15 and SIGKILL is signal 9."><meta property="og:url" content="https://publication.today/articles/sigterm-vs-sigkill-what-is-the-difference.html"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SIGTERM vs SIGKILL: What Is the Difference and Which Do You Send First?", "description": "SIGTERM asks a process to stop, and the process can catch it, so it has a chance to save state and close files first. SIGKILL ends the process immediately and cannot be caught, blocked or ignored. On Linux SIGTERM is signal 15 and SIGKILL is signal 9.", "author": {"@type": "Organization", "name": "Publication Today Editorial"}, "publisher": {"@type": "Organization", "name": "Publication Today", "url": "https://publication.today/"}, "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": "https://publication.today/articles/sigterm-vs-sigkill-what-is-the-difference.html", "articleSection": "Technology", "keywords": "linux, signals, process management, sigterm, sigkill"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is kill -9 the same as SIGKILL?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The 9 is the signal number for SIGKILL."}}, {"@type": "Question", "name": "Can a process ignore SIGTERM?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It can install a handler, or block the signal and leave it pending. That is exactly why the next step is SIGKILL."}}, {"@type": "Question", "name": "Can a killed process save its state?", "acceptedAnswer": {"@type": "Answer", "text": "No. Because SIGKILL cannot be caught, no handler runs, so no cleanup code and no buffer flush happens."}}, {"@type": "Question", "name": "Is SIGINT the same as SIGTERM?", "acceptedAnswer": {"@type": "Answer", "text": "No. The manual describes SIGINT as an interrupt from the keyboard and SIGTERM as a plain termination signal. Both default to terminating the process."}}]}</script><link rel="stylesheet" href="../assets/css/styles.css"></head>
+<body><div class="topline"><div class="container topline-inner"><span>Curiosity for a healthier, better everyday.</span><span>THE DAILY EDIT</span></div></div>
+<header class="site-header"><div class="container header-main"><a class="wordmark" href="../index.html">publication<span>.</span><em>today</em></a><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="../section-health.html">Health</a><a href="../section-nutrition.html">Nutrition</a><a href="../section-wellness.html">Wellness</a><a href="../section-technology.html">Technology</a></nav><a class="header-cta" href="../index.html#latest">All stories &#8599;</a></div></header>
+<main><div class="container"><article class="article-page"><div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../section-technology.html">Technology</a></div><p class="eyebrow">TECHNOLOGY &middot; 6 MIN READ &middot; DECEMBER 16, 2026</p><h1>SIGTERM vs SIGKILL: What Is the Difference and Which Do You Send First?</h1><p class="article-lead">SIGTERM asks a process to stop, and the process can catch it, so it has a chance to save state and close files first. SIGKILL ends the process immediately and cannot be caught, blocked or ignored. On Linux SIGTERM is signal 15 and SIGKILL is signal 9.</p><div class="article-meta"><span>Publication Today Editorial</span><span>Published December 16, 2026</span></div><div class="article-visual visual-technology" style="height:300px;margin:28px 0"><img src="../assets/images/technology.svg" alt="Technology editorial illustration" loading="lazy"><span class="visual-glyph" aria-hidden="true">&#9636;</span></div><div class="article-body"><h2>What is a signal?</h2>
+<p>A signal is a short notification the kernel delivers to a process. The Linux manual page groups them into standard signals, the POSIX reliable ones, and POSIX realtime signals, and says each signal has a current disposition that decides what the process does when it arrives.</p>
+
+<h2>What do the numbers mean?</h2>
+<p>Signal numbers are small integers, and a few are the same across architectures. From the <code>signal(7)</code> table:</p>
+<table>
+<thead><tr><th>Signal</th><th>Number</th><th>Default action</th><th>Manual's comment</th></tr></thead>
+<tbody>
+<tr><td>SIGINT</td><td>2</td><td>Term</td><td>Interrupt from keyboard</td></tr>
+<tr><td>SIGQUIT</td><td>3</td><td>Core</td><td>Quit from keyboard</td></tr>
+<tr><td>SIGKILL</td><td>9</td><td>Term</td><td>Kill signal</td></tr>
+<tr><td>SIGTERM</td><td>15</td><td>Term</td><td>Termination signal</td></tr>
+<tr><td>SIGSTOP</td><td>19</td><td>Stop</td><td>Stop process</td></tr>
+<tr><td>SIGCONT</td><td>18</td><td>Cont</td><td>Continue if stopped</td></tr>
+</tbody>
+</table>
+<p>Those numbers are the x86 values. The manual prints four columns of numbers for different architectures, so a script that hard-codes a number is less portable than one that uses the name.</p>
+
+<h2>What do the default actions mean?</h2>
+<ul>
+<li><strong>Term</strong>: terminate the process.</li>
+<li><strong>Core</strong>: terminate the process and dump core.</li>
+<li><strong>Stop</strong>: stop the process.</li>
+<li><strong>Cont</strong>: continue the process if it is currently stopped.</li>
+<li><strong>Ign</strong>: ignore the signal.</li>
+</ul>
+
+<h2>Why can't SIGKILL be caught?</h2>
+<p>The manual is direct about it: "The signals SIGKILL and SIGSTOP cannot be caught, blocked, or ignored." Every other standard signal can have a handler installed, or be blocked and left pending. Those two cannot, which is what makes SIGKILL the last resort rather than a first choice.</p>
+
+<h2>Which one should you send first?</h2>
+<ul>
+<li>Send <code>SIGTERM</code> first. Its default action is termination, and because it can be caught, a process that handles it can close files, finish the request in flight and remove its lock file.</li>
+<li>Give it time to exit.</li>
+<li>Send <code>SIGKILL</code> only if it has not.</li>
+</ul>
+<p>The reason for the order follows from the rule above. A process that cannot catch a signal cannot run cleanup code, so a SIGKILL ends the process wherever it happened to be, with nothing flushed and nothing tidied.</p>
+
+<h2>What is SIGSTOP for?</h2>
+<p>Stopping a process without ending it. It cannot be caught either, and <code>SIGCONT</code>, whose default action is to continue a stopped process, resumes it.</p>
+
+<h2>What changes a process's behaviour?</h2>
+<p>A process can change a signal's disposition with <code>sigaction(2)</code> or <code>signal(2)</code>, choosing to take the default action, ignore the signal, or catch it with a handler function. The disposition is a per-process attribute: in a multithreaded program every thread shares the same disposition. A child created by <code>fork(2)</code> inherits a copy, and an <code>execve(2)</code> resets handled signals to their default while ignored ones stay ignored.</p>
+
+<h2>Source and verification</h2>
+<p>The numbers, default actions and rules above come from <code>signal(7)</code> in the Linux man-pages project, read on December 16, 2026.</p>
+<ul>
+<li><a href="https://man7.org/linux/man-pages/man7/signal.7.html" rel="noopener">signal(7): overview of signals</a></li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="what-is-a-file-descriptor-and-what-happens-when-you-run-out.html">What Is a File Descriptor and What Happens When You Run Out?</a></li>
+<li><a href="what-is-swap-and-how-does-swappiness-change-memory-pressure.html">What Is Swap and How Does Swappiness Change Memory Pressure?</a></li>
+<li><a href="linux-file-permissions-chmod-755-644-explained.html">Linux File Permissions: chmod 755 and 644 Explained</a></li>
+</ul><h2>Frequently asked questions</h2><h3>Is kill -9 the same as SIGKILL?</h3><p>Yes. The 9 is the signal number for SIGKILL.</p><h3>Can a process ignore SIGTERM?</h3><p>Yes. It can install a handler, or block the signal and leave it pending. That is exactly why the next step is SIGKILL.</p><h3>Can a killed process save its state?</h3><p>No. Because SIGKILL cannot be caught, no handler runs, so no cleanup code and no buffer flush happens.</p><h3>Is SIGINT the same as SIGTERM?</h3><p>No. The manual describes SIGINT as an interrupt from the keyboard and SIGTERM as a plain termination signal. Both default to terminating the process.</p></div><div class="article-disclaimer">Signal numbers, default actions and the rule that SIGKILL and SIGSTOP cannot be caught come from signal(7) in the Linux man-pages project, read on December 16, 2026. Numbering differs on some architectures, so prefer names in scripts.</div></article></div></main>
+<footer class="site-footer"><div class="container footer-top"><a class="wordmark wordmark-footer" href="../index.html">publication<span>.</span><em>today</em></a><p>Ideas for a better everyday.</p><a class="back-top" href="#">Back to top &#8593;</a></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> Publication Today</span><span>Independent ideas. Everyday perspective.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script src="/assets/js/adsterra-ads.js" defer></script>
+</body></html>

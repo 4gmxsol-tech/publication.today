@@ -1,5 +1,191 @@
 [
  {
+  "slug": "what-is-hpack-and-how-does-http-2-compress-headers",
+  "title": "What Is HPACK and How Does HTTP/2 Compress Headers?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "6 min read",
+  "excerpt": "HPACK is the header compression format HTTP/2 uses to shrink repeated request and response headers before they go on the wire. It combines a fixed table of common fields, a per-connection table that both sides update as they go, and a static Huffman code for strings sent literally. RFC 7541 defines the format, and it exists because HTTP/1.1 sends every header field uncompressed on every request.",
+  "tags": [
+   "http2",
+   "hpack",
+   "compression",
+   "web performance",
+   "rfc 7541"
+  ]
+ },
+ {
+  "slug": "what-is-http-103-early-hints-and-how-does-it-speed-up-a-page",
+  "title": "What Is HTTP 103 Early Hints and How Does It Speed Up a Page?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "6 min read",
+  "excerpt": "103 (Early Hints) is an informational HTTP response a server can send before the final one, carrying header fields it expects to repeat later, most often Link headers that tell the browser to preload a stylesheet or a script. The browser can start fetching during the wait while the server finishes the slow part of the request. RFC 8297 defines it, published in December 2017 and marked Experimental.",
+  "tags": [
+   "http",
+   "early hints",
+   "103",
+   "rfc 8297",
+   "web performance"
+  ]
+ },
+ {
+  "slug": "what-is-the-referrer-policy-header-and-what-does-each-value-do",
+  "title": "What Is the Referrer-Policy Header and What Does Each Value Do?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "6 min read",
+  "excerpt": "The Referrer-Policy header decides how much of the current page's address the browser puts in the Referer header when it loads other resources or follows a link. A policy can send the full URL, only the origin, or nothing at all, and it can drop the referrer when a secure page points at a less secure one. The default in current browsers is strict-origin-when-cross-origin, which sends the full URL only within your own site.",
+  "tags": [
+   "referrer policy",
+   "privacy",
+   "http headers",
+   "web security"
+  ]
+ },
+ {
+  "slug": "rel-noopener-vs-rel-noreferrer-what-is-the-difference",
+  "title": "rel=\"noopener\" vs rel=\"noreferrer\": What Is the Difference?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "5 min read",
+  "excerpt": "noopener stops the page you open from getting a handle on the page that opened it, because window.opener is null in the new document. noreferrer does the same and also omits the Referer header. The practical difference is whether the destination learns where the visitor came from.",
+  "tags": [
+   "html",
+   "links",
+   "web security",
+   "rel attribute"
+  ]
+ },
+ {
+  "slug": "what-is-clickjacking-and-how-does-frame-ancestors-stop-it",
+  "title": "What Is Clickjacking and How Does frame-ancestors Stop It?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "6 min read",
+  "excerpt": "Clickjacking is an attack where a decoy page loads the real site in a hidden iframe and lines its own buttons up over the real controls, so the visitor's click lands on the target site. The main defence is to stop the page being framed at all, using the frame-ancestors directive in a Content-Security-Policy header. That directive has to arrive as a header, because browsers ignore it inside a meta tag.",
+  "tags": [
+   "clickjacking",
+   "content security policy",
+   "frame-ancestors",
+   "web security"
+  ]
+ },
+ {
+  "slug": "sigterm-vs-sigkill-what-is-the-difference",
+  "title": "SIGTERM vs SIGKILL: What Is the Difference and Which Do You Send First?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "6 min read",
+  "excerpt": "SIGTERM asks a process to stop, and the process can catch it, so it has a chance to save state and close files first. SIGKILL ends the process immediately and cannot be caught, blocked or ignored. On Linux SIGTERM is signal 15 and SIGKILL is signal 9.",
+  "tags": [
+   "linux",
+   "signals",
+   "process management",
+   "sigterm",
+   "sigkill"
+  ]
+ },
+ {
+  "slug": "what-is-a-write-ahead-log-and-how-does-it-prevent-data-loss",
+  "title": "What Is a Write-Ahead Log and How Does It Prevent Data Loss?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "6 min read",
+  "excerpt": "A write-ahead log records a change before the changed data page is written, so a crash can be repaired by replaying the log. PostgreSQL states the rule plainly: changes to data files must be written only after the log records describing them have been flushed to permanent storage. Because the log is written sequentially, one flush can commit many small transactions.",
+  "tags": [
+   "databases",
+   "postgresql",
+   "wal",
+   "durability",
+   "recovery"
+  ]
+ },
+ {
+  "slug": "what-is-mvcc-and-why-do-readers-never-block-writers",
+  "title": "What Is MVCC and Why Do Readers Never Block Writers?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "6 min read",
+  "excerpt": "MVCC keeps more than one version of a row, so each statement reads a consistent snapshot while other transactions keep writing. In PostgreSQL that means reading never blocks writing and writing never blocks reading, even at the strictest isolation level. The trade is cleanup: old row versions stay until VACUUM reclaims their space.",
+  "tags": [
+   "databases",
+   "postgresql",
+   "mvcc",
+   "concurrency",
+   "isolation"
+  ]
+ },
+ {
+  "slug": "how-does-raft-elect-a-leader-and-why-random-timeouts",
+  "title": "How Does Raft Elect a Leader and Why Does It Use Random Timeouts?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "7 min read",
+  "excerpt": "Raft keeps a cluster of servers agreeing on the same log by electing one leader per term and letting only that leader accept new entries. A follower that stops hearing heartbeats becomes a candidate, and it needs votes from a majority of the cluster to win. The timeouts are randomized so that a failed leader is replaced quickly instead of leaving the cluster in a split vote.",
+  "tags": [
+   "raft",
+   "consensus",
+   "distributed systems",
+   "leader election"
+  ]
+ },
+ {
+  "slug": "how-does-git-store-a-commit-blobs-trees-and-objects",
+  "title": "How Does Git Store a Commit? Blobs, Trees and the Object Database",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "6 min read",
+  "excerpt": "Git stores a commit as a small object that points to a tree, and the tree points to blobs and to other trees. Every object is named by the SHA-1 checksum of its content, which makes the database content-addressable: the same content always produces the same name. Pro Git builds a commit by hand with the plumbing commands to show exactly what lands in .git/objects.",
+  "tags": [
+   "git",
+   "version control",
+   "sha-1",
+   "internals"
+  ]
+ },
+ {
+  "slug": "what-is-qi2-wireless-charging-and-how-fast-is-qi2-25w",
+  "title": "What Is Qi2 Wireless Charging and How Fast Is Qi2 25W?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "5 min read",
+  "excerpt": "Qi2 is the Wireless Power Consortium's magnetic wireless charging standard, and its 25 W profile charges a phone from 0 to 50 percent in about 30 minutes. The magnets align the phone with the charging coil, which the WPC says removes the need to hunt for the charging spot. Qi2 arrived in late 2023, the 25 W profile in 2025, and only certified products may carry the logo.",
+  "tags": [
+   "wireless charging",
+   "qi2",
+   "charging",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "what-is-usb4-and-how-does-it-differ-from-usb-3-2",
+  "title": "What Is USB4 and How Does It Differ From USB 3.2?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "5 min read",
+  "excerpt": "USB4 is the USB-IF's high-speed architecture for the USB Type-C connector, built on the Thunderbolt protocol specification Intel contributed to the standard. It carries several data and display protocols over one link and shares the bandwidth between them dynamically. USB-IF lists two-lane operation over existing USB-C cables and up to 80 Gbps over 80 Gbps certified cables, with backward compatibility for USB 3.2, USB 2.0 and Thunderbolt 3 devices.",
+  "tags": [
+   "usb4",
+   "usb-c",
+   "hardware",
+   "cables",
+   "thunderbolt"
+  ]
+ },
+ {
   "slug": "what-is-ocsp-stapling-and-why-does-it-speed-up-tls",
   "title": "What Is OCSP Stapling and Why Does It Speed Up TLS?",
   "category": "technology",

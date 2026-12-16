@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Is HTTP 103 Early Hints and How Does It Speed Up a Page?</title><meta name="description" content="103 (Early Hints) is an informational HTTP response a server can send before the final one, carrying header fields it expects to repeat later, most often Link headers that tell the browser to preload a stylesheet or a script. The browser can start fetching during the wait while the server finishes the slow part of the request. RFC 8297 defines it, published in December 2017 and marked Experimental.">
+<link rel="canonical" href="https://publication.today/articles/what-is-http-103-early-hints-and-how-does-it-speed-up-a-page.html"><meta property="og:type" content="article"><meta property="og:site_name" content="Publication Today"><meta property="og:title" content="What Is HTTP 103 Early Hints and How Does It Speed Up a Page?"><meta property="og:description" content="103 (Early Hints) is an informational HTTP response a server can send before the final one, carrying header fields it expects to repeat later, most often Link headers that tell the browser to preload a stylesheet or a script. The browser can start fetching during the wait while the server finishes the slow part of the request. RFC 8297 defines it, published in December 2017 and marked Experimental."><meta property="og:url" content="https://publication.today/articles/what-is-http-103-early-hints-and-how-does-it-speed-up-a-page.html"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is HTTP 103 Early Hints and How Does It Speed Up a Page?", "description": "103 (Early Hints) is an informational HTTP response a server can send before the final one, carrying header fields it expects to repeat later, most often Link headers that tell the browser to preload a stylesheet or a script. The browser can start fetching during the wait while the server finishes the slow part of the request. RFC 8297 defines it, published in December 2017 and marked Experimental.", "author": {"@type": "Organization", "name": "Publication Today Editorial"}, "publisher": {"@type": "Organization", "name": "Publication Today", "url": "https://publication.today/"}, "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": "https://publication.today/articles/what-is-http-103-early-hints-and-how-does-it-speed-up-a-page.html", "articleSection": "Technology", "keywords": "http, early hints, 103, rfc 8297, web performance"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does a 103 response replace the final response?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only carries hints. The client must not treat the hint fields as if they applied to the informational response, and the final response still decides everything."}}, {"@type": "Question", "name": "Can a server send more than one 103?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A server may send several as new information arrives, and the client can combine what it has seen."}}, {"@type": "Question", "name": "Do I have to change my HTML?", "acceptedAnswer": {"@type": "Answer", "text": "No. The hints live in HTTP header fields, so the page markup stays the same."}}, {"@type": "Question", "name": "What happens if the browser ignores it?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing breaks. The hints are optional, and the page loads exactly as it would have without them."}}]}</script><link rel="stylesheet" href="../assets/css/styles.css"></head>
+<body><div class="topline"><div class="container topline-inner"><span>Curiosity for a healthier, better everyday.</span><span>THE DAILY EDIT</span></div></div>
+<header class="site-header"><div class="container header-main"><a class="wordmark" href="../index.html">publication<span>.</span><em>today</em></a><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="../section-health.html">Health</a><a href="../section-nutrition.html">Nutrition</a><a href="../section-wellness.html">Wellness</a><a href="../section-technology.html">Technology</a></nav><a class="header-cta" href="../index.html#latest">All stories &#8599;</a></div></header>
+<main><div class="container"><article class="article-page"><div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../section-technology.html">Technology</a></div><p class="eyebrow">TECHNOLOGY &middot; 6 MIN READ &middot; DECEMBER 16, 2026</p><h1>What Is HTTP 103 Early Hints and How Does It Speed Up a Page?</h1><p class="article-lead">103 (Early Hints) is an informational HTTP response a server can send before the final one, carrying header fields it expects to repeat later, most often Link headers that tell the browser to preload a stylesheet or a script. The browser can start fetching during the wait while the server finishes the slow part of the request. RFC 8297 defines it, published in December 2017 and marked Experimental.</p><div class="article-meta"><span>Publication Today Editorial</span><span>Published December 16, 2026</span></div><div class="article-visual visual-technology" style="height:300px;margin:28px 0"><img src="../assets/images/technology.svg" alt="Technology editorial illustration" loading="lazy"><span class="visual-glyph" aria-hidden="true">&#9636;</span></div><div class="article-body"><h2>What is a 103 response?</h2>
+<p>A 103 (Early Hints) response is an informational response a server can send before the final one. It carries header fields that the server expects to repeat in the final response, most often <code>Link</code> headers with <code>rel=preload</code> for a stylesheet or a script.</p>
+<p>RFC 8297 defines it, published in December 2017 and marked Experimental.</p>
+
+<h2>Why would a server send one?</h2>
+<p>Because the useful part of a response is often ready before the whole response is. RFC 8297 describes the case where an origin server cannot build the final header block immediately, because it is waiting on an upstream server or on a database query. Sending the hints first lets the client start work during that wait.</p>
+
+<h2>What can the browser do with the hints?</h2>
+<ul>
+<li>Start fetching a resource named in a <code>Link</code> header.</li>
+<li>Warm up a connection for something it knows it will need.</li>
+<li>Ignore the hints entirely, which the specification allows.</li>
+</ul>
+<p>The RFC is strict about status: the fields are hints only. They do not replace the header fields of the final response, and a client must not let them affect how the final response is processed.</p>
+
+<h2>What does the exchange look like?</h2>
+<p>The example from the specification, shortened:</p>
+<pre style="font-size:13px"><code>HTTP/1.1 103 Early Hints
+Link: &lt;/style.css&gt;; rel=preload; as=style
+Link: &lt;/script.js&gt;; rel=preload; as=script
+
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Link: &lt;/style.css&gt;; rel=preload; as=style
+Link: &lt;/script.js&gt;; rel=preload; as=script</code></pre>
+
+<h2>Can a server send more than one 103?</h2>
+<p>Yes. A server may emit several as new information arrives, and it does not have to repeat fields it already sent. The client can combine everything it has seen. A caching intermediary can also generate one from a stale cached response while it revalidates with the origin.</p>
+
+<h2>How is it different from server push?</h2>
+<table>
+<thead><tr><th></th><th>103 with Link headers</th><th>HTTP/2 server push</th></tr></thead>
+<tbody>
+<tr><td>What travels</td><td>Header fields that name resources</td><td>The resources themselves</td></tr>
+<tr><td>If the client already has a cached copy</td><td>The client can skip the fetch</td><td>The response is transmitted regardless</td></tr>
+<tr><td>Which resources</td><td>Any link the server chooses to advertise</td><td>Only resources the server is authoritative for</td></tr>
+<tr><td>Round trips</td><td>At worst one more than push</td><td>The baseline the RFC compares against</td></tr>
+</tbody>
+</table>
+<p>The RFC makes the trade directly: delivering Link header fields in time is more flexible and may use less bandwidth, at the cost of one extra round trip in the worst case.</p>
+
+<h2>Is it safe to use over HTTP/1.1?</h2>
+<p>The RFC warns that informational responses are rarely used outside <code>Expect</code> flows, and that a client which mishandles one can misread the responses to later requests on the same connection, which could disclose information across origins. Its advice is that a server might hold back 103 responses over HTTP/1.1 unless the client is known to handle them. HTTP/2 clients are less exposed, because header handling does not decide where a response body ends.</p>
+
+<h2>Is 103 in the official registry?</h2>
+<p>Yes. RFC 8297 registers code 103 with the description Early Hints in the IANA HTTP Status Codes registry.</p>
+
+<h2>Source and verification</h2>
+<p>The status code, its rules and the examples above come from RFC 8297, read on December 16, 2026.</p>
+<ul>
+<li><a href="https://www.rfc-editor.org/rfc/rfc8297.html" rel="noopener">RFC 8297: An HTTP Status Code for Indicating Hints</a></li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="http-status-codes-202-204-304-429-explained.html">HTTP Status Codes 202, 204, 304 and 429 Explained</a></li>
+<li><a href="http-caching-etag-cache-control-explained.html">HTTP Caching: ETag and Cache-Control Explained</a></li>
+<li><a href="what-is-a-cdn-how-content-delivery-networks-speed-up-websites.html">What Is a CDN and How Does It Speed Up Websites?</a></li>
+</ul><h2>Frequently asked questions</h2><h3>Does a 103 response replace the final response?</h3><p>No. It only carries hints. The client must not treat the hint fields as if they applied to the informational response, and the final response still decides everything.</p><h3>Can a server send more than one 103?</h3><p>Yes. A server may send several as new information arrives, and the client can combine what it has seen.</p><h3>Do I have to change my HTML?</h3><p>No. The hints live in HTTP header fields, so the page markup stays the same.</p><h3>What happens if the browser ignores it?</h3><p>Nothing breaks. The hints are optional, and the page loads exactly as it would have without them.</p></div><div class="article-disclaimer">The behaviour described above comes from RFC 8297, read on December 16, 2026. The specification is Experimental, and what a given browser or server does with a 103 response depends on its own implementation.</div></article></div></main>
+<footer class="site-footer"><div class="container footer-top"><a class="wordmark wordmark-footer" href="../index.html">publication<span>.</span><em>today</em></a><p>Ideas for a better everyday.</p><a class="back-top" href="#">Back to top &#8593;</a></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> Publication Today</span><span>Independent ideas. Everyday perspective.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script src="/assets/js/adsterra-ads.js" defer></script>
+</body></html>

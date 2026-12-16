@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Is the Referrer-Policy Header and What Does Each Value Do?</title><meta name="description" content="The Referrer-Policy header decides how much of the current page&#x27;s address the browser puts in the Referer header when it loads other resources or follows a link. A policy can send the full URL, only the origin, or nothing at all, and it can drop the referrer when a secure page points at a less secure one. The default in current browsers is strict-origin-when-cross-origin, which sends the full URL only within your own site.">
+<link rel="canonical" href="https://publication.today/articles/what-is-the-referrer-policy-header-and-what-does-each-value-do.html"><meta property="og:type" content="article"><meta property="og:site_name" content="Publication Today"><meta property="og:title" content="What Is the Referrer-Policy Header and What Does Each Value Do?"><meta property="og:description" content="The Referrer-Policy header decides how much of the current page&#x27;s address the browser puts in the Referer header when it loads other resources or follows a link. A policy can send the full URL, only the origin, or nothing at all, and it can drop the referrer when a secure page points at a less secure one. The default in current browsers is strict-origin-when-cross-origin, which sends the full URL only within your own site."><meta property="og:url" content="https://publication.today/articles/what-is-the-referrer-policy-header-and-what-does-each-value-do.html"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is the Referrer-Policy Header and What Does Each Value Do?", "description": "The Referrer-Policy header decides how much of the current page's address the browser puts in the Referer header when it loads other resources or follows a link. A policy can send the full URL, only the origin, or nothing at all, and it can drop the referrer when a secure page points at a less secure one. The default in current browsers is strict-origin-when-cross-origin, which sends the full URL only within your own site.", "author": {"@type": "Organization", "name": "Publication Today Editorial"}, "publisher": {"@type": "Organization", "name": "Publication Today", "url": "https://publication.today/"}, "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": "https://publication.today/articles/what-is-the-referrer-policy-header-and-what-does-each-value-do.html", "articleSection": "Technology", "keywords": "referrer policy, privacy, http headers, web security"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does no-referrer break my own site's links?", "acceptedAnswer": {"@type": "Answer", "text": "No. It removes the Referer header from outgoing requests made by that page, so the destination cannot tell where the visit came from through that header."}}, {"@type": "Question", "name": "Can I set the policy in HTML instead of a header?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A meta element with name=\"referrer\" sets it for the document, and the referrerpolicy attribute sets it for one element."}}, {"@type": "Question", "name": "Why is the request header spelled Referer?", "acceptedAnswer": {"@type": "Answer", "text": "Because the name is a long-standing misspelling of referrer. The policy header, Referrer-Policy, is spelled correctly."}}, {"@type": "Question", "name": "Is unsafe-url ever a good idea?", "acceptedAnswer": {"@type": "Answer", "text": "MDN warns that it leaks potentially private information from HTTPS addresses to insecure origins, so it is hard to justify."}}]}</script><link rel="stylesheet" href="../assets/css/styles.css"></head>
+<body><div class="topline"><div class="container topline-inner"><span>Curiosity for a healthier, better everyday.</span><span>THE DAILY EDIT</span></div></div>
+<header class="site-header"><div class="container header-main"><a class="wordmark" href="../index.html">publication<span>.</span><em>today</em></a><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="../section-health.html">Health</a><a href="../section-nutrition.html">Nutrition</a><a href="../section-wellness.html">Wellness</a><a href="../section-technology.html">Technology</a></nav><a class="header-cta" href="../index.html#latest">All stories &#8599;</a></div></header>
+<main><div class="container"><article class="article-page"><div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../section-technology.html">Technology</a></div><p class="eyebrow">TECHNOLOGY &middot; 6 MIN READ &middot; DECEMBER 16, 2026</p><h1>What Is the Referrer-Policy Header and What Does Each Value Do?</h1><p class="article-lead">The Referrer-Policy header decides how much of the current page&#x27;s address the browser puts in the Referer header when it loads other resources or follows a link. A policy can send the full URL, only the origin, or nothing at all, and it can drop the referrer when a secure page points at a less secure one. The default in current browsers is strict-origin-when-cross-origin, which sends the full URL only within your own site.</p><div class="article-meta"><span>Publication Today Editorial</span><span>Published December 16, 2026</span></div><div class="article-visual visual-technology" style="height:300px;margin:28px 0"><img src="../assets/images/technology.svg" alt="Technology editorial illustration" loading="lazy"><span class="visual-glyph" aria-hidden="true">&#9636;</span></div><div class="article-body"><h2>What does the Referer header carry?</h2>
+<p>When a page loads an image, calls a script, follows a link or submits a form, the browser can attach a <code>Referer</code> header naming the page it came from. The value is normally the full address, including the path and the query string, which is how a session token or a private search term in a URL ends up in someone else's log.</p>
+
+<h2>What does the Referrer-Policy header do?</h2>
+<p>It sets how much of that address is sent, for the document that carries the policy. The W3C's Referrer Policy specification defines the values and the algorithm behind them, and the same policy can be delivered three ways: an HTTP response header, a <code>meta</code> element, or a per-element attribute.</p>
+
+<h2>What are the values?</h2>
+<table>
+<thead><tr><th>Value</th><th>Same-origin request</th><th>Cross-origin request</th><th>HTTPS to HTTP</th></tr></thead>
+<tbody>
+<tr><td>no-referrer</td><td>nothing</td><td>nothing</td><td>nothing</td></tr>
+<tr><td>no-referrer-when-downgrade</td><td>full URL</td><td>full URL</td><td>nothing</td></tr>
+<tr><td>origin</td><td>origin only</td><td>origin only</td><td>origin only</td></tr>
+<tr><td>origin-when-cross-origin</td><td>full URL</td><td>origin only</td><td>origin only</td></tr>
+<tr><td>same-origin</td><td>full URL</td><td>nothing</td><td>nothing</td></tr>
+<tr><td>strict-origin</td><td>origin only</td><td>origin only</td><td>nothing</td></tr>
+<tr><td>strict-origin-when-cross-origin</td><td>full URL</td><td>origin only</td><td>nothing</td></tr>
+<tr><td>unsafe-url</td><td>full URL</td><td>full URL</td><td>full URL</td></tr>
+</tbody>
+</table>
+<p>"Origin only" means the scheme and host, such as <code>https://example.com/</code>, without the path or query string.</p>
+
+<h2>Which value is the default?</h2>
+<p><code>strict-origin-when-cross-origin</code>. MDN records that this became the default with the November 2020 revision of the specification, and that the earlier default was <code>no-referrer-when-downgrade</code>. In practice a current browser sends the full URL to your own site and only the origin to everybody else.</p>
+
+<h2>Where can the policy be set?</h2>
+<ul>
+<li>As a response header: <code>Referrer-Policy: strict-origin-when-cross-origin</code>.</li>
+<li>As a document-level meta element: <code>&lt;meta name="referrer" content="origin"&gt;</code>.</li>
+<li>Per element, with the <code>referrerpolicy</code> attribute on <code>a</code>, <code>area</code>, <code>img</code>, <code>iframe</code>, <code>script</code> or <code>link</code>.</li>
+<li>Per link, with the <code>noreferrer</code> link relation, which suppresses the header for that one navigation.</li>
+</ul>
+
+<h2>Why is the request header spelled Referer?</h2>
+<p>Because the name is a long-standing misspelling of "referrer". MDN notes that the header keeps the typo while the policy header, <code>Referrer-Policy</code>, does not, which is an easy way to spot a mistake in a configuration file.</p>
+
+<h2>Does the policy affect the Origin header too?</h2>
+<p>It can. MDN documents that for requests other than <code>GET</code> and <code>HEAD</code>, such as HTML form submissions, the <code>Origin</code> header is set to <code>null</code> under <code>no-referrer</code>, and also under <code>strict-origin-when-cross-origin</code> and similar values when the request goes from an HTTPS origin to a URL that is not HTTPS.</p>
+
+<h2>How does it relate to the noreferrer link relation?</h2>
+<p>They overlap. The specification introduces the policy partly because the <code>noreferrer</code> link type only covers links, while a page may want to control the referrer for every request it makes. Setting a page policy covers subresources and navigations together.</p>
+
+<h2>Source and verification</h2>
+<p>The policy list and semantics come from the W3C Referrer Policy specification, and the default and the Origin header behaviour from MDN's reference page. Both were read on December 16, 2026.</p>
+<ul>
+<li><a href="https://www.w3.org/TR/referrer-policy/" rel="noopener">W3C: Referrer Policy</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Referrer-Policy" rel="noopener">MDN: Referrer-Policy header</a></li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="cookie-samesite-strict-lax-none-explained.html">Cookie SameSite: Strict, Lax and None Explained</a></li>
+<li><a href="what-is-https-and-what-the-browser-padlock-does-not-tell-you.html">What Is HTTPS and What the Padlock Does Not Tell You</a></li>
+<li><a href="parts-of-a-url-how-to-read-a-web-address.html">Parts of a URL: How to Read a Web Address</a></li>
+</ul><h2>Frequently asked questions</h2><h3>Does no-referrer break my own site's links?</h3><p>No. It removes the Referer header from outgoing requests made by that page, so the destination cannot tell where the visit came from through that header.</p><h3>Can I set the policy in HTML instead of a header?</h3><p>Yes. A meta element with name="referrer" sets it for the document, and the referrerpolicy attribute sets it for one element.</p><h3>Why is the request header spelled Referer?</h3><p>Because the name is a long-standing misspelling of referrer. The policy header, Referrer-Policy, is spelled correctly.</p><h3>Is unsafe-url ever a good idea?</h3><p>MDN warns that it leaks potentially private information from HTTPS addresses to insecure origins, so it is hard to justify.</p></div><div class="article-disclaimer">The policy values and their effects come from the W3C Referrer Policy specification and MDN's reference page, both read on December 16, 2026. Browsers have changed their default over time, so check the current documentation for the browsers you care about.</div></article></div></main>
+<footer class="site-footer"><div class="container footer-top"><a class="wordmark wordmark-footer" href="../index.html">publication<span>.</span><em>today</em></a><p>Ideas for a better everyday.</p><a class="back-top" href="#">Back to top &#8593;</a></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> Publication Today</span><span>Independent ideas. Everyday perspective.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script src="/assets/js/adsterra-ads.js" defer></script>
+</body></html>
