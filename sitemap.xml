@@ -2570,6 +2570,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-deadlock-and-what-causes-it.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-a-derby-in-football-famous-local-rivalries-explained.html</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
@@ -2587,6 +2591,10 @@
   <url>
     <loc>https://publication.today/articles/what-is-a-firewall-how-it-works-and-do-you-need-one.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-a-hash-collision-and-how-likely-is-one.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2650,6 +2658,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-vector-clock-and-how-does-it-order-events.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-a-vector-database-and-how-does-similarity-search-work.html</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
@@ -2685,6 +2697,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-an-inode-and-what-does-it-store.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-an-ip-address-ipv4-ipv6-public-and-private-explained.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
@@ -2715,6 +2731,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-consistent-hashing-and-why-do-caches-use-it.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-copy-on-write-and-where-is-it-used.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-dns-how-the-domain-name-system-works.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
@@ -2731,6 +2755,10 @@
   <url>
     <loc>https://publication.today/articles/what-is-end-to-end-encryption-and-which-messaging-apps-use-it.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-endianness-and-why-does-it-matter.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2864,6 +2892,10 @@
   <url>
     <loc>https://publication.today/articles/what-is-tcp-congestion-control-and-how-do-slow-start-and-aimd-work.html</loc>
     <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-tcp-head-of-line-blocking.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
