@@ -545,22 +545,6 @@
   ]
  },
  {
-  "slug": "what-is-hsts-and-how-does-strict-transport-security-work",
-  "title": "What Is HSTS and How Does Strict-Transport-Security Work?",
-  "category": "technology",
-  "date": "December 15, 2026",
-  "lastmod": "2026-12-15",
-  "readTime": "6 min read",
-  "excerpt": "HTTP Strict Transport Security is a policy a site states in a response header, and once a browser has noted it, insecure references to that host are rewritten to secure ones. The header has one required directive, max-age in seconds, and one optional directive, includeSubDomains. It protects against protocol downgrade and cookie hijacking, but only for a host the browser has already recorded, and a header received over plain HTTP is ignored.",
-  "tags": [
-   "https",
-   "hsts",
-   "security",
-   "http",
-   "browsers"
-  ]
- },
- {
   "slug": "what-is-certificate-transparency-and-how-do-ct-logs-work",
   "title": "What Is Certificate Transparency and How Do CT Logs Work?",
   "category": "technology",
