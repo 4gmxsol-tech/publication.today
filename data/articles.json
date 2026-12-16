@@ -1,5 +1,45 @@
 [
  {
+  "slug": "what-is-ecc-memory-and-what-does-it-fix",
+  "title": "What Is ECC Memory and What Does It Fix?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "4 min read",
+  "excerpt": "ECC memory uses an error-correcting code to detect and correct single-bit errors in RAM. What it fixes, what it cannot fix, and why servers use it.",
+  "tags": "ecc memory, hardware, servers, reliability"
+ },
+ {
+  "slug": "what-is-lora-and-how-does-long-range-radio-work",
+  "title": "What Is LoRa and How Does Long-Range Radio Work?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "5 min read",
+  "excerpt": "LoRa is a proprietary spread-spectrum radio technique for small, infrequent messages over long distances. LoRaWAN covers the network layers above it.",
+  "tags": "lora, lorawan, iot, radio"
+ },
+ {
+  "slug": "what-is-mqtt-and-how-does-publish-subscribe-messaging-work",
+  "title": "What Is MQTT and How Does Publish-Subscribe Messaging Work?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "5 min read",
+  "excerpt": "MQTT is a lightweight publish-subscribe protocol for constrained devices, standardised by OASIS and ISO/IEC 20922. Its broker, topics and three quality-of-service levels explained.",
+  "tags": "mqtt, iot, messaging, protocols"
+ },
+ {
+  "slug": "what-is-a-crdt-and-how-do-collaborative-editors-merge-changes",
+  "title": "What Is a CRDT and How Do Collaborative Editors Merge Changes?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "5 min read",
+  "excerpt": "A conflict-free replicated data type lets replicas update independently and still converge. The idea was formalised in 2011 and now underpins collaborative editing and some databases.",
+  "tags": "crdt, distributed systems, collaboration"
+ },
+ {
   "slug": "what-is-hpack-and-how-does-http-2-compress-headers",
   "title": "What Is HPACK and How Does HTTP/2 Compress Headers?",
   "category": "technology",
