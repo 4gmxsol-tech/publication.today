@@ -2551,6 +2551,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-crdt-and-how-do-collaborative-editors-merge-changes.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-a-database-index-and-how-does-a-b-tree-make-queries-faster.html</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
@@ -2716,6 +2720,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-ecc-memory-and-what-does-it-fix.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-encrypted-dns-doh-and-dot.html</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
@@ -2746,11 +2754,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://publication.today/articles/what-is-hsts-and-how-does-strict-transport-security-work.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://publication.today/articles/what-is-http-103-early-hints-and-how-does-it-speed-up-a-page.html</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
@@ -2768,6 +2771,14 @@
   <url>
     <loc>https://publication.today/articles/what-is-lake-effect-snow-and-how-does-it-form.html</loc>
     <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-lora-and-how-does-long-range-radio-work.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-mqtt-and-how-does-publish-subscribe-messaging-work.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
