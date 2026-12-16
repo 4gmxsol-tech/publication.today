@@ -1,5 +1,85 @@
 [
  {
+  "slug": "what-is-tcp-head-of-line-blocking",
+  "title": "What Is TCP Head-of-Line Blocking?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "4 min read",
+  "excerpt": "Head-of-line blocking happens when one lost packet stalls every stream behind it on the same TCP connection. HTTP/3 avoids it by giving QUIC independent streams.",
+  "tags": "tcp, quic, http3, networking"
+ },
+ {
+  "slug": "what-is-consistent-hashing-and-why-do-caches-use-it",
+  "title": "What Is Consistent Hashing and Why Do Caches Use It?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "4 min read",
+  "excerpt": "Consistent hashing maps keys and nodes onto one ring, so adding or removing a node moves only a fraction of keys. It was introduced in 1997 for distributed caches.",
+  "tags": "distributed systems, caching, hashing"
+ },
+ {
+  "slug": "what-is-a-deadlock-and-what-causes-it",
+  "title": "What Is a Deadlock and What Causes It?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "4 min read",
+  "excerpt": "A deadlock is a cycle of processes each waiting for a resource another holds. Four conditions must hold at once, and breaking any one of them prevents it.",
+  "tags": "concurrency, operating systems, locking"
+ },
+ {
+  "slug": "what-is-a-vector-clock-and-how-does-it-order-events",
+  "title": "What Is a Vector Clock and How Does It Order Events?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "4 min read",
+  "excerpt": "A vector clock tracks how many events each replica has seen, so a system can tell whether one event happened before another or whether they were concurrent.",
+  "tags": "distributed systems, concurrency, causality"
+ },
+ {
+  "slug": "what-is-copy-on-write-and-where-is-it-used",
+  "title": "What Is Copy-on-Write and Where Is It Used?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "4 min read",
+  "excerpt": "Copy-on-write shares memory or disk blocks until one side writes, then copies only what changed. It is why fork is cheap and how snapshotting filesystems work.",
+  "tags": "operating systems, memory, filesystems"
+ },
+ {
+  "slug": "what-is-an-inode-and-what-does-it-store",
+  "title": "What Is an Inode and What Does It Store?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "4 min read",
+  "excerpt": "An inode holds a file's metadata and the location of its data blocks, but not its name. Names live in directories, which is why a file can have several.",
+  "tags": "filesystems, unix, storage"
+ },
+ {
+  "slug": "what-is-a-hash-collision-and-how-likely-is-one",
+  "title": "What Is a Hash Collision and How Likely Is One?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "4 min read",
+  "excerpt": "A hash collision is two inputs with the same hash. Random collisions follow the birthday bound, while deliberate ones broke SHA-1 in 2017 and MD5 years earlier.",
+  "tags": "hashing, security, cryptography"
+ },
+ {
+  "slug": "what-is-endianness-and-why-does-it-matter",
+  "title": "What Is Endianness and Why Does It Matter?",
+  "category": "technology",
+  "date": "December 16, 2026",
+  "lastmod": "2026-12-16",
+  "readTime": "4 min read",
+  "excerpt": "Endianness is the order in which a multi-byte value is stored. Big-endian puts the most significant byte first, little-endian the least, and networks use big-endian.",
+  "tags": "computing, binary formats, networking"
+ },
+ {
   "slug": "what-is-ecc-memory-and-what-does-it-fix",
   "title": "What Is ECC Memory and What Does It Fix?",
   "category": "technology",
