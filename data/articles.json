@@ -1,5 +1,125 @@
 [
  {
+  "slug": "what-is-a-skip-list-and-how-does-it-work",
+  "title": "What Is a Skip List and How Does It Work?",
+  "category": "technology",
+  "date": "December 17, 2026",
+  "lastmod": "2026-12-17",
+  "readTime": "5 min read",
+  "excerpt": "A skip list is a linked list with extra express lanes, giving expected O(log n) search without rebalancing. Redis uses it for sorted sets.",
+  "tags": "data structures, algorithms, databases"
+ },
+ {
+  "slug": "what-is-an-lsm-tree-and-why-databases-use-it",
+  "title": "What Is an LSM Tree and Why Do Databases Use It?",
+  "category": "technology",
+  "date": "December 17, 2026",
+  "lastmod": "2026-12-17",
+  "readTime": "6 min read",
+  "excerpt": "A log-structured merge tree buffers writes in memory and merges sorted runs on disk. It trades read cost for very fast writes.",
+  "tags": "databases, storage, data structures"
+ },
+ {
+  "slug": "what-is-exponential-backoff-and-jitter",
+  "title": "What Is Exponential Backoff and Why Does Jitter Matter?",
+  "category": "technology",
+  "date": "December 17, 2026",
+  "lastmod": "2026-12-17",
+  "readTime": "5 min read",
+  "excerpt": "Exponential backoff spaces retries further apart. Jitter randomises the wait so clients do not retry in lockstep and overload the server again.",
+  "tags": "distributed systems, reliability, networking"
+ },
+ {
+  "slug": "http-401-vs-403-what-is-the-difference",
+  "title": "HTTP 401 vs 403: What Is the Difference?",
+  "category": "technology",
+  "date": "December 17, 2026",
+  "lastmod": "2026-12-17",
+  "readTime": "4 min read",
+  "excerpt": "401 means the request lacks valid credentials and must include a WWW-Authenticate challenge. 403 means the server understood and refuses, so retrying will not help.",
+  "tags": "http, web development, security"
+ },
+ {
+  "slug": "what-is-numa-and-why-memory-location-matters",
+  "title": "What Is NUMA and Why Does Memory Location Matter?",
+  "category": "technology",
+  "date": "December 17, 2026",
+  "lastmod": "2026-12-17",
+  "readTime": "5 min read",
+  "excerpt": "On NUMA systems memory is split into nodes, and a CPU reaches its local node faster than another node's. Placement and policy decide the speed.",
+  "tags": "hardware, operating systems, performance"
+ },
+ {
+  "slug": "what-is-a-tlb-and-how-does-it-speed-up-memory",
+  "title": "What Is a TLB and How Does It Speed Up Memory Access?",
+  "category": "technology",
+  "date": "December 17, 2026",
+  "lastmod": "2026-12-17",
+  "readTime": "5 min read",
+  "excerpt": "The TLB caches virtual-to-physical address translations. A miss means a page-table walk, which is why huge pages and PCIDs improve performance.",
+  "tags": "hardware, operating systems, virtual memory"
+ },
+ {
+  "slug": "what-is-a-coroutine-and-how-is-it-different-from-a-thread",
+  "title": "What Is a Coroutine and How Is It Different from a Thread?",
+  "category": "technology",
+  "date": "December 17, 2026",
+  "lastmod": "2026-12-17",
+  "readTime": "5 min read",
+  "excerpt": "A coroutine pauses and resumes at explicit points, so one thread can run thousands of them. It cooperates rather than being preempted by the scheduler.",
+  "tags": "programming, concurrency, python"
+ },
+ {
+  "slug": "what-is-a-system-call-and-how-does-it-work",
+  "title": "What Is a System Call and How Does It Work?",
+  "category": "technology",
+  "date": "December 17, 2026",
+  "lastmod": "2026-12-17",
+  "readTime": "5 min read",
+  "excerpt": "A system call is how a program asks the kernel to open a file, send a packet or start a process. It crosses from user mode to kernel mode.",
+  "tags": "operating systems, linux, kernel"
+ },
+ {
+  "slug": "semaphore-vs-mutex-what-is-the-difference",
+  "title": "Semaphore vs Mutex: What Is the Difference?",
+  "category": "technology",
+  "date": "December 17, 2026",
+  "lastmod": "2026-12-17",
+  "readTime": "5 min read",
+  "excerpt": "A mutex is owned by the thread that locks it. A semaphore is a counter any thread can raise or lower, so it can signal between threads and processes.",
+  "tags": "concurrency, operating systems, posix"
+ },
+ {
+  "slug": "what-is-a-race-condition-and-how-to-prevent-it",
+  "title": "What Is a Race Condition and How Do You Prevent One?",
+  "category": "technology",
+  "date": "December 17, 2026",
+  "lastmod": "2026-12-17",
+  "readTime": "5 min read",
+  "excerpt": "A race condition is a bug where the result depends on timing. Shared state without synchronisation, and check-then-act sequences, are the usual causes.",
+  "tags": "concurrency, bugs, security"
+ },
+ {
+  "slug": "what-is-false-sharing-and-why-it-slows-code",
+  "title": "What Is False Sharing and Why Does It Slow Code Down?",
+  "category": "technology",
+  "date": "December 17, 2026",
+  "lastmod": "2026-12-17",
+  "readTime": "5 min read",
+  "excerpt": "False sharing happens when two threads write variables that sit on the same cache line. The line bounces between cores and both threads slow down.",
+  "tags": "performance, concurrency, cpu cache"
+ },
+ {
+  "slug": "what-is-a-memory-barrier-and-when-do-you-need-one",
+  "title": "What Is a Memory Barrier and When Do You Need One?",
+  "category": "technology",
+  "date": "December 17, 2026",
+  "lastmod": "2026-12-17",
+  "readTime": "6 min read",
+  "excerpt": "A memory barrier stops the compiler or CPU from reordering accesses. Without one, lock-free code can publish data before it is ready.",
+  "tags": "concurrency, linux kernel, memory model"
+ },
+ {
   "slug": "what-is-tcp-head-of-line-blocking",
   "title": "What Is TCP Head-of-Line Blocking?",
   "category": "technology",

@@ -1551,6 +1551,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/http-401-vs-403-what-is-the-difference.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/http-caching-etag-cache-control-explained.html</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
@@ -2151,6 +2155,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/semaphore-vs-mutex-what-is-the-difference.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/semi-automated-offside-technology-explained.html</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
@@ -2551,7 +2559,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-coroutine-and-how-is-it-different-from-a-thread.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-a-crdt-and-how-do-collaborative-editors-merge-changes.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2571,6 +2584,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-a-deadlock-and-what-causes-it.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2595,6 +2609,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-a-hash-collision-and-how-likely-is-one.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2610,6 +2625,10 @@
   <url>
     <loc>https://publication.today/articles/what-is-a-megapixel-and-does-it-matter-for-phone-cameras.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-a-memory-barrier-and-when-do-you-need-one.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2633,8 +2652,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://publication.today/articles/what-is-a-race-condition-and-how-to-prevent-it.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://publication.today/articles/what-is-a-rip-current-and-how-to-escape-one.html</loc>
     <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-a-skip-list-and-how-does-it-work.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2645,6 +2672,14 @@
   <url>
     <loc>https://publication.today/articles/what-is-a-subnet-mask-and-cidr-notation.html</loc>
     <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-a-system-call-and-how-does-it-work.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-a-tlb-and-how-does-it-speed-up-memory.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2659,6 +2694,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-a-vector-clock-and-how-does-it-order-events.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2698,11 +2734,16 @@
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-an-inode-and-what-does-it-store.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-an-ip-address-ipv4-ipv6-public-and-private-explained.html</loc>
     <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-an-lsm-tree-and-why-databases-use-it.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2732,10 +2773,12 @@
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-consistent-hashing-and-why-do-caches-use-it.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-copy-on-write-and-where-is-it-used.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2745,6 +2788,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-ecc-memory-and-what-does-it-fix.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2759,11 +2803,20 @@
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-endianness-and-why-does-it-matter.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-eventual-consistency-and-what-the-cap-theorem-says.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-exponential-backoff-and-jitter.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-false-sharing-and-why-it-slows-code.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2803,10 +2856,12 @@
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-lora-and-how-does-long-range-radio-work.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-mqtt-and-how-does-publish-subscribe-messaging-work.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2822,6 +2877,10 @@
   <url>
     <loc>https://publication.today/articles/what-is-ntp-and-why-computer-clocks-drift.html</loc>
     <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://publication.today/articles/what-is-numa-and-why-memory-location-matters.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2896,6 +2955,7 @@
   </url>
   <url>
     <loc>https://publication.today/articles/what-is-tcp-head-of-line-blocking.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
